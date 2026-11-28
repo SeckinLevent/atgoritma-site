@@ -10,7 +10,7 @@
 - YZ ganyanı: yapay zekânın bu ata verdiği şansın ganyan karşılığı (%20 payla).
 - Sesli anlatım: önemli koşularda ve altılı kuponlarında yapay zekâ kısa, sesli ve görsel bir anlatım yapar (koşularda 3D canlandırmayla finişe kadar); favoriyi ve nedenini, koşunun açık ya da net olduğunu, tempoyu, sürpriz adayını ve kuponun neden öyle kurulduğunu (banko, bilmece ayak, favoriye karşı ayak) söyler. Ücretsizdir.
 
-## Başarı (geriye dönük test, yapay zekânın görmediği dönem)
+## Başarı (geriye dönük test; asıl ölçü canlı karnedir)
 
 - Dönem: 2026-06-27 ile 2026-11-28 arası, 2.727 koşu.
 - Kazananı birinci bilme: yapay zekâ %34,3, AGF favorisi %32,7.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 28.11.2026 21:56
+Güncellendi: 29.11.2026 01:53
