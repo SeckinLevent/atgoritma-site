@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atgoritma · Yarışlar</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Referans: FotMob açık tema (29 Kasım 2026 ölçüldü) */
+  --zemin: #fafafa; --kart: #ffffff; --yazi: #222222; --soluk: #5f6368; --cizgi: #eeeeee; --yol: #f1f3f4; --cip: #f5f5f5;
+  --veri: #00985f; --veri-koyu: #077604; --veri-acik: #e6f5ee; --halk: #c4c7ca; --golge: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --kum: #e8a25a; --cim: #4cae6e; --sentetik: #8b93d8; --yildiz: #f0b429;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--zemin); color: var(--yazi); font: 15px/1.45 "DM Sans", system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+::selection { background: var(--veri-acik); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--veri); outline-offset: 2px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+/* üst */
+header { background: var(--kart); box-shadow: 0 1px 0 var(--cizgi); position: sticky; top: 0; z-index: 20; }
+header .wrap { display: flex; align-items: center; gap: 16px; height: 56px; }
+.logo { font-weight: 800; font-size: 19px; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; }
+.logo i { width: 24px; height: 24px; border-radius: 7px; background: var(--yazi); display: grid; place-items: center; }
+.logo i::after { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--kart); }
+.ustnav { display: flex; gap: 4px; margin-left: auto; }
+.ustnav button { background: none; border: 0; padding: 8px 12px; border-radius: 10px; font-weight: 600; color: var(--soluk); }
+.ustnav button[aria-current="page"] { color: var(--yazi); background: var(--cip); }
+.tarih { font-size: 13px; color: var(--soluk); font-weight: 600; }
+
+/* alt menü (telefon) */
+.altnav { display: none; }
+@media (max-width: 720px) {
+  .ustnav { display: none; } .tarih { margin-left: auto; }
+  .altnav { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--kart); border-top: 0; box-shadow: 0 -1px 0 var(--cizgi); padding: 6px 6px max(8px, env(safe-area-inset-bottom)); }
+  .altnav button { background: none; border: 0; display: grid; justify-items: center; gap: 2px; padding: 6px 0; font-size: 12px; font-weight: 600; color: var(--soluk); border-radius: 10px; }
+  .altnav svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .altnav button[aria-current="page"] { color: var(--yazi); }
+  body { padding-bottom: 72px; }
+}
+
+main { padding: 16px 0 40px; }
+.bant { display: flex; align-items: center; gap: 10px; background: #fff8e6; border: 1px solid #f3dfa8; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; font-size: 14px; }
+.bant b { font-weight: 700; } .bant button { margin-left: auto; background: none; border: 0; color: var(--veri-koyu); font-weight: 700; }
+
+/* şehir ve koşu seçimi */
+.sehir { display: inline-flex; background: var(--cip); border: 0; border-radius: 12px; padding: 3px; margin-bottom: 12px; }
+.sehir button { border: 0; background: none; padding: 7px 16px; border-radius: 9px; font-weight: 700; color: var(--soluk); }
+.sehir button[aria-pressed="true"] { background: var(--kart); color: var(--yazi); box-shadow: var(--golge); }
+.kosular { position: sticky; top: 56px; z-index: 10; background: var(--zemin); padding: 6px 0 10px; margin: 0 -16px; }
+.kosular .serit { display: flex; gap: 6px; overflow-x: auto; padding: 0 16px; scrollbar-width: none; }
+.kosular .serit::-webkit-scrollbar { display: none; }
+.kosular button { flex: none; border: 1px solid transparent; background: var(--kart); box-shadow: var(--golge); border-radius: 12px; padding: 6px 12px; text-align: left; line-height: 1.2; }
+.kosular button b { display: block; font-size: 14px; } .kosular button span { font-size: 12px; color: var(--soluk); }
+.kosular button[aria-current="true"] { border-color: var(--yazi); background: var(--yazi); color: #fff; }
+.kosular button[aria-current="true"] span { color: #cfd2d4; }
+
+/* koşu kartı */
+.kart { background: var(--kart); border: 0; border-radius: 16px; box-shadow: var(--golge); }
+.kart + .kart { margin-top: 12px; }
+.kosu-bas { display: flex; align-items: center; gap: 12px; padding: 14px 16px 12px; }
+.kosu-bas .ok { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--cizgi); background: var(--kart); display: grid; place-items: center; flex: none; }
+.kosu-bas .ok:disabled { opacity: .35; cursor: default; }
+.kosu-bas .ok svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.kosu-bas .orta { flex: 1; min-width: 0; }
+.kosu-bas h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -.01em; }
+.kosu-bas p { margin: 1px 0 0; font-size: 13px; color: var(--soluk); }
+.pist { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 6px; color: #fff; }
+.pist.Kum { background: var(--kum); } .pist.Çim { background: var(--cim); } .pist.Sentetik { background: var(--sentetik); }
+
+.tempo { margin: 0 16px; padding: 12px 0 14px; border-top: 1px solid var(--cizgi); }
+.tempo h3, .atlar-bas h3 { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--soluk); }
+.tempo-serit { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.bolge { background: var(--cip); border-radius: 12px; padding: 6px; min-height: 64px; }
+.bolge small { display: block; font-size: 11.5px; font-weight: 700; color: var(--soluk); margin-bottom: 5px; }
+.bolge .nolar { display: flex; flex-wrap: wrap; gap: 4px; }
+.bolge .nolar span { width: 26px; height: 26px; border-radius: 8px; background: var(--kart); border: 0; box-shadow: var(--golge); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+.bolge .nolar span.one { background: var(--veri); border-color: var(--veri); color: #fff; }
+.tempo .ok-cizgi { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--soluk); margin-top: 6px; }
+
+.atlar-bas { display: flex; align-items: center; gap: 14px; margin: 0 16px; padding: 12px 0 6px; border-top: 1px solid var(--cizgi); }
+.atlar-bas h3 { margin: 0; }
+.lej { display: flex; gap: 12px; margin-left: auto; font-size: 12px; font-weight: 600; color: var(--soluk); }
+.lej span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.lej .h::before { background: var(--halk); } .lej .v::before { background: var(--veri); }
+
+.at { display: grid; grid-template-columns: 30px minmax(0, 1fr) minmax(150px, 230px) 34px; gap: 4px 12px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--cizgi); }
+.at .no { width: 30px; height: 30px; border-radius: 10px; background: var(--cip); color: var(--yazi); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.at .ad { min-width: 0; }
+.at .ad b { display: block; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.at .ad small { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; color: var(--soluk); font-size: 12.5px; }
+.form { display: inline-flex; gap: 2px; }
+.form i { font-style: normal; width: 16px; height: 17px; border-radius: 4px; display: grid; place-items: center; font-size: 11px; font-weight: 700; color: #fff; }
+.form i.K { background: var(--kum); } .form i.Ç { background: var(--cim); } .form i.S { background: var(--sentetik); }
+.fark { font-size: 11.5px; font-weight: 700; color: var(--veri-koyu); background: var(--veri-acik); padding: 1px 7px; border-radius: 99px; }
+.cubuk { display: grid; grid-template-columns: 1fr 36px; gap: 8px; align-items: center; font-size: 12.5px; }
+.cubuk + .cubuk { margin-top: 5px; }
+.cubuk .yol { height: 8px; border-radius: 99px; background: var(--yol); overflow: hidden; }
+.cubuk .yol i { display: block; height: 100%; border-radius: 99px; }
+.cubuk.h i { background: var(--halk); } .cubuk.h span { color: var(--soluk); text-align: right; }
+.cubuk.v i { background: var(--veri); } .cubuk.v span { color: var(--veri-koyu); font-weight: 700; text-align: right; }
+.takip { width: 34px; height: 34px; border-radius: 10px; border: 1px solid transparent; background: none; display: grid; place-items: center; color: #b7c0ba; }
+.takip svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.takip[aria-pressed="true"] { color: var(--yildiz); } .takip[aria-pressed="true"] svg { fill: currentColor; }
+.at.one { background: linear-gradient(90deg, var(--veri-acik), transparent 60%); }
+.dip { padding: 12px 16px; border-top: 1px solid var(--cizgi); font-size: 12.5px; color: var(--soluk); }
+@media (max-width: 560px) {
+  .at { grid-template-columns: 30px minmax(0, 1fr) 34px; padding: 10px 12px; }
+  .at .cubuklar { grid-column: 2 / 3; grid-row: 2; }
+  .tempo, .atlar-bas { margin: 0 12px; }
+  .kosu-bas { padding: 12px; }
+  .bolge { padding: 5px; } .bolge .nolar span { width: 24px; height: 24px; font-size: 12px; }
+}
+
+/* kupon */
+.sekme { display: inline-flex; background: var(--cip); border: 0; border-radius: 12px; padding: 3px; }
+.sekme button { border: 0; background: none; padding: 7px 18px; border-radius: 9px; font-weight: 700; color: var(--soluk); }
+.sekme button[aria-pressed="true"] { background: var(--kart); color: var(--yazi); box-shadow: var(--golge); }
+.ust-satir { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ust-satir .bag { margin-left: auto; display: flex; gap: 14px; }
+.ust-satir .bag button { background: none; border: 0; color: var(--veri-koyu); font-weight: 700; padding: 4px 0; }
+.ayak { padding: 12px 16px; border-top: 1px solid var(--cizgi); }
+.ayak:first-child { border-top: 0; }
+.ayak h4 { margin: 0 0 8px; font-size: 14px; display: flex; gap: 8px; align-items: baseline; }
+.ayak h4 span { color: var(--soluk); font-weight: 500; font-size: 13px; }
+.ayak h4 em { font-style: normal; margin-left: auto; color: var(--veri-koyu); font-weight: 700; }
+.secim { display: flex; flex-wrap: wrap; gap: 6px; }
+.secim button { min-width: 48px; height: 46px; border-radius: 12px; border: 0; background: var(--cip); display: grid; place-items: center; line-height: 1.05; padding: 0 8px; }
+.secim button b { font-size: 16px; } .secim button small { font-size: 11px; color: var(--soluk); }
+.secim button[aria-pressed="true"] { background: var(--veri); border-color: var(--veri); color: #fff; }
+.secim button[aria-pressed="true"] small { color: #e7f7ee; }
+.secim.uzun button { width: 100%; grid-template-columns: 34px 1fr auto; justify-items: start; text-align: left; gap: 10px; }
+.secim.uzun button span { font-weight: 600; }
+.sonuc { position: sticky; bottom: 12px; margin-top: 12px; display: flex; align-items: center; gap: 14px; background: #1d1d1d; color: #fff; border-radius: 16px; padding: 14px 18px; box-shadow: 0 10px 24px -12px rgba(19,37,27,.6); }
+.sonuc .buyuk { font-size: 38px; font-weight: 700; letter-spacing: -.02em; line-height: 1; color: #2fd38f; }
+.sonuc b { display: block; font-size: 16px; } .sonuc small { color: #b9c7bf; font-size: 12.5px; }
+@media (max-width: 720px) { .sonuc { bottom: 80px; } }
+
+/* karne ve takip */
+.liste-bas { padding: 14px 16px 10px; display: flex; align-items: baseline; gap: 10px; }
+.liste-bas h3 { margin: 0; font-size: 17px; }
+.liste-bas span { font-size: 13px; color: var(--soluk); }
+.satir { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--cizgi); font-size: 14px; }
+.satir .k { font-weight: 700; color: var(--soluk); font-size: 13px; }
+.satir small { display: block; color: var(--soluk); font-size: 12.5px; }
+.durum { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; white-space: nowrap; }
+.durum.ok { background: var(--veri); color: #fff; } .durum.yari { background: var(--veri-acik); color: var(--veri-koyu); } .durum.yok { background: #f6e6e3; color: #b3402c; }
+.kal { padding: 4px 16px 16px; }
+.kal-satir { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin-top: 10px; font-size: 13px; font-weight: 700; }
+.kal-satir .ik { display: grid; gap: 3px; }
+.kal-satir .ik i { display: block; height: 8px; border-radius: 99px; }
+.kal-satir .d { background: var(--veri); } .kal-satir .g { background: var(--yazi); }
+.kal-not { margin: 14px 16px 16px; font-size: 16px; font-weight: 700; }
+.bos { padding: 28px 16px; text-align: center; color: var(--soluk); }
+.bos b { display: block; color: var(--yazi); font-size: 16px; margin-bottom: 4px; }
+.klasik { font-size: 13px; font-weight: 600; color: var(--soluk); text-decoration: none; padding: 6px 10px; border-radius: 10px; background: var(--cip); white-space: nowrap; }
+@media (max-width: 720px) { .tarih { display: none; } .klasik { margin-left: auto; } }
+.secimler { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.secimler .sehir { margin: 0; }
+.sonuc-serit { margin: 0 16px 12px; padding: 9px 12px; border-radius: 10px; background: var(--veri-acik); color: var(--veri-koyu); font-size: 14px; }
+.sonuc-serit b { color: var(--yazi); }
+.at.kaz { background: linear-gradient(90deg, #fff4d6, transparent 60%); }
+.fark.kaz { background: var(--yildiz); color: var(--yazi); }
+.kosular button.bitti span { color: var(--veri-koyu); font-weight: 600; }
+.kosular button.bitti[aria-current="true"] span { color: #7fe3b4; }
+.secim button.kaz { box-shadow: inset 0 0 0 2px var(--yildiz); }
+footer { padding: 8px 0 28px; font-size: 12.5px; color: var(--soluk); }
+footer b { color: var(--yazi); border: 1.5px solid var(--yazi); border-radius: 5px; padding: 0 4px; margin-right: 6px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="logo"><i></i>Atgoritma</span>
+  <nav class="ustnav" aria-label="Bölümler"></nav>
+  <span class="tarih">29 Kasım Pazar</span>
+  <a class="klasik" href="/">Klasik görünüm</a>
+</div></header>
+<nav class="altnav" aria-label="Bölümler"></nav>
+<div class="wrap"><main id="govde"><div class="kart bos"><b>Yükleniyor…</b></div></main>
+<footer><b>18+</b>Bilgi amaçlıdır, bahis tavsiyesi değildir. Sorumlu oyun: YEDAM 115.</footer></div>
+
+<script>
+// Atgoritma yeni arayüz (29 Kasım 2026 taslağı): /veri.json okur; ana sayfadan bağımsızdır.
+// Halk = AGF payı (agf), Veri = AGF'siz model (p0), kupon tutma = sitenin kapsam() hesabıyla aynı (p, eküri dahil).
+(function () {
+const yz = (x, d = 0) => (x * 100).toFixed(d).replace(".", ",");
+const e = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const saat = (s) => String(s || "").replace(".", ":");
+const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+const GUNLER = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
+const tarihYaz = (t) => { const d = new Date(t + "T12:00:00"); return `${d.getDate()} ${AYLAR[d.getMonth()]} ${GUNLER[d.getDay()]}`; };
+const IK = {
+  yaris: '<path d="M4 20V8l8-4 8 4v12M9 20v-6h6v6"/>',
+  kupon: '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M9 5v14M4 12h5"/>',
+  karne: '<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>',
+  takip: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/>',
+};
+const GORUNUM = [["yaris", "Yarışlar"], ["kupon", "Kuponum"], ["karne", "Karne"], ["takip", "Takip"]];
+const BOLGE = [["Öncü", "Öncü"], ["Ön grup", "Ön grup"], ["Orta", "Ortada"], ["Geriden", "Geriden"]];
+let V = null;
+const durum = { gor: "yaris", gi: 0, sh: null, kosu: null, kmod: "altili", ai: 0, ksec: null, kkey: "", isec: new Set() };
+let takipler = new Set();
+try { takipler = new Set(JSON.parse(localStorage.getItem("atg_takip") || "[]")); } catch (_) {}
+const takipKaydet = () => { try { localStorage.setItem("atg_takip", JSON.stringify([...takipler])); } catch (_) {} };
+
+const gun = () => V.gunler[durum.gi];
+const sehir = () => gun().sehirler.find((s) => s.slug === durum.sh) || gun().sehirler[0];
+const nolar = (s) => Object.keys(s.kosular).sort((a, b) => a - b);
+const sonuc = (g, s, no) => V.sonuc[`${g.tarih}|${s.slug}|${no}`];
+const sirali = (k) => [...k.atlar].sort((a, b) => b.p - a.p);
+const form = (s) => `<span class="form">${(String(s || "").match(/[KÇS].?/g) || []).slice(-4).map((x) => `<i class="${x[0]}">${/[0-9]/.test(x[1] || "") && x[1] !== "0" ? x[1] : "–"}</i>`).join("")}</span>`;
+// Sitenin kupon hesabıyla aynı: seçilen atlar + eküri ortakları, en fazla 1
+function kapsam(k, sec) {
+  const S = new Set(sec);
+  k.atlar.forEach((z) => { if (sec.includes(z.no)) (z.ekuri || []).forEach((x) => S.add(x)); });
+  return Math.min(1, k.atlar.filter((z) => S.has(z.no)).reduce((t, z) => t + z.p, 0));
+}
+const bugunTakip = () => V.gunler[0].sehirler.flatMap((s) => nolar(s).flatMap((no) => s.kosular[no].atlar.filter((z) => takipler.has(z.at)).map((z) => ({ s, no, k: s.kosular[no], z }))));
+function gunSec(i) {
+  durum.gi = i; const s = gun().sehirler[0]; durum.sh = s ? s.slug : null; durum.kosu = s ? siradakiKosu(s) : null; durum.ksec = null; durum.ai = 0; durum.isec = new Set();
+}
+function siradakiKosu(s) { const g = gun(), n = nolar(s); return n.find((no) => !sonuc(g, s, no)) || n[0]; }
+
+function menuCiz() {
+  const btn = (g, ad, ikon) => `<button type="button" data-gor="${g}" aria-current="${durum.gor === g ? "page" : "false"}">${ikon ? `<svg viewBox="0 0 24 24">${IK[g]}</svg>` : ""}${ad}</button>`;
+  document.querySelector(".ustnav").innerHTML = GORUNUM.map(([g, a]) => btn(g, a)).join("");
+  document.querySelector(".altnav").innerHTML = GORUNUM.map(([g, a]) => btn(g, a, true)).join("");
+  document.querySelector(".tarih").textContent = tarihYaz(gun().tarih);
+}
+const gunCipleri = () => `<div class="sehir" role="group" aria-label="Gün">${V.gunler.slice(0, 3).map((g, i) => `<button type="button" data-gun="${i}" aria-pressed="${i === durum.gi}">${i === 0 ? "Bugün" : i === 1 ? "Dün" : tarihYaz(g.tarih).split(" ").slice(0, 2).join(" ")}</button>`).join("")}</div>`;
+const sehirCipleri = () => `<div class="sehir" role="group" aria-label="Şehir">${gun().sehirler.map((s) => `<button type="button" data-sehir="${s.slug}" aria-pressed="${s.slug === sehir().slug}">${e(s.ad)}</button>`).join("")}</div>`;
+
+/* ---- Yarışlar ---- */
+function yaris() {
+  const g = gun(), s = sehir(); if (!s) return `<div class="kart bos"><b>Bu gün yarış yok</b></div>`;
+  const n = nolar(s); if (!n.includes(durum.kosu)) durum.kosu = siradakiKosu(s);
+  const k = s.kosular[durum.kosu], i = n.indexOf(durum.kosu), r = sonuc(g, s, durum.kosu);
+  const mx = Math.max(0.01, ...k.atlar.flatMap((z) => [z.agf || 0, z.p0 || 0]));
+  const bt = durum.gi === 0 ? bugunTakip() : [];
+  const enIyi = sirali(k)[0];
+  const stilYok = k.atlar.filter((z) => !(z.yic && z.yic.t)).map((z) => z.no);
+  const kazanan = r ? new Set(r.kazananlar || [r.no]) : null;
+  return `${bt.length ? `<div class="bant"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:var(--yildiz);flex:none">${IK.takip}</svg><span><b>Takip ettiğin ${bt.length} at bugün koşuyor.</b> ${e(bt[0].z.at)}, ${e(bt[0].s.ad)} ${bt[0].no}. koşu</span><button type="button" data-git="0|${bt[0].s.slug}|${bt[0].no}">Göster</button></div>` : ""}
+    <div class="secimler">${gunCipleri()}${sehirCipleri()}</div>
+    <div class="kosular"><div class="serit" id="serit">${n.map((no) => { const rr = sonuc(g, s, no);
+      return `<button type="button" data-kosu="${no}" aria-current="${no === durum.kosu}"${rr ? ' class="bitti"' : ""}><b>${no}. koşu</b><span>${rr ? "bitti" : saat(s.kosular[no].saat)}</span></button>`; }).join("")}</div></div>
+    <article class="kart" id="kosuKart">
+      <div class="kosu-bas">
+        <button class="ok" type="button" data-adim="-1" aria-label="Önceki koşu" ${i === 0 ? "disabled" : ""}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="orta"><h2>${e(s.ad)} ${durum.kosu}. koşu · ${saat(k.saat)}</h2>
+          <p>${e(String(k.tip || "").split("/")[0])} · ${k.mesafe} m <span class="pist ${e(k.pist)}">${e(k.pist)}</span> · ${k.atlar.length} at${k.surpriz != null ? ` · sürpriz ihtimali %${yz(k.surpriz)}` : ""}</p></div>
+        <button class="ok" type="button" data-adim="1" aria-label="Sonraki koşu" ${i === n.length - 1 ? "disabled" : ""}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      ${r ? `<div class="sonuc-serit">Kazanan <b>${r.no} ${e(r.at)}</b> · ganyan ${e(String(r.ganyan).replace(".", ","))}${r.model_sira ? ` · bizde ${r.model_sira}. sıradaydı` : ""}</div>` : ""}
+      <div class="tempo"><h3>Tempo haritası · kim önden gider?</h3>
+        <div class="tempo-serit">${BOLGE.map(([key, ad]) => `<div class="bolge"><small>${ad}</small><div class="nolar">${k.atlar.filter((z) => z.yic && z.yic.t === key).map((z) => `<span class="${z === enIyi ? "one" : ""}" title="${e(z.at)}">${z.no}</span>`).join("")}</div></div>`).join("")}</div>
+        <div class="ok-cizgi"><span>◀ önde</span>${stilYok.length ? `<span>Bilgisi yok: ${stilYok.join(", ")}</span>` : ""}<span>arkada ▶</span></div></div>
+      <div class="atlar-bas"><h3>Halk ne diyor, veri ne diyor?</h3><span class="lej"><span class="h">Halk</span><span class="v">Veri</span></span></div>
+      ${[...k.atlar].sort((a, b) => (b.p0 || 0) - (a.p0 || 0)).map((z) => {
+        const p0 = z.p0 || 0, agf = z.agf || 0, one = p0 >= 0.08 && p0 >= agf * 1.6, kaz = kazanan && kazanan.has(z.no);
+        return `<div class="at${one ? " one" : ""}${kaz ? " kaz" : ""}"><span class="no">${z.no}</span>
+          <div class="ad"><b>${e(z.at)}</b><small>${e(z.jokey)} ${form(z.son6)}${kaz ? '<span class="fark kaz">Kazandı</span>' : one ? '<span class="fark">Veri daha yüksek</span>' : ""}</small></div>
+          <div class="cubuklar"><div class="cubuk h"><span class="yol"><i style="width:${(100 * agf / mx).toFixed(0)}%"></i></span><span>${k.agf_var === false ? "–" : "%" + yz(agf)}</span></div>
+            <div class="cubuk v"><span class="yol"><i style="width:${(100 * p0 / mx).toFixed(0)}%"></i></span><span>%${yz(p0)}</span></div></div>
+          <button class="takip" type="button" data-takip="${e(z.at)}" aria-pressed="${takipler.has(z.at)}" aria-label="${e(z.at)} takip"><svg viewBox="0 0 24 24">${IK.takip}</svg></button></div>`;
+      }).join("")}
+      <div class="dip">Halk: oynayanların verdiği şans. Veri: yalnız verimizin verdiği şans. Sola-sağa kaydırarak koşu değiştir.</div>
+    </article>`;
+}
+
+/* ---- Kuponum ---- */
+function kupon() {
+  const g = gun(), s = sehir(); if (!s) return `<div class="kart bos"><b>Bu gün yarış yok</b></div>`;
+  const alt = s.altililar || [];
+  if (durum.ai >= alt.length) durum.ai = 0;
+  const a = alt[durum.ai];
+  let govde = "", tut = 0, komb = 0, ne = "";
+  if (durum.kmod === "altili") {
+    if (!a) return ustSatir(alt) + `<div class="kart bos"><b>Bu şehirde altılı yok</b></div>`;
+    const ayakNo = [0, 1, 2, 3, 4, 5].map((i) => String(a.bas + i)).filter((no) => s.kosular[no]);
+    const key = `${g.tarih}|${s.slug}|${a.sira}`;
+    if (!durum.ksec || durum.kkey !== key) { const kp = (a.kuponlar || {}).kucuk; durum.ksec = ayakNo.map((no, i) => new Set(kp && kp.ayaklar[i] ? kp.ayaklar[i] : [sirali(s.kosular[no])[0].no])); durum.kkey = key; }
+    const ap = ayakNo.map((no, i) => kapsam(s.kosular[no], [...durum.ksec[i]]));
+    tut = ap.reduce((x, y) => x * y, 1); komb = durum.ksec.reduce((t, x) => t * x.size, 1); ne = `${a.sira}. altılı · ${komb} kombinasyon`;
+    govde = ayakNo.map((no, i) => { const kn = s.kosular[no], r = sonuc(g, s, no), w = r ? new Set(r.kazananlar || [r.no]) : null;
+      return `<div class="ayak"><h4>${i + 1}. ayak <span>${no}. koşu · ${r ? "bitti" : saat(kn.saat)}</span><em>%${yz(ap[i])}</em></h4>
+      <div class="secim">${sirali(kn).map((z) => `<button type="button" data-ayak="${i}" data-no="${z.no}" aria-pressed="${durum.ksec[i].has(z.no)}" title="${e(z.at)}"${w && w.has(z.no) ? ' class="kaz"' : ""}><b>${z.no}</b><small>%${yz(z.p)}</small></button>`).join("")}</div></div>`; }).join("");
+  } else {
+    const n = nolar(s); if (!n.includes(durum.kosu)) durum.kosu = siradakiKosu(s);
+    const k = s.kosular[durum.kosu], sec = k.atlar.filter((z) => durum.isec.has(z.no));
+    for (let x = 0; x < sec.length; x++) for (let y = x + 1; y < sec.length; y++) { const A = sec[x].p, B = sec[y].p; tut += A * B / (1 - A) + B * A / (1 - B); }
+    tut = Math.min(1, tut); komb = sec.length * (sec.length - 1) / 2; ne = `${durum.kosu}. koşu ikili · ${komb} kombinasyon`;
+    govde = `<div class="ayak"><h4>Koşu <span>seçtiğin iki at ilk ikiye girmeli</span></h4><div class="secim">${n.map((no) => `<button type="button" data-kosu="${no}" aria-pressed="${no === durum.kosu}"><b>${no}</b><small>${saat(s.kosular[no].saat)}</small></button>`).join("")}</div></div>
+      <div class="ayak"><div class="secim uzun">${sirali(k).map((z) => `<button type="button" data-ikili="${z.no}" aria-pressed="${durum.isec.has(z.no)}"><b>${z.no}</b><span>${e(z.at)}</span><small>%${yz(z.p)}</small></button>`).join("")}</div></div>`;
+  }
+  const kac = tut > 0 ? Math.max(1, Math.round(1 / tut)) : 0;
+  return ustSatir(alt) + `<div class="kart">${govde}</div>
+    <div class="sonuc" aria-live="polite"><span class="buyuk">%${yz(tut, tut > 0 && tut < 0.1 ? 1 : 0)}</span><span><b>${kac ? (kac === 1 ? "Çok büyük ihtimalle tutar" : `${kac} kuponda 1 tutar`) : "İki at seç"}</b><small>${ne}</small></span></div>`;
+}
+function ustSatir(alt) {
+  return `<div class="secimler">${gunCipleri()}${sehirCipleri()}</div>
+    <div class="ust-satir"><div class="sekme" role="group" aria-label="Tür"><button type="button" data-kmod="altili" aria-pressed="${durum.kmod === "altili"}">Altılı</button><button type="button" data-kmod="ikili" aria-pressed="${durum.kmod === "ikili"}">İkili</button></div>
+      ${durum.kmod === "altili" && alt.length > 1 ? `<div class="sehir" role="group" aria-label="Altılı" style="margin:0">${alt.map((a, i) => `<button type="button" data-altili="${i}" aria-pressed="${i === durum.ai}">${a.sira}. altılı</button>`).join("")}</div>` : ""}
+      ${durum.kmod === "altili" ? `<span class="bag"><button type="button" data-hazir="bizim">Bizim kupon</button><button type="button" data-hazir="tek">Hepsi tek</button></span>` : ""}</div>`;
+}
+
+/* ---- Karne ---- */
+function karne() {
+  const g = V.gunler.find((x, i) => i > 0 && x.sehirler.some((s) => nolar(s).some((no) => sonuc(x, s, no)))) || V.gunler[1];
+  const kutular = g ? g.sehirler.map((s) => {
+    const L = nolar(s).map((no) => { const r = sonuc(g, s, no); if (!r) return null; const k = s.kosular[no], top = sirali(k)[0], w = k.atlar.find((z) => z.no === r.no);
+      const kaz = r.kazananlar || [r.no]; return { no, top, r, w, bildi: kaz.includes(top.no), ilk3: (r.sira || []).slice(0, 3).includes(top.no) }; }).filter(Boolean);
+    if (!L.length) return "";
+    const b = L.filter((x) => x.bildi).length, u = L.filter((x) => x.ilk3 || x.bildi).length;
+    return `<div class="kart"><div class="liste-bas"><h3>${tarihYaz(g.tarih).split(" ").slice(0, 2).join(" ")} · ${e(s.ad)}</h3><span>${L.length} koşu · ${b} birinci · ${u} ilk üçte</span></div>
+      ${L.map((x) => `<div class="satir"><span class="k">${x.no}. koşu</span><span>${e(x.top.at)} %${yz(x.top.p)}${x.bildi ? "" : `<small>Kazanan: ${e(x.r.at)}${x.w ? ` (bizde %${yz(x.w.p)})` : ""}</small>`}</span>
+        <span class="durum ${x.bildi ? "ok" : x.ilk3 ? "yari" : "yok"}">${x.bildi ? "Bildi" : x.ilk3 ? "İlk 3" : "Tutmadı"}</span></div>`).join("")}</div>`; }).join("") : "";
+  const kal = (V.istatistik && V.istatistik.kalibrasyon) || [];
+  const bins = kal.filter((b) => b.n >= 100 && parseInt(b.aralik.slice(1)) >= 10), o = kal.find((b) => b.aralik === "%30+");
+  return kutular + (bins.length ? `<div class="kart"><div class="liste-bas"><h3>Dediğimiz tutuyor mu?</h3><span>yeşil: dediğimiz · koyu: gerçekleşen</span></div>
+    <div class="kal">${bins.map((b) => `<div class="kal-satir"><span>${b.aralik.replace("+", "")}</span><span class="ik"><i class="d" style="width:${Math.min(100, b.tahmin / 80 * 100).toFixed(0)}%"></i><i class="g" style="width:${Math.min(100, b.gercek / 80 * 100).toFixed(0)}%"></i></span></div>`).join("")}</div>
+    ${o ? `<p class="kal-not">%${Math.round(o.tahmin)} şans verdiğimiz atların %${Math.round(o.gercek)}'ü kazandı.</p>` : ""}</div>` : "");
+}
+
+/* ---- Takip ---- */
+function takip() {
+  if (!takipler.size) return `<div class="kart bos"><b>Takip listen boş</b>Yarış kartında bir atın yanındaki yıldıza dokun. Koştuğu gün burada ve en üstte görünür.</div>`;
+  const bt = bugunTakip();
+  return `<div class="kart"><div class="liste-bas"><h3>Takip ettiğin atlar</h3><span>${takipler.size} at · bu telefonda saklanır</span></div>
+    ${[...takipler].map((ad) => { const b = bt.find((x) => x.z.at === ad);
+      return `<div class="satir"><span class="k">${b ? `${b.no}. koşu` : "–"}</span><span>${e(ad)}<small>${b ? `Bugün ${e(b.s.ad)} · ${saat(b.k.saat)}` : "Bugün koşmuyor"}</small></span>
+        ${b ? `<button class="durum yari" type="button" data-git="0|${b.s.slug}|${b.no}" style="border:0">Göster</button>` : `<button class="takip" type="button" data-takip="${e(ad)}" aria-pressed="true" aria-label="Takipten çıkar"><svg viewBox="0 0 24 24">${IK.takip}</svg></button>`}</div>`; }).join("")}</div>`;
+}
+
+const CIZ = { yaris, kupon, karne, takip };
+function ciz() {
+  menuCiz();
+  document.getElementById("govde").innerHTML = CIZ[durum.gor]();
+  const ak = document.querySelector('#serit [aria-current="true"]');
+  if (ak) { const sr = ak.parentElement; sr.scrollLeft = ak.offsetLeft - sr.clientWidth / 2 + ak.clientWidth / 2; }
+}
+document.addEventListener("click", (ev) => {
+  const t = ev.target.closest("button"); if (!t || !V) return;
+  const d = t.dataset;
+  if (d.gor) { durum.gor = d.gor; window.scrollTo({ top: 0 }); }
+  else if (d.gun) gunSec(+d.gun);
+  else if (d.sehir) { durum.sh = d.sehir; durum.kosu = siradakiKosu(sehir()); durum.isec = new Set(); durum.ai = 0; }
+  else if (d.kosu) { durum.kosu = d.kosu; durum.isec = new Set(); }
+  else if (d.adim) { const n = nolar(sehir()), i = n.indexOf(durum.kosu) + +d.adim; if (n[i]) durum.kosu = n[i]; }
+  else if (d.takip) { takipler.has(d.takip) ? takipler.delete(d.takip) : takipler.add(d.takip); takipKaydet(); }
+  else if (d.git) { const [gi, sh, no] = d.git.split("|"); durum.gor = "yaris"; durum.gi = +gi; durum.sh = sh; durum.kosu = no; }
+  else if (d.kmod) durum.kmod = d.kmod;
+  else if (d.altili) durum.ai = +d.altili;
+  else if (d.hazir) { durum.ksec = null; ciz(); if (d.hazir === "tek") { const s = sehir(), a = s.altililar[durum.ai]; durum.ksec = durum.ksec.map((_, i) => new Set([sirali(s.kosular[String(a.bas + i)])[0].no])); } }
+  else if (d.ayak) { const st = durum.ksec[+d.ayak], no = +d.no; st.has(no) ? (st.size > 1 && st.delete(no)) : st.add(no); }
+  else if (d.ikili) { const no = +d.ikili; durum.isec.has(no) ? durum.isec.delete(no) : durum.isec.add(no); }
+  else return;
+  ciz();
+});
+let x0 = null, y0 = null;
+document.addEventListener("touchstart", (ev) => { if (ev.target.closest("#kosuKart")) { x0 = ev.touches[0].clientX; y0 = ev.touches[0].clientY; } }, { passive: true });
+document.addEventListener("touchend", (ev) => {
+  if (x0 == null) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { const n = nolar(sehir()), i = n.indexOf(durum.kosu) + (dx < 0 ? 1 : -1); if (n[i]) { durum.kosu = n[i]; ciz(); } }
+});
+fetch("/veri.json", { cache: "no-cache" }).then((r) => r.json()).then((v) => {
+  V = v; const s = gun().sehirler[0]; durum.sh = s && s.slug; durum.kosu = s && siradakiKosu(s); ciz();
+}).catch(() => { document.getElementById("govde").innerHTML = `<div class="kart bos"><b>Veri yüklenemedi</b>Sayfayı yenilemeyi dene.</div>`; });
+})();
+</script>
+
+</body>
+</html>
