@@ -23,7 +23,7 @@
 - 1. koşu (14.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 1 YİĞİT NUR, kazanma şansı %51; sürpriz ihtimali %19. Sonuç: kazanan 1 YİĞİT NUR.
 - 2. koşu (15.00 · ŞARTLI 5/Dişi · 3 ve Yukarı İngilizler · 1600 m · Kum): favori 4 LOVE WAY, kazanma şansı %32; sürpriz ihtimali %31. Sonuç: kazanan 4 LOVE WAY.
 - 3. koşu (15.30 · Handikap 15/DHÖW /H1 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 9 AĞAM URFALI, kazanma şansı %17; sürpriz ihtimali %58. Sonuç: kazanan 1 AFŞINTAY.
-- 4. koşu (16.00 · ŞARTLI 4/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 10 HÜRKAL, kazanma şansı %41; sürpriz ihtimali %32.
+- 4. koşu (16.00 · ŞARTLI 4/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 10 HÜRKAL, kazanma şansı %41; sürpriz ihtimali %32. Sonuç: kazanan 2 BABA KUNTER.
 - 5. koşu (16.30 · G 3/DHT · 4 ve Yukarı Araplar · 1600 m · Kum): favori 7 BEYAZIŞIK, kazanma şansı %40; sürpriz ihtimali %26.
 - 6. koşu (17.00 · Handikap 14/Dişi /H2 · 2 Yaşlı İngilizler · 1600 m · Kum): favori 5 LADY RIVELYA, kazanma şansı %42; sürpriz ihtimali %14.
 - 7. koşu (17.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 2 AHMOZE, kazanma şansı %38; sürpriz ihtimali %38.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 29.11.2026 15:48
+Güncellendi: 29.11.2026 16:11
