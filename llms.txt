@@ -31,7 +31,7 @@
 
 ### Adana
 - 1. koşu (17.15 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 ARKANBERK, kazanma şansı %43; sürpriz ihtimali %14. Sonuç: kazanan 1 ARKANBERK.
-- 2. koşu (17.45 · ŞARTLI 4/DHÖ/Dişi · 4 ve Yukarı Araplar · 2100 m · Kum): favori 6 GAYECAN, kazanma şansı %24; sürpriz ihtimali %39.
+- 2. koşu (17.45 · ŞARTLI 4/DHÖ/Dişi · 4 ve Yukarı Araplar · 2100 m · Kum): favori 6 GAYECAN, kazanma şansı %24; sürpriz ihtimali %39. Sonuç: kazanan 6 GAYECAN.
 - 3. koşu (18.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 GÖNÜL SARAYI, kazanma şansı %27; sürpriz ihtimali %33.
 - 4. koşu (19.00 · ŞARTLI 5/DHÖW · 4 Yaşlı Araplar · 1500 m · Sentetik): favori 9 TAYYAR BEY, kazanma şansı %40; sürpriz ihtimali %30.
 - 5. koşu (19.30 · Handikap 21 /H1 · 3 ve Yukarı İngilizler · 1300 m · Kum): favori 2 NIGHTFLYERS, kazanma şansı %23; sürpriz ihtimali %45.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 29.11.2026 17:49
+Güncellendi: 29.11.2026 17:59
