@@ -26,19 +26,19 @@
 - 4. koşu (16.00 · ŞARTLI 4/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 10 HÜRKAL, kazanma şansı %41; sürpriz ihtimali %32. Sonuç: kazanan 2 BABA KUNTER.
 - 5. koşu (16.30 · G 3/DHT · 4 ve Yukarı Araplar · 1600 m · Kum): favori 7 BEYAZIŞIK, kazanma şansı %40; sürpriz ihtimali %26. Sonuç: kazanan 6 VARLIK EFESİ.
 - 6. koşu (17.00 · Handikap 14/Dişi /H2 · 2 Yaşlı İngilizler · 1600 m · Kum): favori 5 LADY RIVELYA, kazanma şansı %42; sürpriz ihtimali %14. Sonuç: kazanan 5 LADY RIVELYA.
-- 7. koşu (17.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 2 AHMOZE, kazanma şansı %38; sürpriz ihtimali %38.
+- 7. koşu (17.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 2 AHMOZE, kazanma şansı %38; sürpriz ihtimali %38. Sonuç: kazanan 4 BİTTER ÇİKOLATA.
 - 8. koşu (18.00 · Handikap 15 /H1 · 3 Yaşlı İngilizler · 2200 m · Kum): favori 6 ZİYA KARDEŞLER, kazanma şansı %46; sürpriz ihtimali %24.
 
 ### Adana
 - 1. koşu (17.15 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 ARKANBERK, kazanma şansı %43; sürpriz ihtimali %14. Sonuç: kazanan 1 ARKANBERK.
 - 2. koşu (17.45 · ŞARTLI 4/DHÖ/Dişi · 4 ve Yukarı Araplar · 2100 m · Kum): favori 6 GAYECAN, kazanma şansı %24; sürpriz ihtimali %39.
-- 3. koşu (18.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 GÖNÜL SARAYI, kazanma şansı %27; sürpriz ihtimali %32.
+- 3. koşu (18.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 GÖNÜL SARAYI, kazanma şansı %27; sürpriz ihtimali %33.
 - 4. koşu (19.00 · ŞARTLI 5/DHÖW · 4 Yaşlı Araplar · 1500 m · Sentetik): favori 9 TAYYAR BEY, kazanma şansı %40; sürpriz ihtimali %30.
-- 5. koşu (19.30 · Handikap 21 /H1 · 3 ve Yukarı İngilizler · 1300 m · Kum): favori 2 NIGHTFLYERS, kazanma şansı %23; sürpriz ihtimali %44.
-- 6. koşu (20.00 · KV-8 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 3 FIRE OF TYGAR, kazanma şansı %41; sürpriz ihtimali %22.
+- 5. koşu (19.30 · Handikap 21 /H1 · 3 ve Yukarı İngilizler · 1300 m · Kum): favori 2 NIGHTFLYERS, kazanma şansı %23; sürpriz ihtimali %45.
+- 6. koşu (20.00 · KV-8 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 3 FIRE OF TYGAR, kazanma şansı %42; sürpriz ihtimali %21.
 - 7. koşu (20.30 · Handikap 14/DHÖW /H1 · 4 Yaşlı Araplar · 1800 m · Kum): favori 2 UMUTSER, kazanma şansı %39; sürpriz ihtimali %18.
 - 8. koşu (21.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1300 m · Kum): favori 4 RAYNART, kazanma şansı %46; sürpriz ihtimali %6.
-- 9. koşu (21.30 · ŞARTLI 5/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 5 PİRNAZIN KIZI, kazanma şansı %22; sürpriz ihtimali %39.
+- 9. koşu (21.30 · ŞARTLI 5/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 5 PİRNAZIN KIZI, kazanma şansı %22; sürpriz ihtimali %40.
 
 ## Sayfalar
 
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 29.11.2026 17:28
+Güncellendi: 29.11.2026 17:49
