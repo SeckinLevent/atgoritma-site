@@ -30,7 +30,7 @@
 - 8. koşu (17.00 · Handikap 15 /H2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 3 MERCİA, kazanma şansı %25; sürpriz ihtimali %44. Sonuç: kazanan 3 MERCİA.
 
 ### Şanlıurfa
-- 1. koşu (18.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 7 RÜZGARLIHAN, kazanma şansı %41; sürpriz ihtimali %36.
+- 1. koşu (18.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 7 RÜZGARLIHAN, kazanma şansı %41; sürpriz ihtimali %36. Sonuç: kazanan 15 VARTUHİM.
 - 2. koşu (18.30 · ŞARTLI 2 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 4 SON ZAYN, kazanma şansı %35; sürpriz ihtimali %27.
 - 3. koşu (19.00 · Handikap 15/DHÖW /H3 · 4 ve Yukarı Araplar · 1800 m · Kum): favori 8 ZIMBA GİBİ, kazanma şansı %19; sürpriz ihtimali %52.
 - 4. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 6 DOKTOR MEMO, kazanma şansı %24; sürpriz ihtimali %47.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 30.11.2026 17:48
+Güncellendi: 30.11.2026 18:18
