@@ -20,7 +20,7 @@
 ## 30.11.2026 programı: yapay zekânın favorileri
 
 ### Bursa
-- 1. koşu (13.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 DRAGON FURIOUS, kazanma şansı %27; sürpriz ihtimali %33.
+- 1. koşu (13.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 DRAGON FURIOUS, kazanma şansı %27; sürpriz ihtimali %33. Sonuç: kazanan 5 ROGER KING.
 - 2. koşu (14.00 · ŞARTLI 5/Y2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 5 ULTRA FAST, kazanma şansı %35; sürpriz ihtimali %26.
 - 3. koşu (14.30 · ŞARTLI 5/DHT · 3 Yaşlı Araplar · 1300 m · Kum): favori 7 ROSİCAN, kazanma şansı %30; sürpriz ihtimali %41.
 - 4. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 STEEL WINGS, kazanma şansı %27; sürpriz ihtimali %34.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 30.11.2026 13:16
+Güncellendi: 30.11.2026 13:43
