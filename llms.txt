@@ -20,24 +20,24 @@
 ## 30.11.2026 programı: yapay zekânın favorileri
 
 ### Bursa
-- 1. koşu (13.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 DRAGON FURIOUS, kazanma şansı %35; sürpriz ihtimali %30.
-- 2. koşu (14.00 · ŞARTLI 5/Y2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 5 ULTRA FAST, kazanma şansı %33; sürpriz ihtimali %36.
-- 3. koşu (14.30 · ŞARTLI 5/DHT · 3 Yaşlı Araplar · 1300 m · Kum): favori 2 KAFKAS YÜREKLİ, kazanma şansı %24; sürpriz ihtimali %46.
-- 4. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 2 SHADOW GENIUS, kazanma şansı %26; sürpriz ihtimali %48.
-- 5. koşu (15.30 · KV-7/DHT · 4 ve Yukarı Araplar · 1400 m · Kum): favori 5 NEVERLAND, kazanma şansı %38; sürpriz ihtimali %28.
-- 6. koşu (16.00 · KV-6 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 1 VİTE VİTE, kazanma şansı %34; sürpriz ihtimali %25.
-- 7. koşu (16.30 · ŞARTLI 5/DHÖW · 4 Yaşlı Araplar · 1900 m · Kum): favori 4 TANTARIK, kazanma şansı %27; sürpriz ihtimali %34.
-- 8. koşu (17.00 · Handikap 15 /H2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 3 MERCİA, kazanma şansı %39; sürpriz ihtimali %40.
+- 1. koşu (13.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 DRAGON FURIOUS, kazanma şansı %23; sürpriz ihtimali %40.
+- 2. koşu (14.00 · ŞARTLI 5/Y2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 5 ULTRA FAST, kazanma şansı %26; sürpriz ihtimali %40.
+- 3. koşu (14.30 · ŞARTLI 5/DHT · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 BALKIBEY, kazanma şansı %24; sürpriz ihtimali %36.
+- 4. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 STEEL WINGS, kazanma şansı %37; sürpriz ihtimali %27.
+- 5. koşu (15.30 · KV-7/DHT · 4 ve Yukarı Araplar · 1400 m · Kum): favori 5 NEVERLAND, kazanma şansı %28; sürpriz ihtimali %20.
+- 6. koşu (16.00 · KV-6 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 2 WEST KENAN, kazanma şansı %30; sürpriz ihtimali %26.
+- 7. koşu (16.30 · ŞARTLI 5/DHÖW · 4 Yaşlı Araplar · 1900 m · Kum): favori 5 AÇAKIZ, kazanma şansı %24; sürpriz ihtimali %28.
+- 8. koşu (17.00 · Handikap 15 /H2 · 3 ve Yukarı İngilizler · 1400 m · Kum): favori 3 MERCİA, kazanma şansı %19; sürpriz ihtimali %57.
 
 ### Şanlıurfa
-- 1. koşu (18.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 1 PİRİM ÖZER, kazanma şansı %27; sürpriz ihtimali %43.
-- 2. koşu (18.30 · ŞARTLI 2 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 4 SON ZAYN, kazanma şansı %39; sürpriz ihtimali %26.
-- 3. koşu (19.00 · Handikap 15/DHÖW /H3 · 4 ve Yukarı Araplar · 1800 m · Kum): favori 6 POWER OF RED, kazanma şansı %30; sürpriz ihtimali %43.
-- 4. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 2 MİRZACAN, kazanma şansı %21; sürpriz ihtimali %53.
-- 5. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 1300 m · Kum): favori 11 ÖZAYDIN, kazanma şansı %23; sürpriz ihtimali %49.
-- 6. koşu (20.30 · Handikap 15 /H3 · 3 ve Yukarı İngilizler · 1200 m · Kum): favori 13 MANY MORE, kazanma şansı %15; sürpriz ihtimali %59.
-- 7. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 9 ALİYE ANA, kazanma şansı %31; sürpriz ihtimali %44.
-- 8. koşu (21.30 · ŞARTLI 4/DHÖW · 4 Yaşlı Araplar · 1400 m · Kum): favori 1 BİÇERROZA, kazanma şansı %20; sürpriz ihtimali %57.
+- 1. koşu (18.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 1 PİRİM ÖZER, kazanma şansı %36; sürpriz ihtimali %28.
+- 2. koşu (18.30 · ŞARTLI 2 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 1 ARATŞAH, kazanma şansı %40; sürpriz ihtimali %17.
+- 3. koşu (19.00 · Handikap 15/DHÖW /H3 · 4 ve Yukarı Araplar · 1800 m · Kum): favori 7 SON AKTAŞ, kazanma şansı %15; sürpriz ihtimali %58.
+- 4. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 1 DOĞANIN ASLANI, kazanma şansı %18; sürpriz ihtimali %53.
+- 5. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 1300 m · Kum): favori 11 ÖZAYDIN, kazanma şansı %38; sürpriz ihtimali %35.
+- 6. koşu (20.30 · Handikap 15 /H3 · 3 ve Yukarı İngilizler · 1200 m · Kum): favori 7 GOLDEN COOGER, kazanma şansı %17; sürpriz ihtimali %52.
+- 7. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 DENİZBERK, kazanma şansı %41; sürpriz ihtimali %20.
+- 8. koşu (21.30 · ŞARTLI 4/DHÖW · 4 Yaşlı Araplar · 1400 m · Kum): favori 1 BİÇERROZA, kazanma şansı %30; sürpriz ihtimali %35.
 
 ## Sayfalar
 
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 30.11.2026 08:45
+Güncellendi: 30.11.2026 09:27
