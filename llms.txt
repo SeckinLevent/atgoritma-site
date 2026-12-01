@@ -37,7 +37,7 @@
 - 4. koşu (20.00 · ŞARTLI 3/DHÖ · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 3 DEĞERHAN, kazanma şansı %45; sürpriz ihtimali %26. Sonuç: kazanan 3 DEĞERHAN.
 - 5. koşu (20.30 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2100 m · Sentetik): favori 2 THUNDER HORSE, kazanma şansı %32; sürpriz ihtimali %25. Sonuç: kazanan 2 THUNDER HORSE.
 - 6. koşu (21.00 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 6 KUT YILDIZI, kazanma şansı %25; sürpriz ihtimali %38. Sonuç: kazanan 5 EVENSTAR.
-- 7. koşu (21.30 · Handikap 15/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 LİSENDORA, kazanma şansı %40; sürpriz ihtimali %37.
+- 7. koşu (21.30 · Handikap 15/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 LİSENDORA, kazanma şansı %40; sürpriz ihtimali %37. Sonuç: kazanan 3 MAEGELLE.
 
 ## Sayfalar
 
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 01.12.2026 21:17
+Güncellendi: 01.12.2026 21:45
