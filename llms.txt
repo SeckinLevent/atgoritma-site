@@ -20,15 +20,15 @@
 ## 1.12.2026 programı: yapay zekânın favorileri
 
 ### Adana
-- 1. koşu (14.00 · Handikap 14/DHÖW/Dişi /H2 · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 4 AHVES, kazanma şansı %24; sürpriz ihtimali %51.
-- 2. koşu (14.30 · SATIŞ 2 · 3 ve Yukarı İngilizler · 1800 m · Kum): favori 4 RAİNY SOİL, kazanma şansı %25; sürpriz ihtimali %38.
-- 3. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 CHASE HORIZON, kazanma şansı %29; sürpriz ihtimali %43.
-- 4. koşu (15.30 · Handikap 15 /H2 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 3 ŞAHAP BAŞKAN, kazanma şansı %28; sürpriz ihtimali %42.
-- 5. koşu (16.00 · Handikap 21 /H1 · 3 ve Yukarı İngilizler · 2100 m · Sentetik): favori 2 GOLDEN PROMISE, kazanma şansı %26; sürpriz ihtimali %51.
-- 6. koşu (16.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 DR NECO, kazanma şansı %20; sürpriz ihtimali %53.
-- 7. koşu (17.00 · Handikap 14/DHÖW/Dişi /H1 · 4 ve Yukarı Araplar · 1900 m · Sentetik): favori 1 KUZGUNİ YEŞİL, kazanma şansı %21; sürpriz ihtimali %53.
-- 8. koşu (17.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 2 BATTLE BORN, kazanma şansı %21; sürpriz ihtimali %52.
-- 9. koşu (18.00 · Kısa Vade Handikap 22/DHÖW /H1 · 4 ve Yukarı Araplar · 1200 m · Sentetik): favori 3 MUCİZE HAN, kazanma şansı %13; sürpriz ihtimali %64.
+- 1. koşu (14.00 · Handikap 14/DHÖW/Dişi /H2 · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 4 AHVES, kazanma şansı %27; sürpriz ihtimali %50.
+- 2. koşu (14.30 · SATIŞ 2 · 3 ve Yukarı İngilizler · 1800 m · Kum): favori 4 RAİNY SOİL, kazanma şansı %34; sürpriz ihtimali %35.
+- 3. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 CHASE HORIZON, kazanma şansı %18; sürpriz ihtimali %52.
+- 4. koşu (15.30 · Handikap 15 /H2 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 3 ŞAHAP BAŞKAN, kazanma şansı %37; sürpriz ihtimali %41.
+- 5. koşu (16.00 · Handikap 21 /H1 · 3 ve Yukarı İngilizler · 2100 m · Sentetik): favori 11 BİZON, kazanma şansı %32; sürpriz ihtimali %38.
+- 6. koşu (16.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 DR NECO, kazanma şansı %29; sürpriz ihtimali %47.
+- 7. koşu (17.00 · Handikap 14/DHÖW/Dişi /H1 · 4 ve Yukarı Araplar · 1900 m · Sentetik): favori 5 MERHAMET, kazanma şansı %45; sürpriz ihtimali %35.
+- 8. koşu (17.30 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 FOREVER DALLAS, kazanma şansı %40; sürpriz ihtimali %35.
+- 9. koşu (18.00 · Kısa Vade Handikap 22/DHÖW /H1 · 4 ve Yukarı Araplar · 1200 m · Sentetik): favori 1 KESKİN KUŞ, kazanma şansı %45; sürpriz ihtimali %35.
 
 ### Antalya
 - 1. koşu (18.30 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 1 AMERICAN BOY, kazanma şansı %16; sürpriz ihtimali %57.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 01.12.2026 08:44
+Güncellendi: 01.12.2026 09:26
