@@ -20,7 +20,7 @@
 ## 1.12.2026 programı: yapay zekânın favorileri
 
 ### Adana
-- 1. koşu (14.00 · Handikap 14/DHÖW/Dişi /H2 · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 4 AHVES, kazanma şansı %36; sürpriz ihtimali %34.
+- 1. koşu (14.00 · Handikap 14/DHÖW/Dişi /H2 · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 4 AHVES, kazanma şansı %36; sürpriz ihtimali %34. Sonuç: kazanan 7 BODRUM GÜLÜ.
 - 2. koşu (14.30 · SATIŞ 2 · 3 ve Yukarı İngilizler · 1800 m · Kum): favori 4 RAİNY SOİL, kazanma şansı %34; sürpriz ihtimali %22.
 - 3. koşu (15.00 · Maiden · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 CHASE HORIZON, kazanma şansı %31; sürpriz ihtimali %38.
 - 4. koşu (15.30 · Handikap 15 /H2 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 3 ŞAHAP BAŞKAN, kazanma şansı %45; sürpriz ihtimali %30.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 01.12.2026 14:01
+Güncellendi: 01.12.2026 14:16
