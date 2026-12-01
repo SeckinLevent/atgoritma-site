@@ -34,7 +34,7 @@
 - 1. koşu (18.30 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 7 GLOWWORM, kazanma şansı %17; sürpriz ihtimali %51. Sonuç: kazanan 3 RUPA.
 - 2. koşu (19.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 2 ÖZGÜNALP, kazanma şansı %37; sürpriz ihtimali %34. Sonuç: kazanan 6 KÖKŞUBAR.
 - 3. koşu (19.30 · KV-8/DHT · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 1 AKERBEY, kazanma şansı %33; sürpriz ihtimali %42. Sonuç: kazanan 1 AKERBEY.
-- 4. koşu (20.00 · ŞARTLI 3/DHÖ · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 3 DEĞERHAN, kazanma şansı %45; sürpriz ihtimali %26.
+- 4. koşu (20.00 · ŞARTLI 3/DHÖ · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 3 DEĞERHAN, kazanma şansı %45; sürpriz ihtimali %26. Sonuç: kazanan 3 DEĞERHAN.
 - 5. koşu (20.30 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2100 m · Sentetik): favori 2 THUNDER HORSE, kazanma şansı %32; sürpriz ihtimali %25.
 - 6. koşu (21.00 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 6 KUT YILDIZI, kazanma şansı %25; sürpriz ihtimali %38.
 - 7. koşu (21.30 · Handikap 15/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 LİSENDORA, kazanma şansı %40; sürpriz ihtimali %37.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 01.12.2026 19:49
+Güncellendi: 01.12.2026 20:18
