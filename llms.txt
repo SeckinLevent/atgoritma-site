@@ -31,7 +31,7 @@
 - 9. koşu (18.00 · Kısa Vade Handikap 22/DHÖW /H1 · 4 ve Yukarı Araplar · 1200 m · Sentetik): favori 3 MUCİZE HAN, kazanma şansı %21; sürpriz ihtimali %55. Sonuç: kazanan 16 CESURSOY.
 
 ### Antalya
-- 1. koşu (18.30 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 7 GLOWWORM, kazanma şansı %17; sürpriz ihtimali %51.
+- 1. koşu (18.30 · ŞARTLI 1 · 2 Yaşlı İngilizler · 1300 m · Sentetik): favori 7 GLOWWORM, kazanma şansı %17; sürpriz ihtimali %51. Sonuç: kazanan 3 RUPA.
 - 2. koşu (19.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 2 ÖZGÜNALP, kazanma şansı %37; sürpriz ihtimali %34.
 - 3. koşu (19.30 · KV-8/DHT · 3 Yaşlı Araplar · 1500 m · Sentetik): favori 1 AKERBEY, kazanma şansı %34; sürpriz ihtimali %41.
 - 4. koşu (20.00 · ŞARTLI 3/DHÖ · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 3 DEĞERHAN, kazanma şansı %44; sürpriz ihtimali %26.
@@ -52,4 +52,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 01.12.2026 18:29
+Güncellendi: 01.12.2026 18:47
