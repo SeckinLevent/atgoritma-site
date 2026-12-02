@@ -20,7 +20,7 @@
 ## 2.12.2026 programı: yapay zekânın favorileri
 
 ### İstanbul
-- 1. koşu (14.30 · ŞARTLI 4/DHÖ · 4 Yaşlı Araplar · 1400 m · Sentetik): favori 4 DOĞUYURT, kazanma şansı %38; sürpriz ihtimali %33.
+- 1. koşu (14.30 · ŞARTLI 4/DHÖ · 4 Yaşlı Araplar · 1400 m · Sentetik): favori 4 DOĞUYURT, kazanma şansı %38; sürpriz ihtimali %33. Sonuç: kazanan 4 DOĞUYURT.
 - 2. koşu (15.00 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Sentetik): favori 1 ÇINARALTI KIZI, kazanma şansı %29; sürpriz ihtimali %47.
 - 3. koşu (15.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Sentetik): favori 1 ALLER YILDIZI, kazanma şansı %29; sürpriz ihtimali %29.
 - 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 8 TUTKUNLAR, kazanma şansı %26; sürpriz ihtimali %38.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 02.12.2026 14:17
+Güncellendi: 02.12.2026 14:40
