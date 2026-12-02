@@ -20,25 +20,25 @@
 ## 2.12.2026 programı: yapay zekânın favorileri
 
 ### İstanbul
-- 1. koşu (14.30 · ŞARTLI 4/DHÖ · 4 Yaşlı Araplar · 1400 m · Kum): favori 4 DOĞUYURT, kazanma şansı %23; sürpriz ihtimali %44.
-- 2. koşu (15.00 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 1 ÇINARALTI KIZI, kazanma şansı %43; sürpriz ihtimali %38.
-- 3. koşu (15.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 1 ALLER YILDIZI, kazanma şansı %38; sürpriz ihtimali %29.
+- 1. koşu (14.30 · ŞARTLI 4/DHÖ · 4 Yaşlı Araplar · 1400 m · Kum): favori 4 DOĞUYURT, kazanma şansı %25; sürpriz ihtimali %44.
+- 2. koşu (15.00 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 1 ÇINARALTI KIZI, kazanma şansı %41; sürpriz ihtimali %40.
+- 3. koşu (15.30 · Maiden/DHÖW/Dişi · 3 Yaşlı Araplar · 1400 m · Kum): favori 1 ALLER YILDIZI, kazanma şansı %37; sürpriz ihtimali %30.
 - 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 8 TUTKUNLAR, kazanma şansı %20; sürpriz ihtimali %53.
 - 5. koşu (16.30 · Kısa Vade Handikap 22 /H1 · 3 ve Yukarı İngilizler · 2000 m · Sentetik): favori 7 SOCIAL BEE, kazanma şansı %24; sürpriz ihtimali %37.
-- 6. koşu (17.00 · KV-8/DHT · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 2 GÖKMETE, kazanma şansı %39; sürpriz ihtimali %19.
+- 6. koşu (17.00 · KV-8/DHT · 4 ve Yukarı Araplar · 1400 m · Sentetik): favori 2 GÖKMETE, kazanma şansı %41; sürpriz ihtimali %19.
 - 7. koşu (17.30 · Handikap 14/Dişi /H2 · 2 Yaşlı İngilizler · 1300 m · Kum): favori 3 ANY GIVEN SUNDAY, kazanma şansı %32; sürpriz ihtimali %26.
 - 8. koşu (18.00 · Handikap 15 /H1 · 3 Yaşlı İngilizler · 1500 m · Sentetik): favori 5 PRENS EGE, kazanma şansı %14; sürpriz ihtimali %60.
 
 ### Şanlıurfa
-- 1. koşu (17.15 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 3 BALİ GIRL, kazanma şansı %37; sürpriz ihtimali %23.
+- 1. koşu (17.15 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 3 BALİ GIRL, kazanma şansı %30; sürpriz ihtimali %32.
 - 2. koşu (17.45 · Handikap 15/DHÖ /H3 · 4 ve Yukarı Araplar · 1200 m · Kum): favori 10 TURBO BEYİ, kazanma şansı %21; sürpriz ihtimali %52.
-- 3. koşu (18.30 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 11 MYSARIA, kazanma şansı %18; sürpriz ihtimali %60.
-- 4. koşu (19.00 · Handikap 13/DHÖW /H3 · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 ÖZTÜRK PINARI, kazanma şansı %36; sürpriz ihtimali %43.
-- 5. koşu (19.30 · ŞARTLI 5/Dişi · 3 ve Yukarı İngilizler · 1800 m · Kum): favori 8 ELELE, kazanma şansı %12; sürpriz ihtimali %65.
-- 6. koşu (20.00 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 8 MY MIRAGE, kazanma şansı %38; sürpriz ihtimali %42.
-- 7. koşu (20.30 · ŞARTLI 5/DHÖW/Dişi · 4 ve Yukarı Araplar · 1900 m · Kum): favori 8 SÜRATLİ KIZ, kazanma şansı %37; sürpriz ihtimali %26.
-- 8. koşu (21.00 · Handikap 14 /H3/Y2 · 3 ve Yukarı İngilizler · 1700 m · Kum): favori 4 LORD SEYFO, kazanma şansı %40; sürpriz ihtimali %27.
-- 9. koşu (21.30 · Handikap 14 /H3 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 12 KİKAZARU, kazanma şansı %16; sürpriz ihtimali %60.
+- 3. koşu (18.30 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 1 IRRITABLE GIRL, kazanma şansı %11; sürpriz ihtimali %67.
+- 4. koşu (19.00 · Handikap 13/DHÖW /H3 · 3 Yaşlı Araplar · 1300 m · Kum): favori 1 ÖZTÜRK PINARI, kazanma şansı %38; sürpriz ihtimali %37.
+- 5. koşu (19.30 · ŞARTLI 5/Dişi · 3 ve Yukarı İngilizler · 1800 m · Kum): favori 8 ELELE, kazanma şansı %12; sürpriz ihtimali %66.
+- 6. koşu (20.00 · Maiden/Dişi · 2 Yaşlı İngilizler · 1300 m · Kum): favori 7 MI OJOS OLIVA, kazanma şansı %20; sürpriz ihtimali %44.
+- 7. koşu (20.30 · ŞARTLI 5/DHÖW/Dişi · 4 ve Yukarı Araplar · 1900 m · Kum): favori 8 SÜRATLİ KIZ, kazanma şansı %42; sürpriz ihtimali %27.
+- 8. koşu (21.00 · Handikap 14 /H3/Y2 · 3 ve Yukarı İngilizler · 1700 m · Kum): favori 4 LORD SEYFO, kazanma şansı %37; sürpriz ihtimali %28.
+- 9. koşu (21.30 · Handikap 14 /H3 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 12 KİKAZARU, kazanma şansı %14; sürpriz ihtimali %65.
 
 ## Sayfalar
 
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 02.12.2026 09:54
+Güncellendi: 02.12.2026 10:08
