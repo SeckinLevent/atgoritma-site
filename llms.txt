@@ -31,7 +31,7 @@
 
 ### Antalya
 - 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 AKÇİVİ (ön tahmin; kesin şans AGF oturunca).
-- 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 2 KING BALDWIN (ön tahmin; kesin şans AGF oturunca).
+- 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 8 OKLOHAMA (ön tahmin; kesin şans AGF oturunca).
 - 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 2 DENİZARES (ön tahmin; kesin şans AGF oturunca).
 - 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 1 KRAL YAZICI (ön tahmin; kesin şans AGF oturunca).
 - 5. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 10 İNCİ MELEK (ön tahmin; kesin şans AGF oturunca).
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 09:27
+Güncellendi: 03.12.2026 09:53
