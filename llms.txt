@@ -35,7 +35,7 @@
 - 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 2 DENİZARES, kazanma şansı %31; sürpriz ihtimali %23. Sonuç: kazanan 5 IMPERIAL GLOIRE.
 - 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 12 JET ÇELİK, kazanma şansı %20; sürpriz ihtimali %52. Sonuç: kazanan 3 BELALI CİBEK.
 - 5. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 3 ACAR ÇOCUK, kazanma şansı %24; sürpriz ihtimali %38. Sonuç: kazanan 2 AZRAKTAY.
-- 6. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 2200 m · Sentetik): favori 1 SARPER, kazanma şansı %25; sürpriz ihtimali %38.
+- 6. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 2200 m · Sentetik): favori 1 SARPER, kazanma şansı %25; sürpriz ihtimali %38. Sonuç: kazanan 5 MOTOR.
 - 7. koşu (20.30 · KV-7 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 3 SNOW LEOPARD, kazanma şansı %43; sürpriz ihtimali %19.
 - 8. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 BEKATA, kazanma şansı %27; sürpriz ihtimali %33.
 - 9. koşu (21.30 · Handikap 16 /H1 · 3 ve Yukarı İngilizler · 1200 m · Sentetik): favori 3 SPEEDTAIL, kazanma şansı %23; sürpriz ihtimali %44.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 19:49
+Güncellendi: 03.12.2026 20:18
