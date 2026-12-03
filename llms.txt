@@ -26,11 +26,11 @@
 - 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 1 SERİNTEPE (ön tahmin; kesin şans AGF oturunca).
 - 5. koşu (16.30 · Handikap 16/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 6 HOLY (ön tahmin; kesin şans AGF oturunca).
 - 6. koşu (17.00 · ŞARTLI 4/DHÖW/Dişi · 4 ve Yukarı Araplar · 1400 m · Kum): favori 6 COLEGA (ön tahmin; kesin şans AGF oturunca).
-- 7. koşu (17.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 3 FOÇA (ön tahmin; kesin şans AGF oturunca).
+- 7. koşu (17.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 6 CANDAN İLERİ (ön tahmin; kesin şans AGF oturunca).
 - 8. koşu (18.00 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2000 m · Kum): favori 2 SİSU (ön tahmin; kesin şans AGF oturunca).
 
 ### Antalya
-- 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 AKÇİVİ (ön tahmin; kesin şans AGF oturunca).
+- 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ (ön tahmin; kesin şans AGF oturunca).
 - 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 8 OKLOHAMA (ön tahmin; kesin şans AGF oturunca).
 - 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 2 DENİZARES (ön tahmin; kesin şans AGF oturunca).
 - 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 1 KRAL YAZICI (ön tahmin; kesin şans AGF oturunca).
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 10:34
+Güncellendi: 03.12.2026 10:59
