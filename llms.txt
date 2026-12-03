@@ -21,7 +21,7 @@
 
 ### İzmir
 - 1. koşu (14.30 · ŞARTLI 3 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 3 BOLD VOFİ, kazanma şansı %73; sürpriz ihtimali %12. Sonuç: kazanan 3 BOLD VOFİ.
-- 2. koşu (15.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 HIRÇIN DADAŞ, kazanma şansı %36; sürpriz ihtimali %19.
+- 2. koşu (15.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 HIRÇIN DADAŞ, kazanma şansı %36; sürpriz ihtimali %19. Sonuç: kazanan 3 FIRTINA FEDAİSİ.
 - 3. koşu (15.30 · Handikap 14/DHÖW /H1 · 4 Yaşlı Araplar · 1200 m · Kum): favori 4 GÖKDİL, kazanma şansı %28; sürpriz ihtimali %41.
 - 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 1 SERİNTEPE, kazanma şansı %24; sürpriz ihtimali %44.
 - 5. koşu (16.30 · Handikap 16/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 6 HOLY, kazanma şansı %38; sürpriz ihtimali %17.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 14:41
+Güncellendi: 03.12.2026 15:11
