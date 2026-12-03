@@ -30,7 +30,7 @@
 - 8. koşu (18.00 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2000 m · Kum): favori 2 SİSU, kazanma şansı %36; sürpriz ihtimali %36.
 
 ### Antalya
-- 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ, kazanma şansı %47; sürpriz ihtimali %26.
+- 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ, kazanma şansı %47; sürpriz ihtimali %26. Sonuç: kazanan 7 ÜNYE BEYİ.
 - 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 DRAGON IS FATHER, kazanma şansı %33; sürpriz ihtimali %36.
 - 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 3 FATHERSD, kazanma şansı %31; sürpriz ihtimali %26.
 - 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 12 JET ÇELİK, kazanma şansı %19; sürpriz ihtimali %52.
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 17:15
+Güncellendi: 03.12.2026 17:26
