@@ -21,13 +21,13 @@
 
 ### İzmir
 - 1. koşu (14.30 · ŞARTLI 3 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 3 BOLD VOFİ, kazanma şansı %73; sürpriz ihtimali %12.
-- 2. koşu (15.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 HIRÇIN DADAŞ, kazanma şansı %33; sürpriz ihtimali %23.
-- 3. koşu (15.30 · Handikap 14/DHÖW /H1 · 4 Yaşlı Araplar · 1200 m · Kum): favori 4 GÖKDİL, kazanma şansı %29; sürpriz ihtimali %40.
+- 2. koşu (15.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 HIRÇIN DADAŞ, kazanma şansı %36; sürpriz ihtimali %19.
+- 3. koşu (15.30 · Handikap 14/DHÖW /H1 · 4 Yaşlı Araplar · 1200 m · Kum): favori 4 GÖKDİL, kazanma şansı %28; sürpriz ihtimali %41.
 - 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 1 SERİNTEPE, kazanma şansı %24; sürpriz ihtimali %44.
-- 5. koşu (16.30 · Handikap 16/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 6 HOLY, kazanma şansı %37; sürpriz ihtimali %17.
-- 6. koşu (17.00 · ŞARTLI 4/DHÖW/Dişi · 4 ve Yukarı Araplar · 1400 m · Kum): favori 6 COLEGA, kazanma şansı %43; sürpriz ihtimali %27.
-- 7. koşu (17.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 3 FOÇA, kazanma şansı %24; sürpriz ihtimali %36.
-- 8. koşu (18.00 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2000 m · Kum): favori 2 SİSU, kazanma şansı %38; sürpriz ihtimali %33.
+- 5. koşu (16.30 · Handikap 16/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 6 HOLY, kazanma şansı %38; sürpriz ihtimali %17.
+- 6. koşu (17.00 · ŞARTLI 4/DHÖW/Dişi · 4 ve Yukarı Araplar · 1400 m · Kum): favori 6 COLEGA, kazanma şansı %43; sürpriz ihtimali %26.
+- 7. koşu (17.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 3 FOÇA, kazanma şansı %25; sürpriz ihtimali %36.
+- 8. koşu (18.00 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2000 m · Kum): favori 2 SİSU, kazanma şansı %38; sürpriz ihtimali %34.
 
 ### Antalya
 - 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ (ön tahmin; kesin şans AGF oturunca).
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 14:16
+Güncellendi: 03.12.2026 14:30
