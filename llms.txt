@@ -32,13 +32,13 @@
 ### Antalya
 - 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ, kazanma şansı %47; sürpriz ihtimali %26. Sonuç: kazanan 7 ÜNYE BEYİ.
 - 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 DRAGON IS FATHER, kazanma şansı %33; sürpriz ihtimali %36.
-- 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 3 FATHERSD, kazanma şansı %31; sürpriz ihtimali %26.
-- 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 12 JET ÇELİK, kazanma şansı %19; sürpriz ihtimali %52.
-- 5. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 BESNİ, kazanma şansı %24; sürpriz ihtimali %39.
-- 6. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 2200 m · Sentetik): favori 1 SARPER, kazanma şansı %27; sürpriz ihtimali %37.
-- 7. koşu (20.30 · KV-7 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 3 SNOW LEOPARD, kazanma şansı %43; sürpriz ihtimali %23.
-- 8. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 BEKATA, kazanma şansı %34; sürpriz ihtimali %27.
-- 9. koşu (21.30 · Handikap 16 /H1 · 3 ve Yukarı İngilizler · 1200 m · Sentetik): favori 3 SPEEDTAIL, kazanma şansı %25; sürpriz ihtimali %41.
+- 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 2 DENİZARES, kazanma şansı %31; sürpriz ihtimali %23.
+- 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 12 JET ÇELİK, kazanma şansı %20; sürpriz ihtimali %52.
+- 5. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 3 ACAR ÇOCUK, kazanma şansı %24; sürpriz ihtimali %38.
+- 6. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 2200 m · Sentetik): favori 1 SARPER, kazanma şansı %25; sürpriz ihtimali %38.
+- 7. koşu (20.30 · KV-7 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 3 SNOW LEOPARD, kazanma şansı %42; sürpriz ihtimali %22.
+- 8. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 BEKATA, kazanma şansı %33; sürpriz ihtimali %29.
+- 9. koşu (21.30 · Handikap 16 /H1 · 3 ve Yukarı İngilizler · 1200 m · Sentetik): favori 3 SPEEDTAIL, kazanma şansı %24; sürpriz ihtimali %42.
 
 ## Sayfalar
 
@@ -53,4 +53,4 @@
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
 
-Güncellendi: 03.12.2026 17:41
+Güncellendi: 03.12.2026 17:47
