@@ -8,12 +8,18 @@
 - Yapay zekânın 1. seçimi %33,2 kazandı; AGF favorisi %31,2.
 - Kazanan %65,2 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,0).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 04.12.2026 11:08
+Güncellendi: 04.12.2026 13:34
 
 ## Bugünün programı (4.12.2026)
 
 ### Antalya: 7 koşu, ilk koşu 15.00 · https://atgoritma.com/tahmin/2026-12-04/antalya/
-- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 13.30) yayımlanır.
+- 1. koşu (15.00 · Handikap 16/DHÖW /H1 · 2000 m · Kum): yapay zekânın favorisi 1 ATEŞ REİSİ, kazanma şansı %36; sürpriz ihtimali %30.
+- 2. koşu (15.30 · Maiden/DHÖW/Dişi · 1300 m · Kum): yapay zekânın favorisi 9 MOSKOVALI TANYA, kazanma şansı %34; sürpriz ihtimali %41.
+- 3. koşu (16.00 · ŞARTLI 4/DHÖW/Dişi · 1600 m · Sentetik): yapay zekânın favorisi 8 MİSS KÜBRA, kazanma şansı %15; sürpriz ihtimali %57.
+- 4. koşu (16.30 · Handikap 16 /H1 · 2100 m · Kum): yapay zekânın favorisi 3 KING MAHİR, kazanma şansı %30; sürpriz ihtimali %31.
+- 5. koşu (17.00 · ŞARTLI 4 · 1400 m · Kum): yapay zekânın favorisi 4 KING YILDIRIM, kazanma şansı %41; sürpriz ihtimali %9.
+- 6. koşu (17.30 · Maiden/DHÖW/Dişi · 1300 m · Kum): yapay zekânın favorisi 5 GÖREN ABLA, kazanma şansı %57; sürpriz ihtimali %26.
+- 7. koşu (18.00 · Handikap 14/DHÖW /H2 · 1400 m · Sentetik): yapay zekânın favorisi 3 KARAKÖPRÜ ATEŞİ, kazanma şansı %23; sürpriz ihtimali %53.
 
 ### İzmir: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-04/izmir/
 - Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.15) yayımlanır.
@@ -48,4 +54,4 @@ Güncellendi: 04.12.2026 11:08
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 04.12.2026 11:08
+Güncellendi: 04.12.2026 13:34
