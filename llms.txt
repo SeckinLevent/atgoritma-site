@@ -2,6 +2,22 @@
 
 > Atgoritma, Türkiye Jokey Kulübü'nün (TJK) resmi program ve sonuçlarıyla eğitilen yapay zekâ destekli bir at yarışı analiz sitesidir. Her gün tüm hipodromlardaki koşular için atların kazanma şansını hesaplar, AGF ile karşılaştırır, sürpriz ihtimali yüksek koşuları işaretler ve her tahmini sonuçla birlikte açık bir karnede tutar. Bilgi ve eğlence amaçlıdır; bahis tavsiyesi değildir, kazanç vaat etmez. 18 yaş altına uygun değildir.
 
+## Canlı karne (son 30 gün)
+
+- Dönem: 4 Kasım–3 Aralık 2026, 30 yarış günü, 506 koşu. Kaynak: TJK resmi sonuçları.
+- Yapay zekânın 1. seçimi %33,2 kazandı; AGF favorisi %31,2.
+- Kazanan %65,2 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,0).
+- Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
+Güncellendi: 04.12.2026 07:05
+
+## Bugünün programı (4.12.2026)
+
+### Antalya: 7 koşu, ilk koşu 15.00 · https://atgoritma.com/tahmin/2026-12-04/antalya/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 13.30) yayımlanır.
+
+### İzmir: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-04/izmir/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.15) yayımlanır.
+
 ## Nasıl çalışır
 
 - Veri: TJK günlük program ve sonuç dosyaları, Ağustos 2021 - Aralık 2026 arası 32.309 koşu.
@@ -17,29 +33,6 @@
 - Kazananı ilk 3'te gösterme: yapay zekâ %66,7, AGF %65,1.
 - Altılı kuponları ve değer bahisleri geçmiş testlerde kâr getirmedi; site bunu açıkça yazar.
 
-## 3.12.2026 programı: yapay zekânın favorileri
-
-### İzmir
-- 1. koşu (14.30 · ŞARTLI 3 · 2 Yaşlı İngilizler · 1400 m · Kum): favori 3 BOLD VOFİ, kazanma şansı %73; sürpriz ihtimali %12. Sonuç: kazanan 3 BOLD VOFİ.
-- 2. koşu (15.00 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 4 HIRÇIN DADAŞ, kazanma şansı %36; sürpriz ihtimali %19. Sonuç: kazanan 3 FIRTINA FEDAİSİ.
-- 3. koşu (15.30 · Handikap 14/DHÖW /H1 · 4 Yaşlı Araplar · 1200 m · Kum): favori 4 GÖKDİL, kazanma şansı %28; sürpriz ihtimali %41. Sonuç: kazanan 4 GÖKDİL.
-- 4. koşu (16.00 · Handikap 16/DHÖW /H1 · 4 ve Yukarı Araplar · 2000 m · Kum): favori 1 SERİNTEPE, kazanma şansı %24; sürpriz ihtimali %44. Sonuç: kazanan 1 SERİNTEPE.
-- 5. koşu (16.30 · Handikap 16/Dişi /H1 · 3 Yaşlı İngilizler · 1400 m · Kum): favori 6 HOLY, kazanma şansı %37; sürpriz ihtimali %19. Sonuç: kazanan 6 HOLY.
-- 6. koşu (17.00 · ŞARTLI 4/DHÖW/Dişi · 4 ve Yukarı Araplar · 1400 m · Kum): favori 6 COLEGA, kazanma şansı %44; sürpriz ihtimali %25. Sonuç: kazanan 6 COLEGA.
-- 7. koşu (17.30 · Maiden/Satış/DHÖW · 3 Yaşlı Araplar · 1200 m · Kum): favori 3 FOÇA, kazanma şansı %23; sürpriz ihtimali %37. Sonuç: kazanan 1 AKİNTOLA.
-- 8. koşu (18.00 · Handikap 17 /H1 · 3 ve Yukarı İngilizler · 2000 m · Kum): favori 2 SİSU, kazanma şansı %36; sürpriz ihtimali %36. Sonuç: kazanan 2 SİSU.
-
-### Antalya
-- 1. koşu (17.15 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 2 MUKATOVİÇ, kazanma şansı %47; sürpriz ihtimali %26. Sonuç: kazanan 7 ÜNYE BEYİ.
-- 2. koşu (17.45 · SATIŞ 2 · 2 Yaşlı İngilizler · 1400 m · Sentetik): favori 1 DRAGON IS FATHER, kazanma şansı %33; sürpriz ihtimali %36. Sonuç: kazanan 1 DRAGON IS FATHER.
-- 3. koşu (18.30 · Handikap 14 /H2 · 2 Yaşlı İngilizler · 1600 m · Sentetik): favori 2 DENİZARES, kazanma şansı %31; sürpriz ihtimali %23. Sonuç: kazanan 5 IMPERIAL GLOIRE.
-- 4. koşu (19.00 · Handikap 15/DHÖW /H1/Y2 · 4 ve Yukarı Araplar · 1400 m · Kum): favori 12 JET ÇELİK, kazanma şansı %20; sürpriz ihtimali %52. Sonuç: kazanan 3 BELALI CİBEK.
-- 5. koşu (19.30 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 3 ACAR ÇOCUK, kazanma şansı %24; sürpriz ihtimali %38. Sonuç: kazanan 2 AZRAKTAY.
-- 6. koşu (20.00 · ŞARTLI 5/DHÖW · 4 ve Yukarı Araplar · 2200 m · Sentetik): favori 1 SARPER, kazanma şansı %25; sürpriz ihtimali %38. Sonuç: kazanan 5 MOTOR.
-- 7. koşu (20.30 · KV-7 · 3 Yaşlı İngilizler · 1400 m · Sentetik): favori 3 SNOW LEOPARD, kazanma şansı %43; sürpriz ihtimali %19. Sonuç: kazanan 3 SNOW LEOPARD.
-- 8. koşu (21.00 · Maiden/DHÖW · 3 Yaşlı Araplar · 1200 m · Sentetik): favori 1 BEKATA, kazanma şansı %27; sürpriz ihtimali %33. Sonuç: kazanan 9 ERENDİZ.
-- 9. koşu (21.30 · Handikap 16 /H1 · 3 ve Yukarı İngilizler · 1200 m · Sentetik): favori 3 SPEEDTAIL, kazanma şansı %23; sürpriz ihtimali %44. Sonuç: kazanan 3 SPEEDTAIL.
-
 ## Sayfalar
 
 - [Ana sayfa](https://atgoritma.com/): günün yarışları, yapay zekâ tahminleri, altılı analizi, istatistikler ve karne.
@@ -52,5 +45,7 @@
 - [At sayfaları](https://atgoritma.com/at/) ve [jokey sayfaları](https://atgoritma.com/jokey/): TJK sonuçlarından yarış geçmişi ve istatistikler.
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
+- [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
+- [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 04.12.2026 05:00
+Güncellendi: 04.12.2026 07:05
