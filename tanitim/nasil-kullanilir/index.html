@@ -314,7 +314,7 @@ body { overflow: hidden; background: #03070f; }
             <p class="gir" style="--gec:.3s">Yapay zekâ tabanlı at yarışı tahmini</p>
             <div class="gir" style="--gec:.6s"><div class="sayac" id="sayac">0</div><p>koşuluk TJK verisi</p></div>
             <div class="m-kart gir" style="--gec:.9s"><b>%</b>Her koşuda her ata bir kazanma şansı</div>
-            <div class="m-kart gir" style="--gec:1.4s"><b>≈</b>Halkın tahmini (AGF) ile yan yana</div>
+            <div class="m-kart gir" style="--gec:1.4s"><b>≈</b>Favori sıralaması (AGF) ile yan yana</div>
             <div class="m-kart gir" style="--gec:1.9s"><b>6</b>Altılı kuponları ve Kupon Sihirbazı</div>
           </div>
         </div>
@@ -335,7 +335,7 @@ body { overflow: hidden; background: #03070f; }
             <div class="ai-girdi gir" style="top:33%;--gec:.4s">Galop<small>idman süreleri</small></div>
             <div class="ai-girdi gir" style="top:46%;--gec:.55s">Jokey<small>son 30 gün</small></div>
             <div class="ai-girdi gir" style="top:59%;--gec:.7s">Pist / mesafe<small>uyum</small></div>
-            <div class="ai-girdi gir" style="top:72%;--gec:.85s">Halkın tahmini<small>AGF</small></div>
+            <div class="ai-girdi gir" style="top:72%;--gec:.85s">Favori sıralaması<small>AGF</small></div>
             <div class="ai-cekirdek gir" style="--gec:1.1s">YZ<small>MODEL</small></div>
             <div class="ai-cikti gir" style="top:20%;--gec:2.2s"><b><span>3</span><span>%31</span></b><div class="m-bar"><i style="--w:100%;background:var(--gold)"></i></div></div>
             <div class="ai-cikti gir" style="top:35%;--gec:2.35s"><b><span>7</span><span>%15</span></b><div class="m-bar"><i style="--w:48%;background:var(--mor)"></i></div></div>
@@ -377,7 +377,7 @@ body { overflow: hidden; background: #03070f; }
           </div>
           <div class="m-kart gir" style="--gec:1.6s;margin-top:8px;font-size:10.5px;display:grid;gap:4px">
             <div><span style="color:var(--gold)">▌</span> Altın şerit: yapay zekânın favorisi</div>
-            <div><span style="color:var(--mor)">▌</span> Mor şerit: halkın gözden kaçırdığı sürpriz aday</div>
+            <div><span style="color:var(--mor)">▌</span> Mor şerit: favorilerin gerisindeki sürpriz adayı</div>
             <div><i class="m-ik f"></i> formda <i class="m-ik g"></i> idmanı iyi <i class="m-ik j"></i> jokeyi başarılı</div>
           </div>
           <span class="dokun" style="left:150px;top:96px;--gec:2.6s;--sure:1.2s"></span>
@@ -491,15 +491,15 @@ body { overflow: hidden; background: #03070f; }
 (function () {
   const ADIM = [
     { e: "YAPAY ZEKÂ", ek: "Hoş geldin", menu: -1, b: "Yapay zekâ ile <em>at yarışı</em>", alt: "32.309 koşuluk TJK verisi. Her koşuda her ata bir kazanma şansı verir." },
-    { e: "NASIL DÜŞÜNÜR", ek: "Yapay zekâ", menu: -1, b: "Veriden <em>şansa</em>", alt: "Form, derece, galop, jokey, pist ve halkın tahmini birlikte tartılır." },
+    { e: "NASIL DÜŞÜNÜR", ek: "Yapay zekâ", menu: -1, b: "Veriden <em>şansa</em>", alt: "Form, derece, galop, jokey, pist ve favori sıralaması birlikte tartılır." },
     { e: "SİMÜLASYON", ek: "Simülasyon", menu: -1, b: "Koşuyu <em>önceden</em> izle", alt: "Atlar yapay zekânın sıralamasıyla koşar; koşu tarzı yarıştaki yerini belirler." },
     { e: "MENÜLER", ek: "Menüler", menu: 0, b: "Her şey bir <em>dokunuşta</em>", alt: "Ana, Yarışlar, Altılı, Kupon ve İstatistik." },
-    { e: "YARIŞLAR", ek: "Yarışlar", menu: 1, b: "Tabloyu <em>oku</em>", alt: "Altın şerit yapay zekâ favorisi, mor şerit halkın gözden kaçırdığı sürpriz." },
+    { e: "YARIŞLAR", ek: "Yarışlar", menu: 1, b: "Tabloyu <em>oku</em>", alt: "Altın şerit yapay zekâ favorisi, mor şerit favorilerin gerisindeki sürpriz." },
     { e: "AT ÖZETİ", ek: "Yarışlar", menu: 1, b: "Ata dokun, <em>özet</em> açılsın", alt: "Mesafe, pist, kilo, galop ve jokey formu anında karşında." },
     { e: "KOŞUNUN HİKÂYESİ", ek: "Yarışlar", menu: 1, b: "Koşuyu <em>tek bakışta</em> anla", alt: "Favori gücü, tempo, en hızlı galop; tek dokunuşla sürprizleri vurgula." },
     { e: "ALTILI GANYAN", ek: "Altılı", menu: 2, b: "Hazır <em>altılı</em> kuponları", alt: "Küçük ve geniş kupon, tutma ihtimali ve altılının zorluğuyla." },
     { e: "KUPON SİHİRBAZI", ek: "Kupon", menu: 3, b: "Kendi kuponunu <em>kur</em>", alt: "Altı ayak yan yana: dokun, seç; tutar ve tutma ihtimali anında hesaplanır." },
-    { e: "ŞEFFAF KARNE", ek: "İstatistik", menu: 4, b: "Her gün <em>açık</em> karne", alt: "Kilitlenen tahminler, halkın tahminiyle yan yana. Sonuçlar garanti değildir." },
+    { e: "ŞEFFAF KARNE", ek: "İstatistik", menu: 4, b: "Her gün <em>açık</em> karne", alt: "Kilitlenen tahminler, favori sıralamasıyla yan yana. Sonuçlar garanti değildir." },
   ];
   const SURE = 4800, SURE_AD = { 0: 5200, 2: 7200, 3: 5200, 8: 6200 };
   const AZ = matchMedia("(prefers-reduced-motion: reduce)").matches;
