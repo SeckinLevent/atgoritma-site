@@ -8,7 +8,7 @@
 - Yapay zekânın 1. seçimi %33,2 kazandı; AGF favorisi %31,2.
 - Kazanan %65,2 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,0).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 04.12.2026 19:50
+Güncellendi: 04.12.2026 20:15
 
 ## Bugünün programı (4.12.2026)
 
@@ -26,7 +26,7 @@ Güncellendi: 04.12.2026 19:50
 - 2. koşu (18.30 · ŞARTLI 4/DHÖ · 1900 m · Kum): yapay zekânın favorisi 5 KOPUK UÇURTMA, kazanma şansı %41; sürpriz ihtimali %15. Sonuç: kazanan 2 ERSELEFE.
 - 3. koşu (19.00 · Handikap 14/DHT /H2 · 1600 m · Kum): yapay zekânın favorisi 6 TUĞRAPTAY, kazanma şansı %33; sürpriz ihtimali %28. Sonuç: kazanan 2 AYDİNÇ.
 - 4. koşu (19.30 · ŞARTLI 5/DHÖW · 1400 m · Kum): yapay zekânın favorisi 2 FIRTINA BEY, kazanma şansı %25; sürpriz ihtimali %40. Sonuç: kazanan 2 FIRTINA BEY.
-- 5. koşu (20.00 · Handikap 16 /H1 · 1400 m · Kum): yapay zekânın favorisi 4 APOLLO MAXIMUS, kazanma şansı %28; sürpriz ihtimali %29.
+- 5. koşu (20.00 · Handikap 16 /H1 · 1400 m · Kum): yapay zekânın favorisi 4 APOLLO MAXIMUS, kazanma şansı %28; sürpriz ihtimali %29. Sonuç: kazanan 4 APOLLO MAXIMUS.
 - 6. koşu (20.30 · KV-8 · 2100 m · Kum): yapay zekânın favorisi 2 CAN EFE, kazanma şansı %30; sürpriz ihtimali %28.
 - 7. koşu (21.00 · Maiden · 1600 m · Kum): yapay zekânın favorisi 3 CLEMSON, kazanma şansı %39; sürpriz ihtimali %21.
 - 8. koşu (21.30 · SATIŞ 1 · 2000 m · Kum): yapay zekânın favorisi 2 BURNING HEART, kazanma şansı %24; sürpriz ihtimali %44.
@@ -61,4 +61,4 @@ Güncellendi: 04.12.2026 19:50
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 04.12.2026 19:50
+Güncellendi: 04.12.2026 20:15
