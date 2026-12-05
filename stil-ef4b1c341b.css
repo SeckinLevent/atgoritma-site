@@ -474,6 +474,11 @@ html.acik .dun-kutu { background: #fff; color: var(--bt-ink); border-color: var(
 .meter.hi i { background: linear-gradient(90deg, var(--warn), var(--bad)); }
 .risk .v { font-weight: 700; font-size: 15px; }
 .result { padding: 8px 16px; font-size: 13px; background: linear-gradient(90deg, rgba(255,211,77,.18), transparent 70%); border-bottom: 1px solid var(--line); }
+.result .res-ana { font-size: 15px; line-height: 1.4; }
+.result .res-alt { margin-top: 3px; font-size: 12.5px; opacity: .75; }
+.result.ok { background: linear-gradient(90deg, rgba(52,211,153,.20), transparent 75%); }
+.result.ok .res-ana { color: #34d399; }
+.result.ok .res-ana b { color: inherit; }
 /* Canlı AGF hareketi · 2. tasarım (5 Aralık 2026, kullanıcı örneği onayladı): uç etiketleri, dokununca saat saat değer,
    masaüstünde grafik solda tablo sağda. Renkler değişkenden: açık temada da okunur. */
 .agf2 { --a-bg: var(--bg2); --a-ink: var(--ink); --a-muted: var(--muted); --a-line: var(--line); --a-ip: rgba(6,12,27,.94);
@@ -1050,6 +1055,10 @@ th[title]::after { content: " ⓘ"; font-weight: 400; opacity: .65; }
 .segment button[aria-pressed="true"] { background: rgba(245,197,66,.14); color: var(--gold); }
 .arac-sag { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
 .arac .chip { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.chip small { margin-left: 6px; font-size: 11px; font-weight: 600; opacity: .75; }
+.chip.bitti { opacity: .6; }
+.chip.sira { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.chip.sira small { color: var(--gold); opacity: 1; }
 .chip.altin { color: var(--gold); border-color: rgba(245,197,66,.55); background: rgba(245,197,66,.08); }
 .yaris-kartlari[data-f="sur"] tbody tr[data-oz]:not(.f-sur), .yaris-kartlari[data-f="form"] tbody tr[data-oz]:not(.f-form),
 .yaris-kartlari[data-f="ayr"] tbody tr[data-oz]:not(.f-ayr), .yaris-kartlari[data-f="gal"] tbody tr[data-oz]:not(.f-gal),
@@ -1782,3 +1791,24 @@ html.sade .bt-tablo tr.yz2 td:first-child, html.sade .bt-tablo tr.yz3 td:first-c
 .oz-risk { font-weight: 700; } .oz-risk.ok { color: var(--ok, #3ecf8e); } .oz-risk.bad { color: var(--bad, #ff6b6b); }
 .misli-ek { color: var(--gold); white-space: nowrap; }
 .misli-oneri { display: block; width: fit-content; margin-top: 6px; padding: 3px 8px; border-radius: 8px; border: 1px solid var(--gold); color: var(--gold); font-size: 12px; line-height: 1.35; }
+/* Sürpriz profili kartı (5 Ara 2026, kod/surpriz_profil.py) */
+.sp-kart { margin: 14px 0 4px; padding: 14px; border: 1px solid var(--bt-line); border-radius: 14px; background: var(--bt-kart); }
+.sp-kart h4 { margin: 0; font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--bt-baslik); }
+.sp-alt { display: block; color: var(--bt-muted); font-size: 12.5px; margin-top: 2px; }
+.sp-buyuk { display: flex; align-items: baseline; gap: 10px; margin: 10px 0 8px; }
+.sp-buyuk b { font-family: var(--font-display); font-size: 34px; font-weight: 800; color: var(--bt-gold); line-height: 1; }
+.sp-buyuk span { font-size: 14px; }
+.sp-c { display: grid; grid-template-columns: 64px 1fr 40px; align-items: center; gap: 8px; margin: 6px 0; font-size: 13px; }
+.sp-c i { display: block; height: 9px; border-radius: 6px; background: var(--bt-bar); overflow: hidden; }
+.sp-c em { display: block; height: 100%; border-radius: 6px; background: var(--bt-gold); }
+.sp-c.z em { background: var(--bt-bari); }
+.sp-c b { text-align: right; font-weight: 600; }
+.sp-is { margin: 8px 0 0; padding: 8px 10px; border-radius: 10px; font-size: 13px; }
+.sp-is.a { background: var(--bt-ok-bg); color: var(--bt-ok); }
+.sp-is.e { background: var(--bt-bad-bg); color: var(--bt-bad); }
+.sp-uy { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--bt-line); }
+.sp-uy > small { color: var(--bt-muted); font-size: 12.5px; }
+.sp-at { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.sp-at > span { min-width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--bt-line); display: grid; place-items: center; font-weight: 700; }
+.sp-at small { display: block; color: var(--bt-muted); font-size: 12px; }
+.sp-dip { display: block; margin-top: 10px; color: var(--bt-muted); font-size: 11.5px; }
