@@ -193,6 +193,13 @@ tr.won .hn, .hn.won { background: var(--gold); color: var(--on-gold); border-col
 .madalya.m3 { background: linear-gradient(180deg, #f2b27a, #a5612a); color: var(--on-gold); }
 
 /* ---------- Ana sayfa ---------- */
+.giris-kisa { padding: 4px 2px 14px; }
+.giris-kisa h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.2; color: #fff; }
+html.acik .giris-kisa h1, html.acik2 .giris-kisa h1 { color: #0b1324; }
+.giris-kisa p { margin: 0 0 12px; font-size: 15px; line-height: 1.45; color: #b8c2d6; }
+html.acik .giris-kisa p, html.acik2 .giris-kisa p { color: #44506a; }
+.giris-kisa .giris-dugme { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; background: #f5c542; color: #111; font-weight: 700; font-size: 16px; text-decoration: none; }
+@media (min-width: 700px) { .giris-kisa .giris-dugme { display: inline-flex; padding: 0 26px; } }
 .hero { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: #050a17; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); min-height: 340px; box-shadow: 0 30px 70px -45px var(--glow); }
 .hero-yazi { position: relative; z-index: 1; padding: 34px 32px; display: grid; align-content: center; gap: 16px; }
 .hero-yazi .ust-baslik { margin: 0; font-family: inherit; font-size: 11.5px; line-height: 1.5; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
@@ -1775,3 +1782,24 @@ html.sade .bt-tablo tr.yz2 td:first-child, html.sade .bt-tablo tr.yz3 td:first-c
 .oz-risk { font-weight: 700; } .oz-risk.ok { color: var(--ok, #3ecf8e); } .oz-risk.bad { color: var(--bad, #ff6b6b); }
 .misli-ek { color: var(--gold); white-space: nowrap; }
 .misli-oneri { display: block; width: fit-content; margin-top: 6px; padding: 3px 8px; border-radius: 8px; border: 1px solid var(--gold); color: var(--gold); font-size: 12px; line-height: 1.35; }
+/* Sürpriz profili kartı (5 Ara 2026, kod/surpriz_profil.py) */
+.sp-kart { margin: 14px 0 4px; padding: 14px; border: 1px solid var(--bt-line); border-radius: 14px; background: var(--bt-kart); }
+.sp-kart h4 { margin: 0; font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--bt-baslik); }
+.sp-alt { display: block; color: var(--bt-muted); font-size: 12.5px; margin-top: 2px; }
+.sp-buyuk { display: flex; align-items: baseline; gap: 10px; margin: 10px 0 8px; }
+.sp-buyuk b { font-family: var(--font-display); font-size: 34px; font-weight: 800; color: var(--bt-gold); line-height: 1; }
+.sp-buyuk span { font-size: 14px; }
+.sp-c { display: grid; grid-template-columns: 64px 1fr 40px; align-items: center; gap: 8px; margin: 6px 0; font-size: 13px; }
+.sp-c i { display: block; height: 9px; border-radius: 6px; background: var(--bt-bar); overflow: hidden; }
+.sp-c em { display: block; height: 100%; border-radius: 6px; background: var(--bt-gold); }
+.sp-c.z em { background: var(--bt-bari); }
+.sp-c b { text-align: right; font-weight: 600; }
+.sp-is { margin: 8px 0 0; padding: 8px 10px; border-radius: 10px; font-size: 13px; }
+.sp-is.a { background: var(--bt-ok-bg); color: var(--bt-ok); }
+.sp-is.e { background: var(--bt-bad-bg); color: var(--bt-bad); }
+.sp-uy { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--bt-line); }
+.sp-uy > small { color: var(--bt-muted); font-size: 12.5px; }
+.sp-at { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.sp-at > span { min-width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--bt-line); display: grid; place-items: center; font-weight: 700; }
+.sp-at small { display: block; color: var(--bt-muted); font-size: 12px; }
+.sp-dip { display: block; margin-top: 10px; color: var(--bt-muted); font-size: 11.5px; }

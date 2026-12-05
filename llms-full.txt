@@ -17,7 +17,7 @@ Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda �
 
 ## Canlı karne
 
-Yayına başlandığından beri 33 günde 556 koşu: ilk tercih %33,3 kazandı, kazanan %65,6 oranla ilk 3 tercihte.
+Yayına başlandığından beri 34 günde 571 koşu: ilk tercih %33,8 kazandı, kazanan %66,2 oranla ilk 3 tercihte.
 
 ### Koşu tipine göre
 
@@ -180,6 +180,14 @@ Atgoritma'nın Eylül 2023 - Kasım 2026 arası 19.934 koşuluk TJK verisinde AG
 
 AGF en güçlü tek bilgidir; Atgoritma onu form, derece, jokey ve diğer verilerle birleştirir. Yapay zekânın AGF'den belirgin yüksek şans verdiği atlar sitede "Sürpriz Atlar" olarak işaretlenir. Bkz. Sürpriz at nedir?
 
+## Diğer rehberler
+
+- Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
+- Sürpriz at nedir? Yapay zekâ sürprizi önceden görebilir mi?
+- Kum, çim ve sentetik pist farkı nedir?
+- Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
+
 ## Sık sorulan sorular
 
 ### AGF yüzde kaç olursa at favoridir?
@@ -208,6 +216,14 @@ Her ayakta yazılan atların kazanma şansları toplanır, altı ayağın sonuç
 - Ama her gün altılı oynamak zarar ettirdi: küçük kuponda yatırılan her 100 TL'nin yaklaşık 49 TL'si geri döndü.
 - Oyuncuların az oynadığı ama yapay zekânın şans verdiği atlara ağırlık veren ₺1.000'lik "sürpriz kupon" yaklaşık 9 altılıda bir tuttu ve geniş kuponun kaçırdığı bazı altılıları yakaladı; o da uzun vadede kâr getirmedi.
 Günün altılıları: Altılı ganyan. Bilgi amaçlıdır; oynama önerisi değildir.
+
+## Diğer rehberler
+
+- Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- AGF nedir? At yarışında AGF nasıl okunur?
+- Sürpriz at nedir? Yapay zekâ sürprizi önceden görebilir mi?
+- Kum, çim ve sentetik pist farkı nedir?
+- Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
 
 ## Sık sorulan sorular
 
@@ -249,6 +265,14 @@ Kısa cevap: "En iyi" yapay zekâ at yarışı tahmini, reklamla değil ölçüy
 Atgoritma'nın yapay zekâsı AGF'den yalnız biraz daha iyidir. Geriye dönük testte altılı kuponları ve değer bahisleri kâr getirmedi; site bunu açıkça yazar. Atgoritma bilgi ve eğlence amaçlıdır, bahis tavsiyesi değildir.
 Ayrıntı: Nasıl çalışır · Yapay zekâ ile at yarışı tahmini nasıl yapılır?
 
+## Diğer rehberler
+
+- Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- AGF nedir? At yarışında AGF nasıl okunur?
+- Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
+- Sürpriz at nedir? Yapay zekâ sürprizi önceden görebilir mi?
+- Kum, çim ve sentetik pist farkı nedir?
+
 ## Sık sorulan sorular
 
 ### Yapay zeka ile en iyi at yarışı tahmin sitesi hangisi?
@@ -277,6 +301,14 @@ Kısa cevap: Türkiye'de koşuların çoğu kumda (yaklaşık %59), sonra çimde
 | Sentetik | 2.990 | %36,4 | 9,5 |
 Kaynak: TJK sonuçları, Eylül 2023 - Kasım 2026. Bir atın pist geçmişi için at sayfaları.
 
+## Diğer rehberler
+
+- Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- AGF nedir? At yarışında AGF nasıl okunur?
+- Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
+- Sürpriz at nedir? Yapay zekâ sürprizi önceden görebilir mi?
+- Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
+
 ## Sık sorulan sorular
 
 ### Hangi pistte favori daha çok kazanır?
@@ -303,6 +335,14 @@ Bu atlara her koşuda 1 TL ganyan oynansaydı 100 TL'nin 93-100 TL'si geri döne
 
 Sitede her koşu için "sürpriz ihtimali" yazar: kazananın yapay zekânın ilk 3 tercihi dışından gelme olasılığı. %30'un üstündeki koşular sürprizli sayılır.
 Bugünün sürpriz atları: atgoritma.com
+
+## Diğer rehberler
+
+- Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- AGF nedir? At yarışında AGF nasıl okunur?
+- Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
+- Kum, çim ve sentetik pist farkı nedir?
+- Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
 
 ## Sık sorulan sorular
 
@@ -339,6 +379,14 @@ Atgoritma koşullu logit adlı bir istatistik modeli kullanır: her at kendi ko�
 At yarışında şans payı büyüktür: en güçlü favoriler bile çoğu koşuyu kaybeder. Yapay zekâ AGF'den yalnız biraz daha iyidir; bu fark uzun vadede bahisten kâr etmeye yetmez. Atgoritma bilgi amaçlıdır, bahis tavsiyesi değildir.
 Ayrıntı: Nasıl çalışır · İstatistikler · Bugünün tahminleri
 
+## Diğer rehberler
+
+- AGF nedir? At yarışında AGF nasıl okunur?
+- Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
+- Sürpriz at nedir? Yapay zekâ sürprizi önceden görebilir mi?
+- Kum, çim ve sentetik pist farkı nedir?
+- Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
+
 ## Sık sorulan sorular
 
 ### Yapay zekâ at yarışını bilir mi?
@@ -351,4 +399,4 @@ Biraz: 1. tercihte %34,1 / %32,7, ilk 3'te %66,8 / %65,2 (2.823 koşuluk test). 
 
 ---
 
-Güncellendi: 05.12.2026 21:57
+Güncellendi: 05.12.2026 22:00
