@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,7, AGF favorisi %30,7 (5 Kasım–4 Aralık 2026, 
 - Yapay zekânın 1. seçimi %32,7 kazandı; AGF favorisi %30,7.
 - Kazanan %65,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,2).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 05.12.2026 16:22
+Güncellendi: 05.12.2026 16:32
 
 ## Bugünün programı (5.12.2026)
 
@@ -19,19 +19,19 @@ Güncellendi: 05.12.2026 16:22
 - 2. koşu (15.30 · Handikap 15 /H1/Y2 · 1300 m · Kum): yapay zekânın favorisi 5 THAT BEATS ALL, kazanma şansı %25; sürpriz ihtimali %47. Sonuç: kazanan 5 THAT BEATS ALL.
 - 3. koşu (16.00 · Maiden/Satış · 1300 m · Kum): yapay zekânın favorisi 3 SAND PIPER, kazanma şansı %53; sürpriz ihtimali %20. Sonuç: kazanan 3 SAND PIPER.
 - 4. koşu (16.30 · KV-9/DHÖW · 1300 m · Kum): yapay zekânın favorisi 1 ALTINBORA, kazanma şansı %36; sürpriz ihtimali %22.
-- 5. koşu (17.00 · G 3 · 1900 m · Kum): yapay zekânın favorisi 9 SYNTAGMA, kazanma şansı %34; sürpriz ihtimali %28.
+- 5. koşu (17.00 · G 3 · 1900 m · Kum): yapay zekânın favorisi 9 SYNTAGMA, kazanma şansı %34; sürpriz ihtimali %27.
 - 6. koşu (17.30 · ŞARTLI 4 · 1200 m · Kum): yapay zekânın favorisi 4 COOGER FIRE, kazanma şansı %76; sürpriz ihtimali %6.
 - 7. koşu (18.00 · Handikap 17/DHÖW /H1 · 2100 m · Kum): yapay zekânın favorisi 12 SAPANCA AĞASI, kazanma şansı %21; sürpriz ihtimali %56.
 
 ### İstanbul: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-05/istanbul/
 - 1. koşu (17.45 · Maiden · 1500 m · Sentetik): yapay zekânın favorisi 1 DON ÇİÇİ, kazanma şansı %43; sürpriz ihtimali %18.
 - 2. koşu (18.30 · ŞARTLI 4 · 2100 m · Sentetik): yapay zekânın favorisi 2 SARUNAS, kazanma şansı %41; sürpriz ihtimali %6.
-- 3. koşu (19.00 · Handikap 15/Dişi /H1 · 1200 m · Sentetik): yapay zekânın favorisi 2 KYLIE VOM ELBE, kazanma şansı %17; sürpriz ihtimali %50.
+- 3. koşu (19.00 · Handikap 15/Dişi /H1 · 1200 m · Sentetik): yapay zekânın favorisi 2 KYLIE VOM ELBE, kazanma şansı %18; sürpriz ihtimali %50.
 - 4. koşu (19.30 · Handikap 16/DHÖW /H1 · 1400 m · Sentetik): yapay zekânın favorisi 12 GELİLEO, kazanma şansı %39; sürpriz ihtimali %33.
 - 5. koşu (20.00 · Maiden · 1500 m · Sentetik): yapay zekânın favorisi 3 IRON ANGEL, kazanma şansı %24; sürpriz ihtimali %39.
 - 6. koşu (20.30 · KV-6/DHÖ · 1300 m · Sentetik): yapay zekânın favorisi 4 GÜRDALHAN, kazanma şansı %49; sürpriz ihtimali %18.
 - 7. koşu (21.00 · Handikap 14 /H2 · 1400 m · Sentetik): yapay zekânın favorisi 1 BREAK MY HEART, kazanma şansı %34; sürpriz ihtimali %30.
-- 8. koşu (21.30 · Handikap 17/DHÖW /H1 · 2000 m · Sentetik): yapay zekânın favorisi 11 ARAM SAMSAM, kazanma şansı %28; sürpriz ihtimali %37.
+- 8. koşu (21.30 · Handikap 17/DHÖW /H1 · 2000 m · Sentetik): yapay zekânın favorisi 11 ARAM SAMSAM, kazanma şansı %29; sürpriz ihtimali %36.
 
 ## Nasıl çalışır
 
@@ -63,4 +63,4 @@ Güncellendi: 05.12.2026 16:22
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 05.12.2026 16:22
+Güncellendi: 05.12.2026 16:32
