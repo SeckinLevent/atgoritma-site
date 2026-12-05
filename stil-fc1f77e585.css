@@ -193,6 +193,13 @@ tr.won .hn, .hn.won { background: var(--gold); color: var(--on-gold); border-col
 .madalya.m3 { background: linear-gradient(180deg, #f2b27a, #a5612a); color: var(--on-gold); }
 
 /* ---------- Ana sayfa ---------- */
+.giris-kisa { padding: 4px 2px 14px; }
+.giris-kisa h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.2; color: #fff; }
+html.acik .giris-kisa h1, html.acik2 .giris-kisa h1 { color: #0b1324; }
+.giris-kisa p { margin: 0 0 12px; font-size: 15px; line-height: 1.45; color: #b8c2d6; }
+html.acik .giris-kisa p, html.acik2 .giris-kisa p { color: #44506a; }
+.giris-kisa .giris-dugme { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; background: #f5c542; color: #111; font-weight: 700; font-size: 16px; text-decoration: none; }
+@media (min-width: 700px) { .giris-kisa .giris-dugme { display: inline-flex; padding: 0 26px; } }
 .hero { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: #050a17; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); min-height: 340px; box-shadow: 0 30px 70px -45px var(--glow); }
 .hero-yazi { position: relative; z-index: 1; padding: 34px 32px; display: grid; align-content: center; gap: 16px; }
 .hero-yazi .ust-baslik { margin: 0; font-family: inherit; font-size: 11.5px; line-height: 1.5; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
@@ -406,6 +413,8 @@ tr.won .hn, .hn.won { background: var(--gold); color: var(--on-gold); border-col
 .dun-at small { color: var(--muted); font-size: 11.5px; }
 .dun-at b { font-size: 13.5px; } .dun-at i { font-style: normal; color: var(--ok); margin-right: 6px; }
 .dun-at:hover { border-color: var(--gold); }
+.dun-at .dun-agf { font-style: normal; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+.dun-at .dun-agf.sur { color: var(--gold); font-weight: 600; }
 .dun-tut > .dun-kup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .dun-k { display: grid; align-content: start; gap: 3px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); text-decoration: none; }
 .dun-k.ok { border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
