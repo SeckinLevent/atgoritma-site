@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %33,3, AGF favorisi %31,3 (6 Kasım–5 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,3 kazandı; AGF favorisi %31,3.
 - Kazanan %65,9 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 06.12.2026 23:43
+Güncellendi: 06.12.2026 23:55
 
 ## Bugünün programı (6.12.2026)
 
@@ -36,7 +36,7 @@ Güncellendi: 06.12.2026 23:43
 
 ## Nasıl çalışır
 
-- Veri: TJK günlük program ve sonuç dosyaları, Ağustos 2021 - Aralık 2026 arası 32.337 koşu.
+- Veri: TJK günlük program ve sonuç dosyaları, Ağustos 2021 - Aralık 2026 arası 32.351 koşu.
 - Yöntem: koşu içi kıyaslama (koşullu logit). Her at aynı koşudaki rakiplerine göre puanlanır; AGF, form, derece, handikap puanı, kilo, jokey, antrenör, pist ve mesafe geçmişi, galop (idman) dereceleri gibi kriterler tek bir kazanma şansında birleşir. Koşu tipine göre (Maiden, Şartlı, KV, Handikap, Grup) ayrı ağırlıklar öğrenilir.
 - Sürpriz katmanı: koşunun özelliklerine göre şansları yumuşatır; sürpriz ihtimali, kazananın yapay zekânın ilk 3'ü dışından gelme olasılığıdır.
 - YZ ganyanı: yapay zekânın bu ata verdiği şansın ganyan karşılığı (%20 payla).
@@ -44,9 +44,9 @@ Güncellendi: 06.12.2026 23:43
 
 ## Başarı (geriye dönük test; asıl ölçü canlı karnedir)
 
-- Dönem: 2026-06-27 ile 2026-12-05 arası, 2.837 koşu.
-- Kazananı birinci bilme: yapay zekâ %34,3, AGF favorisi %32,8.
-- Kazananı ilk 3'te gösterme: yapay zekâ %66,9, AGF %65,3.
+- Dönem: 2026-06-27 ile 2026-12-06 arası, 2.851 koşu.
+- Kazananı birinci bilme: yapay zekâ %34,6, AGF favorisi %32,8.
+- Kazananı ilk 3'te gösterme: yapay zekâ %66,7, AGF %65,3.
 - Altılı kuponları ve değer bahisleri geçmiş testlerde kâr getirmedi; site bunu açıkça yazar.
 
 ## Sayfalar
@@ -64,4 +64,4 @@ Güncellendi: 06.12.2026 23:43
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 06.12.2026 23:43
+Güncellendi: 06.12.2026 23:55
