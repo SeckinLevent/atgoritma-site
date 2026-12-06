@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %33,3, AGF favorisi %31,3 (6 Kasım–5 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,3 kazandı; AGF favorisi %31,3.
 - Kazanan %65,9 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 06.12.2026 21:19
+Güncellendi: 06.12.2026 21:42
 
 ## Bugünün programı (6.12.2026)
 
@@ -32,7 +32,7 @@ Güncellendi: 06.12.2026 21:19
 - 5. koşu (20.00 · KV-6/DHÖW · 1400 m · Kum): yapay zekânın favorisi 2 KOCAEFE, kazanma şansı %40; sürpriz ihtimali %34. Sonuç: kazanan 2 KOCAEFE.
 - 6. koşu (20.30 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 1 BACK TO GLORY, kazanma şansı %35; sürpriz ihtimali %27. Sonuç: kazanan 6 MY LADY BUG.
 - 7. koşu (21.00 · KV-9 · 1300 m · Kum): yapay zekânın favorisi 1 RATTLESNAKE, kazanma şansı %46; sürpriz ihtimali %14. Sonuç: kazanan 1 RATTLESNAKE.
-- 8. koşu (21.30 · Handikap 14/DHÖW/Dişi /H1 · 1300 m · Kum): yapay zekânın favorisi 4 EFRUZKIZI, kazanma şansı %22; sürpriz ihtimali %40.
+- 8. koşu (21.30 · Handikap 14/DHÖW/Dişi /H1 · 1300 m · Kum): yapay zekânın favorisi 4 EFRUZKIZI, kazanma şansı %22; sürpriz ihtimali %40. Sonuç: kazanan 3 GÜZELMİNE.
 
 ## Nasıl çalışır
 
@@ -64,4 +64,4 @@ Güncellendi: 06.12.2026 21:19
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 06.12.2026 21:19
+Güncellendi: 06.12.2026 21:42
