@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %33,3, AGF favorisi %31,3 (6 Kasım–5 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,3 kazandı; AGF favorisi %31,3.
 - Kazanan %65,9 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 06.12.2026 16:20
+Güncellendi: 06.12.2026 16:28
 
 ## Bugünün programı (6.12.2026)
 
@@ -25,12 +25,12 @@ Güncellendi: 06.12.2026 16:20
 - 8. koşu (18.00 · Handikap 14 /H1 · 1900 m · Kum): yapay zekânın favorisi 2 ÇİFTE YÜREKLİ, kazanma şansı %32; sürpriz ihtimali %38.
 
 ### Adana: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-06/adana/
-- 1. koşu (17.45 · Maiden/DHÖ · 1200 m · Sentetik): yapay zekânın favorisi 10 VAHİT BEY, kazanma şansı %27; sürpriz ihtimali %43.
+- 1. koşu (17.45 · Maiden/DHÖ · 1200 m · Sentetik): yapay zekânın favorisi 10 VAHİT BEY, kazanma şansı %26; sürpriz ihtimali %44.
 - 2. koşu (18.30 · ŞARTLI 4 · 2000 m · Kum): yapay zekânın favorisi 2 RAİNY SOİL, kazanma şansı %40; sürpriz ihtimali %20.
 - 3. koşu (19.00 · Maiden/DHÖ · 1200 m · Sentetik): yapay zekânın favorisi 4 RACİH, kazanma şansı %40; sürpriz ihtimali %29.
 - 4. koşu (19.30 · ŞARTLI 4/DHÖ · 1200 m · Sentetik): yapay zekânın favorisi 12 KADERİ GÜZEL, kazanma şansı %23; sürpriz ihtimali %52.
 - 5. koşu (20.00 · KV-6/DHÖW · 1400 m · Kum): yapay zekânın favorisi 2 KOCAEFE, kazanma şansı %42; sürpriz ihtimali %35.
-- 6. koşu (20.30 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 1 BACK TO GLORY, kazanma şansı %35; sürpriz ihtimali %28.
+- 6. koşu (20.30 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 1 BACK TO GLORY, kazanma şansı %34; sürpriz ihtimali %28.
 - 7. koşu (21.00 · KV-9 · 1300 m · Kum): yapay zekânın favorisi 1 RATTLESNAKE, kazanma şansı %57; sürpriz ihtimali %15.
 - 8. koşu (21.30 · Handikap 14/DHÖW/Dişi /H1 · 1300 m · Kum): yapay zekânın favorisi 4 EFRUZKIZI, kazanma şansı %24; sürpriz ihtimali %40.
 
@@ -64,4 +64,4 @@ Güncellendi: 06.12.2026 16:20
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 06.12.2026 16:20
+Güncellendi: 06.12.2026 16:28
