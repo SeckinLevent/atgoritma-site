@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %33,3, AGF favorisi %31,3 (6 Kasım–5 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,3 kazandı; AGF favorisi %31,3.
 - Kazanan %65,9 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 06.12.2026 18:02
+Güncellendi: 06.12.2026 18:10
 
 ## Bugünün programı (6.12.2026)
 
@@ -22,7 +22,7 @@ Güncellendi: 06.12.2026 18:02
 - 5. koşu (16.30 · ŞARTLI 19/DHÖW · 1400 m · Kum): yapay zekânın favorisi 2 SENOZ FIRTINASI, kazanma şansı %43; sürpriz ihtimali %23. Sonuç: kazanan 2 SENOZ FIRTINASI.
 - 6. koşu (17.00 · KV-8 · 1400 m · Kum): yapay zekânın favorisi 8 WHITE WOLF, kazanma şansı %45; sürpriz ihtimali %23. Sonuç: kazanan 7 SHAWSHANK.
 - 7. koşu (17.30 · KV-6 · 1200 m · Kum): yapay zekânın favorisi 4 SAYOKAN, kazanma şansı %44; sürpriz ihtimali %10. Sonuç: kazanan 1 BRAVE ARES.
-- 8. koşu (18.00 · Handikap 14 /H1 · 1900 m · Kum): yapay zekânın favorisi 2 ÇİFTE YÜREKLİ, kazanma şansı %32; sürpriz ihtimali %38.
+- 8. koşu (18.00 · Handikap 14 /H1 · 1900 m · Kum): yapay zekânın favorisi 2 ÇİFTE YÜREKLİ, kazanma şansı %32; sürpriz ihtimali %38. Sonuç: kazanan 2 ÇİFTE YÜREKLİ.
 
 ### Adana: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-06/adana/
 - 1. koşu (17.45 · Maiden/DHÖ · 1200 m · Sentetik): yapay zekânın favorisi 10 VAHİT BEY, kazanma şansı %27; sürpriz ihtimali %42. Sonuç: kazanan 10 VAHİT BEY.
@@ -64,4 +64,4 @@ Güncellendi: 06.12.2026 18:02
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 06.12.2026 18:02
+Güncellendi: 06.12.2026 18:10
