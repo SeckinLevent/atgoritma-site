@@ -10,12 +10,19 @@ Son 30 günde yapay zekâ %33,5, AGF favorisi %31,7 (7 Kasım–6 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,5 kazandı; AGF favorisi %31,7.
 - Kazanan %66,3 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %64,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 07.12.2026 11:31
+Güncellendi: 07.12.2026 12:10
 
 ## Bugünün programı (7.12.2026)
 
 ### Bursa: 8 koşu, ilk koşu 13.30 · https://atgoritma.com/tahmin/2026-12-07/bursa/
-- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 12.00) yayımlanır.
+- 1. koşu (13.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 4 ÇOLAK ARİF, kazanma şansı %29; sürpriz ihtimali %38.
+- 2. koşu (14.00 · Handikap 15/DHÖW /H2 · 2100 m · Kum): yapay zekânın favorisi 4 KARANİMO, kazanma şansı %39; sürpriz ihtimali %31.
+- 3. koşu (14.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 4 ÇAKIRYELE, kazanma şansı %26; sürpriz ihtimali %44.
+- 4. koşu (15.00 · ŞARTLI 4/Dişi · 1400 m · Kum): yapay zekânın favorisi 10 QUEEN OF ALBANY, kazanma şansı %40; sürpriz ihtimali %22.
+- 5. koşu (15.30 · KV-6 · 1400 m · Kum): yapay zekânın favorisi 6 TODAY IS A GIFT, kazanma şansı %33; sürpriz ihtimali %33.
+- 6. koşu (16.00 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 8 KRAL DAYI, kazanma şansı %41; sürpriz ihtimali %22.
+- 7. koşu (16.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 3 SEZGİNAĞA, kazanma şansı %45; sürpriz ihtimali %13.
+- 8. koşu (17.00 · Handikap 14 /H2 · 1800 m · Kum): yapay zekânın favorisi 6 GRANDE TEMPESTA, kazanma şansı %25; sürpriz ihtimali %47.
 
 ### Şanlıurfa: 8 koşu, ilk koşu 18.00 · https://atgoritma.com/tahmin/2026-12-07/sanliurfa/
 - Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.30) yayımlanır.
@@ -50,4 +57,4 @@ Güncellendi: 07.12.2026 11:31
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 07.12.2026 11:31
+Güncellendi: 07.12.2026 12:10
