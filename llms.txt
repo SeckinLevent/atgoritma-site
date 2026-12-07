@@ -10,18 +10,18 @@ Son 30 günde yapay zekâ %33,5, AGF favorisi %31,7 (7 Kasım–6 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,5 kazandı; AGF favorisi %31,7.
 - Kazanan %66,3 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %64,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 07.12.2026 13:43
+Güncellendi: 07.12.2026 14:20
 
 ## Bugünün programı (7.12.2026)
 
 ### Bursa: 8 koşu, ilk koşu 13.30 · https://atgoritma.com/tahmin/2026-12-07/bursa/
 - 1. koşu (13.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 4 ÇOLAK ARİF, kazanma şansı %30; sürpriz ihtimali %35. Sonuç: kazanan 7 ROSSİMAN.
-- 2. koşu (14.00 · Handikap 15/DHÖW /H2 · 2100 m · Kum): yapay zekânın favorisi 4 KARANİMO, kazanma şansı %42; sürpriz ihtimali %28.
-- 3. koşu (14.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 4 ÇAKIRYELE, kazanma şansı %27; sürpriz ihtimali %42.
-- 4. koşu (15.00 · ŞARTLI 4/Dişi · 1400 m · Kum): yapay zekânın favorisi 10 QUEEN OF ALBANY, kazanma şansı %40; sürpriz ihtimali %21.
+- 2. koşu (14.00 · Handikap 15/DHÖW /H2 · 2100 m · Kum): yapay zekânın favorisi 4 KARANİMO, kazanma şansı %42; sürpriz ihtimali %28. Sonuç: kazanan 1 ESKİ TOPRAK.
+- 3. koşu (14.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 4 ÇAKIRYELE, kazanma şansı %25; sürpriz ihtimali %40.
+- 4. koşu (15.00 · ŞARTLI 4/Dişi · 1400 m · Kum): yapay zekânın favorisi 10 QUEEN OF ALBANY, kazanma şansı %38; sürpriz ihtimali %23.
 - 5. koşu (15.30 · KV-6 · 1400 m · Kum): yapay zekânın favorisi 6 TODAY IS A GIFT, kazanma şansı %34; sürpriz ihtimali %34.
-- 6. koşu (16.00 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 8 KRAL DAYI, kazanma şansı %43; sürpriz ihtimali %20.
-- 7. koşu (16.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 3 SEZGİNAĞA, kazanma şansı %42; sürpriz ihtimali %13.
+- 6. koşu (16.00 · KV-7 · 1900 m · Kum): yapay zekânın favorisi 8 KRAL DAYI, kazanma şansı %41; sürpriz ihtimali %19.
+- 7. koşu (16.30 · Maiden/DHÖW · 1300 m · Kum): yapay zekânın favorisi 3 SEZGİNAĞA, kazanma şansı %42; sürpriz ihtimali %14.
 - 8. koşu (17.00 · Handikap 14 /H2 · 1800 m · Kum): yapay zekânın favorisi 6 GRANDE TEMPESTA, kazanma şansı %24; sürpriz ihtimali %45.
 
 ### Şanlıurfa: 8 koşu, ilk koşu 18.00 · https://atgoritma.com/tahmin/2026-12-07/sanliurfa/
@@ -57,4 +57,4 @@ Güncellendi: 07.12.2026 13:43
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 07.12.2026 13:43
+Güncellendi: 07.12.2026 14:20
