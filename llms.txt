@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %33,5, AGF favorisi %31,7 (7 Kasım–6 Aralık 2026, 
 - Yapay zekânın 1. seçimi %33,5 kazandı; AGF favorisi %31,7.
 - Kazanan %66,3 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %64,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 07.12.2026 16:15
+Güncellendi: 07.12.2026 16:37
 
 ## Bugünün programı (7.12.2026)
 
@@ -25,7 +25,14 @@ Güncellendi: 07.12.2026 16:15
 - 8. koşu (17.00 · Handikap 14 /H2 · 1800 m · Kum): yapay zekânın favorisi 6 GRANDE TEMPESTA, kazanma şansı %23; sürpriz ihtimali %47.
 
 ### Şanlıurfa: 8 koşu, ilk koşu 18.00 · https://atgoritma.com/tahmin/2026-12-07/sanliurfa/
-- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.30) yayımlanır.
+- 1. koşu (18.00 · Maiden · 1400 m · Kum): yapay zekânın favorisi 1 ASİLBOY, kazanma şansı %31; sürpriz ihtimali %32.
+- 2. koşu (18.30 · ŞARTLI 4/Y1 · 1800 m · Kum): yapay zekânın favorisi 7 ATOM CEMİL, kazanma şansı %22; sürpriz ihtimali %41.
+- 3. koşu (19.00 · ŞARTLI 5 · 1400 m · Kum): yapay zekânın favorisi 12 BLOODSHOT, kazanma şansı %21; sürpriz ihtimali %52.
+- 4. koşu (19.30 · Handikap 17/DHÖW /H3 · 1400 m · Kum): yapay zekânın favorisi 3 BİÇERROZA, kazanma şansı %21; sürpriz ihtimali %52.
+- 5. koşu (20.00 · ŞARTLI 4/DHÖW · 1200 m · Kum): yapay zekânın favorisi 8 KIRDOĞAN, kazanma şansı %24; sürpriz ihtimali %39.
+- 6. koşu (20.30 · ŞARTLI 5/DHÖW · 1900 m · Kum): yapay zekânın favorisi 7 PEKALP, kazanma şansı %38; sürpriz ihtimali %37.
+- 7. koşu (21.00 · Maiden · 1400 m · Kum): yapay zekânın favorisi 5 KLIMMORE, kazanma şansı %37; sürpriz ihtimali %25.
+- 8. koşu (21.30 · Handikap 17 /H3 · 1400 m · Kum): yapay zekânın favorisi 12 KİNG İHSAN, kazanma şansı %24; sürpriz ihtimali %53.
 
 ## Nasıl çalışır
 
@@ -57,4 +64,4 @@ Güncellendi: 07.12.2026 16:15
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 07.12.2026 16:15
+Güncellendi: 07.12.2026 16:37
