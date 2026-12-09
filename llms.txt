@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,8, AGF favorisi %31,2 (9 Kasım–8 Aralık 2026, 
 - Yapay zekânın 1. seçimi %32,8 kazandı; AGF favorisi %31,2.
 - Kazanan %65,6 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 09.12.2026 16:19
+Güncellendi: 09.12.2026 16:23
 
 ## Bugünün programı (9.12.2026)
 
@@ -64,4 +64,4 @@ Güncellendi: 09.12.2026 16:19
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 09.12.2026 16:19
+Güncellendi: 09.12.2026 16:23
