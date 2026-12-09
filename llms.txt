@@ -4,36 +4,21 @@
 
 ## Canlı karne (son 30 gün)
 
-Son 30 günde yapay zekâ %33,5, AGF favorisi %31,9 (8 Kasım–7 Aralık 2026, 492 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %32,8, AGF favorisi %31,2 (9 Kasım–8 Aralık 2026, 491 koşuda kazananı birinci bilme; kaynak TJK).
 
-- Dönem: 8 Kasım–7 Aralık 2026, 30 yarış günü, 492 koşu. Kaynak: TJK resmi sonuçları.
-- Yapay zekânın 1. seçimi %33,5 kazandı; AGF favorisi %31,9.
-- Kazanan %65,7 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %63,4).
+- Dönem: 9 Kasım–8 Aralık 2026, 30 yarış günü, 491 koşu. Kaynak: TJK resmi sonuçları.
+- Yapay zekânın 1. seçimi %32,8 kazandı; AGF favorisi %31,2.
+- Kazanan %65,6 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,5).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 08.12.2026 22:26
+Güncellendi: 09.12.2026 07:05
 
-## Bugünün programı (8.12.2026)
+## Bugünün programı (9.12.2026)
 
-### Adana: 9 koşu, ilk koşu 14.00 · https://atgoritma.com/tahmin/2026-12-08/adana/
-- 1. koşu (14.00 · Handikap 16 /H1 · 2100 m · Kum): yapay zekânın favorisi 6 ASLAN SAİM, kazanma şansı %28; sürpriz ihtimali %37. Sonuç: kazanan 3 SECRET STORM.
-- 2. koşu (14.30 · Maiden/DHÖW/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 5 ASİ GÖNÜL, kazanma şansı %30; sürpriz ihtimali %30. Sonuç: kazanan 11 MISS FİKRİYE.
-- 3. koşu (15.00 · ŞARTLI 4/Dişi · 1300 m · Kum): yapay zekânın favorisi 2 MADAM ORACLE, kazanma şansı %67; sürpriz ihtimali %8. Sonuç: kazanan 5 MİA STAR.
-- 4. koşu (15.30 · ŞARTLI 5/Dişi · 1400 m · Sentetik): yapay zekânın favorisi 2 TRUE ACTION, kazanma şansı %22; sürpriz ihtimali %44. Sonuç: kazanan 8 LOLAN BEAUTY.
-- 5. koşu (16.00 · Maiden/DHÖW/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 2 ASTAKOS, kazanma şansı %34; sürpriz ihtimali %31. Sonuç: kazanan 2 ASTAKOS.
-- 6. koşu (16.30 · KV-8/DHÖW · 1900 m · Kum): yapay zekânın favorisi 8 ATAMANBEY, kazanma şansı %31; sürpriz ihtimali %30. Sonuç: kazanan 5 MUHAFIZ.
-- 7. koşu (17.00 · ŞARTLI 3/DHT · 1400 m · Sentetik): yapay zekânın favorisi 3 ATEŞ AYAZ, kazanma şansı %25; sürpriz ihtimali %38. Sonuç: kazanan 5 CANCANER.
-- 8. koşu (17.30 · Maiden/DHÖW/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 2 MUŞUN GÜLÜ, kazanma şansı %47; sürpriz ihtimali %31. Sonuç: kazanan 2 MUŞUN GÜLÜ.
-- 9. koşu (18.00 · SATIŞ 1 · 1200 m · Kum): yapay zekânın favorisi 11 HEARTED, kazanma şansı %27; sürpriz ihtimali %33. Sonuç: kazanan 11 HEARTED.
+### İstanbul: 8 koşu, ilk koşu 14.30 · https://atgoritma.com/tahmin/2026-12-09/istanbul/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 13.00) yayımlanır.
 
-### Antalya: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-08/antalya/
-- 1. koşu (17.45 · Maiden · 1400 m · Sentetik): yapay zekânın favorisi 9 ROCINANTE, kazanma şansı %29; sürpriz ihtimali %37. Sonuç: kazanan 7 LION MAN.
-- 2. koşu (18.30 · ŞARTLI 4/Dişi · 2000 m · Kum): yapay zekânın favorisi 3 SÜPER ELOŞ, kazanma şansı %38; sürpriz ihtimali %8. Sonuç: kazanan 2 KAFKAS CEYLANI.
-- 3. koşu (19.00 · Handikap 17/DHÖW /H1 · 1500 m · Sentetik): yapay zekânın favorisi 8 TAYYAR BEY, kazanma şansı %33; sürpriz ihtimali %35. Sonuç: kazanan 6 BABA ZAMAN.
-- 4. koşu (19.30 · Handikap 14/DHÖ/Dişi /H2 · 1600 m · Sentetik): yapay zekânın favorisi 7 CANSEFİRE, kazanma şansı %31; sürpriz ihtimali %38. Sonuç: kazanan 3 BODRUM RÜZGARI.
-- 5. koşu (20.00 · Maiden · 1400 m · Sentetik): yapay zekânın favorisi 4 DEMİR PALA, kazanma şansı %32; sürpriz ihtimali %35. Sonuç: kazanan 3 ÇİMEN BERA.
-- 6. koşu (20.30 · G 3 · 1500 m · Sentetik): yapay zekânın favorisi 5 REFLECTED GLORY, kazanma şansı %40; sürpriz ihtimali %18. Sonuç: kazanan 6 SPECIAL MAN.
-- 7. koşu (21.00 · ŞARTLI 5 · 2200 m · Sentetik): yapay zekânın favorisi 1 KATARSİS, kazanma şansı %43; sürpriz ihtimali %22. Sonuç: kazanan 3 BOUCHERON.
-- 8. koşu (21.30 · Handikap 14 /H1 · 1700 m · Sentetik): yapay zekânın favorisi 3 AĞA HALİL, kazanma şansı %23; sürpriz ihtimali %49. Sonuç: kazanan 14 JOYOUS GIRL.
+### Şanlıurfa: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-09/sanliurfa/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.15) yayımlanır.
 
 ## Nasıl çalışır
 
@@ -65,4 +50,4 @@ Güncellendi: 08.12.2026 22:26
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 08.12.2026 22:26
+Güncellendi: 09.12.2026 07:05
