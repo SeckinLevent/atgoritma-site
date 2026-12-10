@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,7, AGF favorisi %31,4 (10 Kasım–9 Aralık 2026,
 - Yapay zekânın 1. seçimi %32,7 kazandı; AGF favorisi %31,4.
 - Kazanan %65,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,0).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 10.12.2026 15:48
+Güncellendi: 10.12.2026 16:11
 
 ## Bugünün programı (10.12.2026)
 
@@ -18,7 +18,7 @@ Güncellendi: 10.12.2026 15:48
 - 1. koşu (14.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 1 KUNTA, kazanma şansı %57; sürpriz ihtimali %18. Sonuç: kazanan 7 PRENSES BOTANİC.
 - 2. koşu (15.00 · ŞARTLI 5/Dişi · 2000 m · Kum): yapay zekânın favorisi 4 ROXELENA, kazanma şansı %32; sürpriz ihtimali %23. Sonuç: kazanan 3 DUCENS MULIER.
 - 3. koşu (15.30 · Kısa Vade Handikap 22/DHÖW /H1 · 1600 m · Kum): yapay zekânın favorisi 1 SAĞLAMCAN, kazanma şansı %21; sürpriz ihtimali %39. Sonuç: kazanan 4 KAYALARIN ŞAHI.
-- 4. koşu (16.00 · Handikap 14/DHÖW/Dişi /H2 · 1400 m · Kum): yapay zekânın favorisi 1 GÜLNARLI, kazanma şansı %26; sürpriz ihtimali %46.
+- 4. koşu (16.00 · Handikap 14/DHÖW/Dişi /H2 · 1400 m · Kum): yapay zekânın favorisi 1 GÜLNARLI, kazanma şansı %26; sürpriz ihtimali %46. Sonuç: kazanan 14 BERRUNAZ.
 - 5. koşu (16.30 · ŞARTLI 4 · 1600 m · Kum): yapay zekânın favorisi 4 DERVİŞ HAN, kazanma şansı %41; sürpriz ihtimali %12.
 - 6. koşu (17.00 · SATIŞ 1/DHÖW · 1600 m · Kum): yapay zekânın favorisi 10 AYTEKİNBEY, kazanma şansı %38; sürpriz ihtimali %30.
 - 7. koşu (17.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 7 NEVER SAY NO, kazanma şansı %36; sürpriz ihtimali %28.
@@ -57,4 +57,4 @@ Güncellendi: 10.12.2026 15:48
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 10.12.2026 15:48
+Güncellendi: 10.12.2026 16:11
