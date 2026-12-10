@@ -13,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-2  # 10 Ara 2026: GitHub'da 18.47 işi "waiting"de takıldı, iptal/silme reddedildi; sıra adı değişti
   cancel-in-progress: false
 
 jobs:
