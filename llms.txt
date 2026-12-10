@@ -10,12 +10,19 @@ Son 30 günde yapay zekâ %32,7, AGF favorisi %31,4 (10 Kasım–9 Aralık 2026,
 - Yapay zekânın 1. seçimi %32,7 kazandı; AGF favorisi %31,4.
 - Kazanan %65,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,0).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 10.12.2026 12:47
+Güncellendi: 10.12.2026 13:04
 
 ## Bugünün programı (10.12.2026)
 
 ### İzmir: 8 koşu, ilk koşu 14.30 · https://atgoritma.com/tahmin/2026-12-10/izmir/
-- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 13.00) yayımlanır.
+- 1. koşu (14.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 1 KUNTA, kazanma şansı %58; sürpriz ihtimali %18.
+- 2. koşu (15.00 · ŞARTLI 5/Dişi · 2000 m · Kum): yapay zekânın favorisi 4 ROXELENA, kazanma şansı %32; sürpriz ihtimali %21.
+- 3. koşu (15.30 · Kısa Vade Handikap 22/DHÖW /H1 · 1600 m · Kum): yapay zekânın favorisi 6 SON İZCİ, kazanma şansı %23; sürpriz ihtimali %41.
+- 4. koşu (16.00 · Handikap 14/DHÖW/Dişi /H2 · 1400 m · Kum): yapay zekânın favorisi 1 GÜLNARLI, kazanma şansı %27; sürpriz ihtimali %46.
+- 5. koşu (16.30 · ŞARTLI 4 · 1600 m · Kum): yapay zekânın favorisi 4 DERVİŞ HAN, kazanma şansı %44; sürpriz ihtimali %11.
+- 6. koşu (17.00 · SATIŞ 1/DHÖW · 1600 m · Kum): yapay zekânın favorisi 10 AYTEKİNBEY, kazanma şansı %40; sürpriz ihtimali %26.
+- 7. koşu (17.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 1 ESENCE, kazanma şansı %31; sürpriz ihtimali %32.
+- 8. koşu (18.00 · ŞARTLI 3 · 1400 m · Kum): yapay zekânın favorisi 5 BLADE OF CHAOS, kazanma şansı %30; sürpriz ihtimali %46.
 
 ### Antalya: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-10/antalya/
 - Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 16.15) yayımlanır.
@@ -50,4 +57,4 @@ Güncellendi: 10.12.2026 12:47
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 10.12.2026 12:47
+Güncellendi: 10.12.2026 13:04
