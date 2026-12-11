@@ -4,35 +4,21 @@
 
 ## Canlı karne (son 30 gün)
 
-Son 30 günde yapay zekâ %32,7, AGF favorisi %31,4 (10 Kasım–9 Aralık 2026, 490 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %32,4, AGF favorisi %31,8 (11 Kasım–10 Aralık 2026, 488 koşuda kazananı birinci bilme; kaynak TJK).
 
-- Dönem: 10 Kasım–9 Aralık 2026, 30 yarış günü, 490 koşu. Kaynak: TJK resmi sonuçları.
-- Yapay zekânın 1. seçimi %32,7 kazandı; AGF favorisi %31,4.
-- Kazanan %65,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,0).
+- Dönem: 11 Kasım–10 Aralık 2026, 30 yarış günü, 488 koşu. Kaynak: TJK resmi sonuçları.
+- Yapay zekânın 1. seçimi %32,4 kazandı; AGF favorisi %31,8.
+- Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %61,7).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 10.12.2026 22:13
+Güncellendi: 11.12.2026 07:05
 
-## Bugünün programı (10.12.2026)
+## Bugünün programı (11.12.2026)
 
-### İzmir: 8 koşu, ilk koşu 14.30 · https://atgoritma.com/tahmin/2026-12-10/izmir/
-- 1. koşu (14.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 1 KUNTA, kazanma şansı %57; sürpriz ihtimali %18. Sonuç: kazanan 7 PRENSES BOTANİC.
-- 2. koşu (15.00 · ŞARTLI 5/Dişi · 2000 m · Kum): yapay zekânın favorisi 4 ROXELENA, kazanma şansı %32; sürpriz ihtimali %23. Sonuç: kazanan 3 DUCENS MULIER.
-- 3. koşu (15.30 · Kısa Vade Handikap 22/DHÖW /H1 · 1600 m · Kum): yapay zekânın favorisi 1 SAĞLAMCAN, kazanma şansı %21; sürpriz ihtimali %39. Sonuç: kazanan 4 KAYALARIN ŞAHI.
-- 4. koşu (16.00 · Handikap 14/DHÖW/Dişi /H2 · 1400 m · Kum): yapay zekânın favorisi 1 GÜLNARLI, kazanma şansı %26; sürpriz ihtimali %46. Sonuç: kazanan 14 BERRUNAZ.
-- 5. koşu (16.30 · ŞARTLI 4 · 1600 m · Kum): yapay zekânın favorisi 4 DERVİŞ HAN, kazanma şansı %41; sürpriz ihtimali %12. Sonuç: kazanan 4 DERVİŞ HAN.
-- 6. koşu (17.00 · SATIŞ 1/DHÖW · 1600 m · Kum): yapay zekânın favorisi 10 AYTEKİNBEY, kazanma şansı %38; sürpriz ihtimali %29. Sonuç: kazanan 6 KUZEYHAN.
-- 7. koşu (17.30 · Maiden/Dişi · 1200 m · Kum): yapay zekânın favorisi 7 NEVER SAY NO, kazanma şansı %36; sürpriz ihtimali %28. Sonuç: kazanan 7 NEVER SAY NO.
-- 8. koşu (18.00 · ŞARTLI 3 · 1400 m · Kum): yapay zekânın favorisi 5 BLADE OF CHAOS, kazanma şansı %28; sürpriz ihtimali %47. Sonuç: kazanan 11 MYSTIC STRIKE.
+### Bursa: 7 koşu, ilk koşu 14.00 · https://atgoritma.com/tahmin/2026-12-11/bursa/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 12.30) yayımlanır.
 
-### Antalya: 8 koşu, ilk koşu 17.45 · https://atgoritma.com/tahmin/2026-12-10/antalya/
-- 1. koşu (17.45 · Maiden/DHÖ · 1700 m · Sentetik): yapay zekânın favorisi 1 ATAERİ, kazanma şansı %24; sürpriz ihtimali %35. Sonuç: kazanan 3 AĞIR ŞEKİL.
-- 2. koşu (18.30 · Maiden/DHÖ · 1700 m · Sentetik): yapay zekânın favorisi 6 SENAN, kazanma şansı %24; sürpriz ihtimali %40. Sonuç: kazanan 6 SENAN.
-- 3. koşu (19.00 · ŞARTLI 4/Y2 · 1400 m · Sentetik): yapay zekânın favorisi 4 HALLAND, kazanma şansı %21; sürpriz ihtimali %47. Sonuç: kazanan 7 BLACK GALAXY.
-- 4. koşu (19.30 · ŞARTLI 3 · 1300 m · Sentetik): yapay zekânın favorisi 5 SON OF FIRE, kazanma şansı %72; sürpriz ihtimali %17. Sonuç: kazanan 10 MONIQUE.
-- 5. koşu (20.00 · KV-7/DHÖW · 1400 m · Kum): yapay zekânın favorisi 3 ENDER ŞOVALYE, kazanma şansı %25; sürpriz ihtimali %44. Sonuç: kazanan 7 SEHER ZAMANI.
-- 6. koşu (20.30 · G 3 · 1400 m · Sentetik): yapay zekânın favorisi 4 FURIOUSD, kazanma şansı %31; sürpriz ihtimali %23. Sonuç: kazanan 3 EL QUIQUE.
-- 7. koşu (21.00 · KV-8 · 1400 m · Kum): yapay zekânın favorisi 4 FIRE OF TYGAR, kazanma şansı %29; sürpriz ihtimali %41. Sonuç: kazanan 9 WHISPER OF VICTORY.
-- 8. koşu (21.30 · Handikap 16/DHÖW /H1 · 2200 m · Sentetik): yapay zekânın favorisi 9 BABA TUNA, kazanma şansı %20; sürpriz ihtimali %50. Sonuç: kazanan 9 BABA TUNA.
+### İzmir: 7 koşu, ilk koşu 18.30 · https://atgoritma.com/tahmin/2026-12-11/izmir/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 17.00) yayımlanır.
 
 ## Nasıl çalışır
 
@@ -64,4 +50,4 @@ Güncellendi: 10.12.2026 22:13
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 10.12.2026 22:13
+Güncellendi: 11.12.2026 07:05
