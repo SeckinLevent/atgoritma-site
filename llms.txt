@@ -10,18 +10,18 @@ Son 30 günde yapay zekâ %32,4, AGF favorisi %31,8 (11 Kasım–10 Aralık 2026
 - Yapay zekânın 1. seçimi %32,4 kazandı; AGF favorisi %31,8.
 - Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %61,7).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 11.12.2026 13:02
+Güncellendi: 11.12.2026 13:46
 
 ## Bugünün programı (11.12.2026)
 
 ### Bursa: 7 koşu, ilk koşu 14.00 · https://atgoritma.com/tahmin/2026-12-11/bursa/
-- 1. koşu (14.00 · Handikap 15/DHÖ /H2 · 1900 m · Kum): yapay zekânın favorisi 2 ÇUBUKLU, kazanma şansı %34; sürpriz ihtimali %22.
+- 1. koşu (14.00 · Handikap 15/DHÖ /H2 · 1900 m · Kum): yapay zekânın favorisi 2 ÇUBUKLU, kazanma şansı %31; sürpriz ihtimali %28.
 - 2. koşu (14.30 · Handikap 15 /H2 · 1400 m · Kum): yapay zekânın favorisi 8 STEEL HUNTER, kazanma şansı %15; sürpriz ihtimali %58.
-- 3. koşu (15.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 1 LITTLE FLORENTINA, kazanma şansı %44; sürpriz ihtimali %32.
+- 3. koşu (15.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 1 LITTLE FLORENTINA, kazanma şansı %44; sürpriz ihtimali %31.
 - 4. koşu (15.30 · Handikap 16/Dişi /H2 · 2000 m · Kum): yapay zekânın favorisi 4 CROWN JEWEL, kazanma şansı %38; sürpriz ihtimali %23.
-- 5. koşu (16.00 · Handikap 16/DHÖW/Dişi /H2 · 2100 m · Kum): yapay zekânın favorisi 3 AL SEHER, kazanma şansı %29; sürpriz ihtimali %28.
-- 6. koşu (16.30 · ŞARTLI 5 · 2100 m · Kum): yapay zekânın favorisi 3 BORN HERO, kazanma şansı %77; sürpriz ihtimali %9.
-- 7. koşu (17.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 12 SURPRISE ME, kazanma şansı %25; sürpriz ihtimali %32.
+- 5. koşu (16.00 · Handikap 16/DHÖW/Dişi /H2 · 2100 m · Kum): yapay zekânın favorisi 3 AL SEHER, kazanma şansı %27; sürpriz ihtimali %30.
+- 6. koşu (16.30 · ŞARTLI 5 · 2100 m · Kum): yapay zekânın favorisi 3 BORN HERO, kazanma şansı %78; sürpriz ihtimali %9.
+- 7. koşu (17.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 12 SURPRISE ME, kazanma şansı %24; sürpriz ihtimali %32.
 
 ### İzmir: 7 koşu, ilk koşu 18.30 · https://atgoritma.com/tahmin/2026-12-11/izmir/
 - Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 17.00) yayımlanır.
@@ -56,4 +56,4 @@ Güncellendi: 11.12.2026 13:02
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 11.12.2026 13:02
+Güncellendi: 11.12.2026 13:46
