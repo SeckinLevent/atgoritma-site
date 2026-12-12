@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,8, AGF favorisi %32,4 (12 Kasım–11 Aralık 2026
 - Yapay zekânın 1. seçimi %32,8 kazandı; AGF favorisi %32,4.
 - Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 12.12.2026 17:42
+Güncellendi: 12.12.2026 17:44
 
 ## Bugünün programı (12.12.2026)
 
@@ -22,8 +22,8 @@ Güncellendi: 12.12.2026 17:42
 - 5. koşu (16.00 · ŞARTLI 1 · 1400 m · Sentetik): yapay zekânın favorisi 3 DIAMOND CHILD, kazanma şansı %51; sürpriz ihtimali %24. Sonuç: kazanan 5 LHERARY.
 - 6. koşu (16.30 · Handikap 15/DHT /H2 · 1300 m · Kum): yapay zekânın favorisi 3 BOZALAN, kazanma şansı %42; sürpriz ihtimali %28. Sonuç: kazanan 1 ÜNAL GÖZ.
 - 7. koşu (17.00 · Handikap 14/Dişi /H2 · 1300 m · Kum): yapay zekânın favorisi 9 ROLLER DEĞİŞTİ, kazanma şansı %34; sürpriz ihtimali %32. Sonuç: kazanan 8 BLACK AS NIGHT.
-- 8. koşu (17.30 · ŞARTLI 1 · 1400 m · Sentetik): yapay zekânın favorisi 2 AUTHORION, kazanma şansı %45; sürpriz ihtimali %34.
-- 9. koşu (18.00 · Handikap 14 /H1 · 2000 m · Sentetik): yapay zekânın favorisi 15 SPRINT MASTER, kazanma şansı %28; sürpriz ihtimali %41.
+- 8. koşu (17.30 · ŞARTLI 1 · 1400 m · Sentetik): yapay zekânın favorisi 2 AUTHORION, kazanma şansı %45; sürpriz ihtimali %34. Sonuç: kazanan 10 MYNEMOSYNE.
+- 9. koşu (18.00 · Handikap 14 /H1 · 2000 m · Sentetik): yapay zekânın favorisi 15 SPRINT MASTER, kazanma şansı %27; sürpriz ihtimali %41.
 
 ### İstanbul: 9 koşu, ilk koşu 17.15 · https://atgoritma.com/tahmin/2026-12-12/istanbul/
 - 1. koşu (17.15 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 2 NORTH BRIDE, kazanma şansı %39; sürpriz ihtimali %36. Sonuç: kazanan 6 ELYSIUM.
@@ -67,4 +67,4 @@ Güncellendi: 12.12.2026 17:42
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 12.12.2026 17:42
+Güncellendi: 12.12.2026 17:44
