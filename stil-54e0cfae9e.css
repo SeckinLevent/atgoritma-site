@@ -154,6 +154,10 @@ tr.won .hn, .hn.won { background: var(--gold); color: var(--on-gold); border-col
 .kosu-tablo tr.s-fav td:first-child { box-shadow: inset 3px 0 0 var(--gold); }
 .kosu-tablo tr.s-sur td:first-child { box-shadow: inset 3px 0 0 var(--sentetik); }
 .kosu-tablo tr.s-sur { background: rgba(141, 156, 255, .07); }
+/* FIG1-RENK (12 Ara 2026, kullanıcı onayı): YZ 4.+ sırada ama kiloya göre koşunun en iyi derecesi olan at */
+.kosu-tablo tr.s-fig td:first-child { box-shadow: inset 3px 0 0 var(--kum); }
+.kosu-tablo tr.s-fig { background: rgba(255, 159, 67, .08); }
+.tag.fig { color: #ffd2a6; background: rgba(255, 159, 67, .16); border-color: rgba(255, 159, 67, .6); }
 .tag.sur { color: #c9d0ff; background: rgba(141, 156, 255, .16); border-color: rgba(141, 156, 255, .55); }
 .tag.fav { color: var(--gold2); border-color: rgba(245, 197, 66, .55); }
 .tag.hlk { color: var(--muted); border-style: dashed; }
@@ -393,6 +397,10 @@ html.acik .giris-kisa p, html.acik2 .giris-kisa p { color: #44506a; }
 .altili-satir.dead .ay { color: var(--muted); }
 .altili-satir.sira { border-color: var(--gold); box-shadow: 0 0 14px -6px var(--glow); }
 .altili-satir.sira .dr { color: var(--gold); }
+/* K248 (12 Aralık 2026): koşmayan eküri atı kuponda (eküri + AGF favorisi yerine) */
+.altili-satir .ay i.km { border: 1px dashed var(--blue); color: var(--blue); border-radius: 5px; padding: 0 5px; }
+.altili-satir.kmv { border-color: rgba(111,180,255,.45); }
+.altili-satir .km-not { grid-column: 1 / -1; font-size: 12px; color: var(--blue); }
 .canli-bant { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(255,93,108,.45); background: linear-gradient(90deg, rgba(255,93,108,.16), rgba(255,93,108,.04)); font-size: 13.5px; }
 /* "Dün nasıl gitti?" kutusu (5 Aralık 2026) */
 .dun-kutu { margin: 14px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); display: grid; gap: 12px; }
@@ -1034,7 +1042,7 @@ th[title]::after { content: " ⓘ"; font-weight: 400; opacity: .65; }
 .oz-etk { display: flex; flex-wrap: wrap; gap: 5px; }
 .oz-kol p { margin: 0; }
 .hikaye { margin: 10px 16px 0; padding: 10px 14px; border-radius: 12px; background: linear-gradient(135deg, rgba(245,197,66,.08), rgba(141,156,255,.06)); border: 1px solid rgba(245,197,66,.22); }
-.hk-bas { display: flex; align-items: center; gap: 7px; font: 700 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+div.hk-bas { display: flex; align-items: center; gap: 7px; font: 700 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
 .hk-bas svg { width: 15px; height: 15px; stroke: var(--gold); fill: none; stroke-width: 2; }
 .hikaye ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .hikaye li { position: relative; padding-left: 16px; font-size: 13.5px; line-height: 1.45; }
