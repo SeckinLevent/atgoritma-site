@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,8, AGF favorisi %32,4 (12 Kasım–11 Aralık 2026
 - Yapay zekânın 1. seçimi %32,8 kazandı; AGF favorisi %32,4.
 - Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 12.12.2026 16:17
+Güncellendi: 12.12.2026 16:47
 
 ## Bugünün programı (12.12.2026)
 
@@ -20,18 +20,18 @@ Güncellendi: 12.12.2026 16:17
 - 3. koşu (15.00 · ŞARTLI 3 · 1400 m · Sentetik): yapay zekânın favorisi 8 MARCO KING, kazanma şansı %51; sürpriz ihtimali %24. Sonuç: kazanan 8 MARCO KING.
 - 4. koşu (15.30 · Handikap 16 /H1 · 1300 m · Sentetik): yapay zekânın favorisi 6 SILLAGE, kazanma şansı %19; sürpriz ihtimali %51. Sonuç: kazanan 7 SCHATZ.
 - 5. koşu (16.00 · ŞARTLI 1 · 1400 m · Sentetik): yapay zekânın favorisi 3 DIAMOND CHILD, kazanma şansı %51; sürpriz ihtimali %24. Sonuç: kazanan 5 LHERARY.
-- 6. koşu (16.30 · Handikap 15/DHT /H2 · 1300 m · Kum): yapay zekânın favorisi 3 BOZALAN, kazanma şansı %42; sürpriz ihtimali %28.
-- 7. koşu (17.00 · Handikap 14/Dişi /H2 · 1300 m · Kum): yapay zekânın favorisi 9 ROLLER DEĞİŞTİ, kazanma şansı %34; sürpriz ihtimali %32.
+- 6. koşu (16.30 · Handikap 15/DHT /H2 · 1300 m · Kum): yapay zekânın favorisi 3 BOZALAN, kazanma şansı %42; sürpriz ihtimali %28. Sonuç: kazanan 1 ÜNAL GÖZ.
+- 7. koşu (17.00 · Handikap 14/Dişi /H2 · 1300 m · Kum): yapay zekânın favorisi 9 ROLLER DEĞİŞTİ, kazanma şansı %34; sürpriz ihtimali %31.
 - 8. koşu (17.30 · ŞARTLI 1 · 1400 m · Sentetik): yapay zekânın favorisi 2 AUTHORION, kazanma şansı %45; sürpriz ihtimali %35.
 - 9. koşu (18.00 · Handikap 14 /H1 · 2000 m · Sentetik): yapay zekânın favorisi 15 SPRINT MASTER, kazanma şansı %27; sürpriz ihtimali %41.
 
 ### İstanbul: 9 koşu, ilk koşu 17.15 · https://atgoritma.com/tahmin/2026-12-12/istanbul/
-- 1. koşu (17.15 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 2 NORTH BRIDE, kazanma şansı %42; sürpriz ihtimali %34.
-- 2. koşu (17.45 · Handikap 15/DHÖW/Dişi /H1 · 2100 m · Sentetik): yapay zekânın favorisi 3 IĞDIR KIZI, kazanma şansı %32; sürpriz ihtimali %36.
-- 3. koşu (18.30 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 12 YONCAHAN, kazanma şansı %29; sürpriz ihtimali %24.
-- 4. koşu (19.00 · ŞARTLI 5/DHÖ · 1500 m · Sentetik): yapay zekânın favorisi 7 SARAFİM, kazanma şansı %27; sürpriz ihtimali %39.
-- 5. koşu (19.30 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 6 IMAGINE OF YAZ, kazanma şansı %44; sürpriz ihtimali %27.
-- 6. koşu (20.00 · Handikap 17 /H1 · 1400 m · Sentetik): yapay zekânın favorisi 4 LIVE YOUR FREEDOM, kazanma şansı %25; sürpriz ihtimali %38.
+- 1. koşu (17.15 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 2 NORTH BRIDE, kazanma şansı %41; sürpriz ihtimali %34.
+- 2. koşu (17.45 · Handikap 15/DHÖW/Dişi /H1 · 2100 m · Sentetik): yapay zekânın favorisi 3 IĞDIR KIZI, kazanma şansı %32; sürpriz ihtimali %37.
+- 3. koşu (18.30 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 12 YONCAHAN, kazanma şansı %30; sürpriz ihtimali %24.
+- 4. koşu (19.00 · ŞARTLI 5/DHÖ · 1500 m · Sentetik): yapay zekânın favorisi 7 SARAFİM, kazanma şansı %26; sürpriz ihtimali %40.
+- 5. koşu (19.30 · Maiden/Dişi · 1200 m · Sentetik): yapay zekânın favorisi 6 IMAGINE OF YAZ, kazanma şansı %39; sürpriz ihtimali %26.
+- 6. koşu (20.00 · Handikap 17 /H1 · 1400 m · Sentetik): yapay zekânın favorisi 4 LIVE YOUR FREEDOM, kazanma şansı %24; sürpriz ihtimali %40.
 - 7. koşu (20.30 · KV-9 · 1300 m · Sentetik): yapay zekânın favorisi 1 BATURALP CAN, kazanma şansı %37; sürpriz ihtimali %13.
 - 8. koşu (21.00 · ŞARTLI 5 · 1400 m · Sentetik): yapay zekânın favorisi 2 BULL MAN, kazanma şansı %25; sürpriz ihtimali %38.
 - 9. koşu (21.30 · ŞARTLI 4/DHÖW · 1200 m · Sentetik): yapay zekânın favorisi 2 ÖZGÜR, kazanma şansı %27; sürpriz ihtimali %38.
@@ -67,4 +67,4 @@ Güncellendi: 12.12.2026 16:17
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 12.12.2026 16:17
+Güncellendi: 12.12.2026 16:47
