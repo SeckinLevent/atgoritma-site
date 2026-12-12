@@ -8,7 +8,7 @@ Kaynak: https://atgoritma.com/istatistikler/
 
 # Yapay zekâ at yarışı tahminlerinin başarı istatistikleri
 
-Son 30 günde yapay zekâ %32,4, AGF favorisi %31,8 (11 Kasım–10 Aralık 2026, 488 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %32,8, AGF favorisi %32,4 (12 Kasım–11 Aralık 2026, 485 koşuda kazananı birinci bilme; kaynak TJK).
 Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda ölçülür. Kazanan da kaybeden de kayda geçer. Ayarlar bu dönemin sonuçları görülerek seçildi; asıl ölçü canlı karnedir.
 
 ## Geriye dönük test: 27 Haziran 2026 - 11 Aralık 2026
@@ -78,15 +78,15 @@ Altılı kuponları ve sanal değer bahisleri geriye dönük testlerde kâr geti
 
 ### Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-11 Kasım–10 Aralık 2026 arasında 488 koşuda Atgoritma yapay zekâsının 1. seçimi %32,4 kazandı. Kazanan %65,4 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
+12 Kasım–11 Aralık 2026 arasında 485 koşuda Atgoritma yapay zekâsının 1. seçimi %32,8 kazandı. Kazanan %65,4 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
 
 ### AGF favorisiyle farkı ne?
 
-AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %32,4, AGF favorisi %31,8 kazandı. Fark yapay zekâ lehine 0,6 puan.
+AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %32,8, AGF favorisi %32,4 kazandı. Fark yapay zekâ lehine 0,4 puan.
 
 ### Yapay zekâ en çok hangi hipodromda tutuyor?
 
-Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 91 koşuda 1. seçim %37,4 kazandı. Hipodrom hipodrom döküm aylık karnede.
+Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 98 koşuda 1. seçim %36,7 kazandı. Hipodrom hipodrom döküm aylık karnede.
 
 ### Bu başarı oranları nasıl ölçülüyor?
 
@@ -399,4 +399,4 @@ Biraz: 1. tercihte %34,3 / %32,7, ilk 3'te %66,6 / %65,0 (2.928 koşuluk test). 
 
 ---
 
-Güncellendi: 11.12.2026 21:59
+Güncellendi: 12.12.2026 07:05

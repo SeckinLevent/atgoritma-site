@@ -4,33 +4,21 @@
 
 ## Canlı karne (son 30 gün)
 
-Son 30 günde yapay zekâ %32,4, AGF favorisi %31,8 (11 Kasım–10 Aralık 2026, 488 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %32,8, AGF favorisi %32,4 (12 Kasım–11 Aralık 2026, 485 koşuda kazananı birinci bilme; kaynak TJK).
 
-- Dönem: 11 Kasım–10 Aralık 2026, 30 yarış günü, 488 koşu. Kaynak: TJK resmi sonuçları.
-- Yapay zekânın 1. seçimi %32,4 kazandı; AGF favorisi %31,8.
-- Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %61,7).
+- Dönem: 12 Kasım–11 Aralık 2026, 30 yarış günü, 485 koşu. Kaynak: TJK resmi sonuçları.
+- Yapay zekânın 1. seçimi %32,8 kazandı; AGF favorisi %32,4.
+- Kazanan %65,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %62,1).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 11.12.2026 21:59
+Güncellendi: 12.12.2026 07:05
 
-## Bugünün programı (11.12.2026)
+## Bugünün programı (12.12.2026)
 
-### Bursa: 7 koşu, ilk koşu 14.00 · https://atgoritma.com/tahmin/2026-12-11/bursa/
-- 1. koşu (14.00 · Handikap 15/DHÖ /H2 · 1900 m · Kum): yapay zekânın favorisi 2 ÇUBUKLU, kazanma şansı %31; sürpriz ihtimali %28. Sonuç: kazanan 2 ÇUBUKLU.
-- 2. koşu (14.30 · Handikap 15 /H2 · 1400 m · Kum): yapay zekânın favorisi 8 STEEL HUNTER, kazanma şansı %15; sürpriz ihtimali %58. Sonuç: kazanan 7 ROGER KING.
-- 3. koşu (15.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 1 LITTLE FLORENTINA, kazanma şansı %42; sürpriz ihtimali %33. Sonuç: kazanan 10 STAR OF VICTORY.
-- 4. koşu (15.30 · Handikap 16/Dişi /H2 · 2000 m · Kum): yapay zekânın favorisi 4 CROWN JEWEL, kazanma şansı %39; sürpriz ihtimali %23. Sonuç: kazanan 4 CROWN JEWEL.
-- 5. koşu (16.00 · Handikap 16/DHÖW/Dişi /H2 · 2100 m · Kum): yapay zekânın favorisi 3 AL SEHER, kazanma şansı %27; sürpriz ihtimali %32. Sonuç: kazanan 3 AL SEHER.
-- 6. koşu (16.30 · ŞARTLI 5 · 2100 m · Kum): yapay zekânın favorisi 3 BORN HERO, kazanma şansı %77; sürpriz ihtimali %9. Sonuç: kazanan 3 BORN HERO.
-- 7. koşu (17.00 · Maiden/Dişi · 1300 m · Kum): yapay zekânın favorisi 2 AVŞARCAN, kazanma şansı %23; sürpriz ihtimali %35. Sonuç: kazanan 4 GOLDEN RHYTHM.
+### Adana: 9 koşu, ilk koşu 14.00 · https://atgoritma.com/tahmin/2026-12-12/adana/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 12.30) yayımlanır.
 
-### İzmir: 7 koşu, ilk koşu 18.30 · https://atgoritma.com/tahmin/2026-12-11/izmir/
-- 1. koşu (18.30 · Maiden/Satış · 1400 m · Kum): yapay zekânın favorisi 4 MIO ZIO, kazanma şansı %44; sürpriz ihtimali %22. Sonuç: kazanan 4 MIO ZIO.
-- 2. koşu (19.00 · Handikap 16/DHÖ/Dişi /H1 · 1600 m · Kum): yapay zekânın favorisi 5 BENDEME, kazanma şansı %24; sürpriz ihtimali %46. Sonuç: kazanan 4 KIVILCIM ATEŞİ.
-- 3. koşu (19.30 · Maiden/Satış · 1400 m · Kum): yapay zekânın favorisi 4 SENORNO, kazanma şansı %49; sürpriz ihtimali %15. Sonuç: kazanan 6 SHADOW.
-- 4. koşu (20.00 · ŞARTLI 4 · 2100 m · Kum): yapay zekânın favorisi 8 ENGİNTRON, kazanma şansı %31; sürpriz ihtimali %36. Sonuç: kazanan 5 NORTHERN SHOT.
-- 5. koşu (20.30 · ŞARTLI 4/DHÖ/Y2 · 2000 m · Kum): yapay zekânın favorisi 4 ÇAĞDAŞ ALAÇAT, kazanma şansı %37; sürpriz ihtimali %32. Sonuç: kazanan 1 EDİZBARIŞ.
-- 6. koşu (21.00 · Handikap 15 /H2 · 1400 m · Kum): yapay zekânın favorisi 2 EMPEROR, kazanma şansı %63; sürpriz ihtimali %4. Sonuç: kazanan 1 GOLDEN CITY.
-- 7. koşu (21.30 · Handikap 16/Dişi /H1 · 1400 m · Kum): yapay zekânın favorisi 6 ROSİLDA, kazanma şansı %34; sürpriz ihtimali %36. Sonuç: kazanan 6 ROSİLDA.
+### İstanbul: 9 koşu, ilk koşu 17.15 · https://atgoritma.com/tahmin/2026-12-12/istanbul/
+- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 15.45) yayımlanır.
 
 ## Nasıl çalışır
 
@@ -59,7 +47,8 @@ Güncellendi: 11.12.2026 21:59
 - [At sayfaları](https://atgoritma.com/at/) ve [jokey sayfaları](https://atgoritma.com/jokey/): TJK sonuçlarından yarış geçmişi ve istatistikler.
 - [Rehber](https://atgoritma.com/rehber/): yapay zekâ ile at yarışı tahmini, AGF, altılı ganyan, sürpriz at, pist türleri; sitenin ölçtüğü rakamlarla.
 - [Yasal uyarı](https://atgoritma.com/yasal/): bilgilendirme amaçlıdır; resmi bilgi için tjk.org esastır.
+- [Yapay zekâ at yarışı tahmini ne kadar tutuyor?](https://atgoritma.com/yapay-zeka-at-yarisi-tahmini-ne-kadar-tutuyor/): son 30 günün sayılarıyla doğrudan cevap, ay ay ve hipodrom hipodrom.
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 11.12.2026 21:59
+Güncellendi: 12.12.2026 07:05
