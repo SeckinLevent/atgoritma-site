@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %31,8, AGF favorisi %31,3 (13 Kasım–12 Aralık 2026
 - Yapay zekânın 1. seçimi %31,8 kazandı; AGF favorisi %31,3.
 - Kazanan %65,2 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %60,8).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 13.12.2026 19:40
+Güncellendi: 13.12.2026 19:47
 
 ## Bugünün programı (13.12.2026)
 
@@ -30,9 +30,9 @@ Güncellendi: 13.12.2026 19:40
 - 3. koşu (18.30 · KV-6 · 1300 m · Kum): yapay zekânın favorisi 4 LAMBERHURST, kazanma şansı %31; sürpriz ihtimali %33. Sonuç: kazanan 1 KIZILCAHAMAM BEYİ.
 - 4. koşu (19.00 · Handikap 15/DHÖ /H1 · 2100 m · Sentetik): yapay zekânın favorisi 5 UMUTSER, kazanma şansı %29; sürpriz ihtimali %46. Sonuç: kazanan 11 ÇİĞDEMLİ.
 - 5. koşu (19.30 · ŞARTLI 2 · 1300 m · Kum): yapay zekânın favorisi 9 MYTHICAL MAN, kazanma şansı %38; sürpriz ihtimali %38. Sonuç: kazanan 12 FRÜHLİNG.
-- 6. koşu (20.00 · Maiden/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 7 ROSHANA, kazanma şansı %23; sürpriz ihtimali %40.
+- 6. koşu (20.00 · Maiden/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 7 ROSHANA, kazanma şansı %23; sürpriz ihtimali %39.
 - 7. koşu (20.30 · ŞARTLI 4/DHÖW/Y2 · 2200 m · Sentetik): yapay zekânın favorisi 7 ATEŞ AYAZ, kazanma şansı %35; sürpriz ihtimali %17.
-- 8. koşu (21.00 · Handikap 16/Dişi /H1 · 2100 m · Kum): yapay zekânın favorisi 8 LAMAZİ GOGO, kazanma şansı %35; sürpriz ihtimali %24.
+- 8. koşu (21.00 · Handikap 16/Dişi /H1 · 2100 m · Kum): yapay zekânın favorisi 8 LAMAZİ GOGO, kazanma şansı %34; sürpriz ihtimali %25.
 - 9. koşu (21.30 · Maiden/Dişi · 1500 m · Sentetik): yapay zekânın favorisi 11 SUGAR FREE, kazanma şansı %23; sürpriz ihtimali %40.
 
 ## Nasıl çalışır
@@ -66,4 +66,4 @@ Güncellendi: 13.12.2026 19:40
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 13.12.2026 19:40
+Güncellendi: 13.12.2026 19:47
