@@ -17,7 +17,7 @@ Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda �
 
 ## Canlı karne
 
-Yayına başlandığından beri 42 günde 699 koşu: ilk tercih %32,5 kazandı, kazanan %66,0 oranla ilk 3 tercihte.
+Yayına başlandığından beri 43 günde 713 koşu: ilk tercih %32,1 kazandı, kazanan %65,8 oranla ilk 3 tercihte.
 
 ### Koşu tipine göre
 
@@ -399,4 +399,4 @@ Biraz: 1. tercihte %34,2 / %32,5, ilk 3'te %66,5 / %64,8 (2.963 koşuluk test). 
 
 ---
 
-Güncellendi: 14.12.2026 21:44
+Güncellendi: 14.12.2026 21:45
