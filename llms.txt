@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %32,1, AGF favorisi %31,1 (14 Kasım–13 Aralık 2026
 - Yapay zekânın 1. seçimi %32,1 kazandı; AGF favorisi %31,1.
 - Kazanan %64,4 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %59,9).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 14.12.2026 17:42
+Güncellendi: 14.12.2026 18:10
 
 ## Bugünün programı (14.12.2026)
 
@@ -24,7 +24,7 @@ Güncellendi: 14.12.2026 17:42
 - 7. koşu (17.00 · Handikap 15/DHÖW /H2 · 1400 m · Kum): yapay zekânın favorisi 3 ARDENSOY, kazanma şansı %31; sürpriz ihtimali %40. Sonuç: kazanan 2 GÜMBÜR BABA.
 
 ### Şanlıurfa: 8 koşu, ilk koşu 18.00 · https://atgoritma.com/tahmin/2026-12-14/sanliurfa/
-- 1. koşu (18.00 · ŞARTLI 3/DHÖW · 1400 m · Kum): yapay zekânın favorisi 3 MUCİZE HAN, kazanma şansı %31; sürpriz ihtimali %37.
+- 1. koşu (18.00 · ŞARTLI 3/DHÖW · 1400 m · Kum): yapay zekânın favorisi 3 MUCİZE HAN, kazanma şansı %31; sürpriz ihtimali %37. Sonuç: kazanan 5 KÜÇÜK BOZTEPE.
 - 2. koşu (18.30 · Maiden/DHT · 1700 m · Kum): yapay zekânın favorisi 6 RÜZGARLIHAN, kazanma şansı %50; sürpriz ihtimali %23.
 - 3. koşu (19.00 · Handikap 13 /H3 · 1200 m · Kum): yapay zekânın favorisi 5 STAR SONN, kazanma şansı %41; sürpriz ihtimali %36.
 - 4. koşu (19.30 · Handikap 16/Dişi /H3 · 1400 m · Kum): yapay zekânın favorisi 10 YELİN, kazanma şansı %16; sürpriz ihtimali %55.
@@ -64,4 +64,4 @@ Güncellendi: 14.12.2026 17:42
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 14.12.2026 17:42
+Güncellendi: 14.12.2026 18:10
