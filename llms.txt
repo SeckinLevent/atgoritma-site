@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %29,9, AGF favorisi %29,3 (17 Kasım–16 Aralık 2026
 - Yapay zekânın 1. seçimi %29,9 kazandı; AGF favorisi %29,3.
 - Kazanan %63,8 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %58,8).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 17.12.2026 17:18
+Güncellendi: 17.12.2026 17:42
 
 ## Bugünün programı (17.12.2026)
 
@@ -22,7 +22,7 @@ Güncellendi: 17.12.2026 17:18
 - 5. koşu (16.00 · Handikap 14/DHÖ /H2 · 1200 m · Kum): yapay zekânın favorisi 5 HÜRKAL, kazanma şansı %47; sürpriz ihtimali %27. Sonuç: kazanan 5 HÜRKAL.
 - 6. koşu (16.30 · ŞARTLI 1 · 1200 m · Kum): yapay zekânın favorisi 4 MARTEZ, kazanma şansı %30; sürpriz ihtimali %42. Sonuç: kazanan 1 EXIT FOR GLORY.
 - 7. koşu (17.00 · Handikap 15/DHT /H1 · 1600 m · Kum): yapay zekânın favorisi 5 ŞİRO ÇAYI, kazanma şansı %31; sürpriz ihtimali %36. Sonuç: kazanan 4 AVANOS EFESİ.
-- 8. koşu (17.30 · ŞARTLI 4/Dişi · 1400 m · Kum): yapay zekânın favorisi 3 BELLA MARE, kazanma şansı %33; sürpriz ihtimali %31.
+- 8. koşu (17.30 · ŞARTLI 4/Dişi · 1400 m · Kum): yapay zekânın favorisi 3 BELLA MARE, kazanma şansı %33; sürpriz ihtimali %31. Sonuç: kazanan 7 NIGHT JAWEL.
 - 9. koşu (18.00 · Handikap 14 /H1 · 1200 m · Kum): yapay zekânın favorisi 3 DAUGHTER OF GODDES, kazanma şansı %40; sürpriz ihtimali %30.
 
 ### Antalya: 7 koşu, ilk koşu 18.30 · https://atgoritma.com/tahmin/2026-12-17/antalya/
@@ -65,4 +65,4 @@ Güncellendi: 17.12.2026 17:18
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 17.12.2026 17:18
+Güncellendi: 17.12.2026 17:42
