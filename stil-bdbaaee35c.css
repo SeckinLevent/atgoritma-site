@@ -130,6 +130,9 @@ h2.bas { font-family: var(--font-display); font-size: 24px; margin: 0; letter-sp
 .kupon.ozel h4 { color: var(--gold); }
 .kupon.ozel .leg-no .hf { color: var(--gold); font-weight: 800; }
 .pill.yesil { background: rgba(52,211,153,.14); color: #6ee7b7; border: 1px solid rgba(52,211,153,.45); }
+.pill.aday-rz { background: rgba(47,227,155,.12); color: #5eead4; border: 1px solid rgba(47,227,155,.45); }
+.aday-not { font-size: 12px; line-height: 1.4; opacity: .9; padding: 2px 16px 8px; }
+.saha { background: rgba(56,189,248,.14); color: #7dd3fc; border: 1px solid rgba(56,189,248,.45); }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); opacity: .85; font-weight: 700; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
