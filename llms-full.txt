@@ -8,14 +8,14 @@ Kaynak: https://atgoritma.com/yapay-zeka-at-yarisi-tahmini-ne-kadar-tutuyor/
 
 # Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-Son 30 günde yapay zekâ %31,1, AGF favorisi %30,1 (21 Kasım–20 Aralık 2026, 479 koşuda kazananı birinci bilme; kaynak TJK).
-Son 30 günde (21 Kasım–20 Aralık 2026) sonuçlanan 479 koşuda Atgoritma yapay zekâsının 1. seçimi %31,1 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %30,1 kazandı. Kazanan %65,1 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
+Son 30 günde yapay zekâ %30,2, AGF favorisi %28,9 (22 Kasım–21 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde (22 Kasım–21 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,9 kazandı. Kazanan %63,7 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
 
 ## Üç sayıyla
 
-- %31,1: yapay zekânın 1. seçimi kazandı (149 / 479 koşu).
-- %65,1: kazanan yapay zekânın ilk 3 seçimindeydi (312 / 479).
-- %30,1: aynı koşularda AGF favorisi kazandı (144 / 479).
+- %30,2: yapay zekânın 1. seçimi kazandı (144 / 477 koşu).
+- %63,7: kazanan yapay zekânın ilk 3 seçimindeydi (304 / 477).
+- %28,9: aynı koşularda AGF favorisi kazandı (138 / 477).
 
 ## Bu oran iyi mi?
 
@@ -25,19 +25,19 @@ Bir koşuda çoğunlukla 7 ile 14 arası at koşar; rastgele seçilen bir at yak
 
 | Ay | Koşu | 1. seçim kazandı | Kazanan ilk 3'te | AGF favorisi |
 |---|---|---|---|---|
-| Aralık 2026 (sürüyor) | 318 | %30,2 | %66,4 | %29,2 |
+| Aralık 2026 (sürüyor) | 333 | %28,8 | %64,0 | %27,9 |
 | Kasım 2026 | 491 | %33,2 | %65,8 | %31,6 |
 
 ## Hipodrom hipodrom (son 30 gün)
 
 | Hipodrom | Koşu | 1. seçim kazandı | Kazanan ilk 3'te | AGF favorisi |
 |---|---|---|---|---|
-| Adana | 116 | %31,0 | %62,1 | %26,7 |
+| Adana | 107 | %30,8 | %61,7 | %26,2 |
 | İzmir | 100 | %41,0 | %76,0 | %41,0 |
-| İstanbul | 76 | %27,6 | %67,1 | %28,9 |
 | Antalya | 75 | %32,0 | %64,0 | %30,7 |
-| Şanlıurfa | 57 | %15,8 | %54,4 | %17,5 |
-| Bursa | 46 | %30,4 | %58,7 | %30,4 |
+| İstanbul | 68 | %27,9 | %69,1 | %27,9 |
+| Şanlıurfa | 65 | %13,8 | %49,2 | %15,4 |
+| Bursa | 53 | %26,4 | %52,8 | %26,4 |
 | Elazığ | 9 | %44,4 | %77,8 | %33,3 |
 Az koşulu hipodromlarda oran birkaç koşuyla çok değişir; 30 koşunun altındaki satırlara temkinli bakın.
 
@@ -61,11 +61,11 @@ Kısa dönemde oran birkaç puan değişebilir; tek bir günün sonucu bir şey 
 
 ### Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-Son 30 günde (21 Kasım–20 Aralık 2026) sonuçlanan 479 koşuda Atgoritma yapay zekâsının 1. seçimi %31,1 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %30,1 kazandı. Kazanan %65,1 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
+Son 30 günde (22 Kasım–21 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,9 kazandı. Kazanan %63,7 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
 
 ### AGF favorisiyle farkı ne?
 
-AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %31,1, AGF favorisi %30,1 kazandı. Fark yapay zekâ lehine 1,0 puan.
+AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,2, AGF favorisi %28,9 kazandı. Fark yapay zekâ lehine 1,3 puan.
 
 ### Yapay zekâ en çok hangi hipodromda tutuyor?
 
@@ -77,7 +77,7 @@ Kaynak: https://atgoritma.com/istatistikler/
 
 # Yapay zekâ at yarışı tahminlerinin başarı istatistikleri
 
-Son 30 günde yapay zekâ %31,1, AGF favorisi %30,1 (21 Kasım–20 Aralık 2026, 479 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %30,2, AGF favorisi %28,9 (22 Kasım–21 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
 Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda ölçülür. Kazanan da kaybeden de kayda geçer. Ayarlar bu dönemin sonuçları görülerek seçildi; asıl ölçü canlı karnedir.
 
 ## Geriye dönük test: 27 Haziran 2026 - 21 Aralık 2026
@@ -147,11 +147,11 @@ Altılı kuponları ve sanal değer bahisleri geriye dönük testlerde kâr geti
 
 ### Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-21 Kasım–20 Aralık 2026 arasında 479 koşuda Atgoritma yapay zekâsının 1. seçimi %31,1 kazandı. Kazanan %65,1 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
+22 Kasım–21 Aralık 2026 arasında 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Kazanan %63,7 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
 
 ### AGF favorisiyle farkı ne?
 
-AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %31,1, AGF favorisi %30,1 kazandı. Fark yapay zekâ lehine 1,0 puan.
+AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,2, AGF favorisi %28,9 kazandı. Fark yapay zekâ lehine 1,3 puan.
 
 ### Yapay zekâ en çok hangi hipodromda tutuyor?
 
@@ -468,4 +468,4 @@ Biraz: 1. tercihte %34,0 / %32,4, ilk 3'te %65,9 / %64,5 (3.083 koşuluk test). 
 
 ---
 
-Güncellendi: 21.12.2026 21:55
+Güncellendi: 22.12.2026 07:05
