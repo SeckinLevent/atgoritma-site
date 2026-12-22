@@ -468,4 +468,4 @@ Biraz: 1. tercihte %34,0 / %32,4, ilk 3'te %65,9 / %64,5 (3.083 koşuluk test). 
 
 ---
 
-Güncellendi: 22.12.2026 10:40
+Güncellendi: 22.12.2026 11:21
