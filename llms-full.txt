@@ -8,14 +8,14 @@ Kaynak: https://atgoritma.com/yapay-zeka-at-yarisi-tahmini-ne-kadar-tutuyor/
 
 # Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-Son 30 günde yapay zekâ %30,2, AGF favorisi %28,9 (22 Kasım–21 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
-Son 30 günde (22 Kasım–21 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,9 kazandı. Kazanan %63,7 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
+Son 30 günde yapay zekâ %30,0, AGF favorisi %28,7 (23 Kasım–22 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde (23 Kasım–22 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,0 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,7 kazandı. Kazanan %63,9 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
 
 ## Üç sayıyla
 
-- %30,2: yapay zekânın 1. seçimi kazandı (144 / 477 koşu).
-- %63,7: kazanan yapay zekânın ilk 3 seçimindeydi (304 / 477).
-- %28,9: aynı koşularda AGF favorisi kazandı (138 / 477).
+- %30,0: yapay zekânın 1. seçimi kazandı (143 / 477 koşu).
+- %63,9: kazanan yapay zekânın ilk 3 seçimindeydi (305 / 477).
+- %28,7: aynı koşularda AGF favorisi kazandı (137 / 477).
 
 ## Bu oran iyi mi?
 
@@ -25,16 +25,16 @@ Bir koşuda çoğunlukla 7 ile 14 arası at koşar; rastgele seçilen bir at yak
 
 | Ay | Koşu | 1. seçim kazandı | Kazanan ilk 3'te | AGF favorisi |
 |---|---|---|---|---|
-| Aralık 2026 (sürüyor) | 333 | %28,8 | %64,0 | %27,9 |
+| Aralık 2026 (sürüyor) | 349 | %28,9 | %64,2 | %28,1 |
 | Kasım 2026 | 491 | %33,2 | %65,8 | %31,6 |
 
 ## Hipodrom hipodrom (son 30 gün)
 
 | Hipodrom | Koşu | 1. seçim kazandı | Kazanan ilk 3'te | AGF favorisi |
 |---|---|---|---|---|
-| Adana | 107 | %30,8 | %61,7 | %26,2 |
-| İzmir | 100 | %41,0 | %76,0 | %41,0 |
-| Antalya | 75 | %32,0 | %64,0 | %30,7 |
+| Adana | 107 | %31,8 | %62,6 | %27,1 |
+| İzmir | 92 | %40,2 | %77,2 | %40,2 |
+| Antalya | 83 | %31,3 | %63,9 | %30,1 |
 | İstanbul | 68 | %27,9 | %69,1 | %27,9 |
 | Şanlıurfa | 65 | %13,8 | %49,2 | %15,4 |
 | Bursa | 53 | %26,4 | %52,8 | %26,4 |
@@ -61,15 +61,15 @@ Kısa dönemde oran birkaç puan değişebilir; tek bir günün sonucu bir şey 
 
 ### Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-Son 30 günde (22 Kasım–21 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,9 kazandı. Kazanan %63,7 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
+Son 30 günde (23 Kasım–22 Aralık 2026) sonuçlanan 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,0 kazandı. Aynı koşularda AGF favorisi, yani en çok oynanan at, %28,7 kazandı. Kazanan %63,9 oranla yapay zekânın ilk 3 seçimindeydi. Sonuçların kaynağı TJK'dır; tutmayanlar dahil her koşu kayıtlıdır.
 
 ### AGF favorisiyle farkı ne?
 
-AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,2, AGF favorisi %28,9 kazandı. Fark yapay zekâ lehine 1,3 puan.
+AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,0, AGF favorisi %28,7 kazandı. Fark yapay zekâ lehine 1,3 puan.
 
 ### Yapay zekâ en çok hangi hipodromda tutuyor?
 
-Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 100 koşuda 1. seçim %41,0 kazandı. Hipodrom hipodrom döküm aylık karnede.
+Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 92 koşuda 1. seçim %40,2 kazandı. Hipodrom hipodrom döküm aylık karnede.
 
 ---
 
@@ -77,7 +77,7 @@ Kaynak: https://atgoritma.com/istatistikler/
 
 # Yapay zekâ at yarışı tahminlerinin başarı istatistikleri
 
-Son 30 günde yapay zekâ %30,2, AGF favorisi %28,9 (22 Kasım–21 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
+Son 30 günde yapay zekâ %30,0, AGF favorisi %28,7 (23 Kasım–22 Aralık 2026, 477 koşuda kazananı birinci bilme; kaynak TJK).
 Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda ölçülür. Kazanan da kaybeden de kayda geçer. Ayarlar bu dönemin sonuçları görülerek seçildi; asıl ölçü canlı karnedir.
 
 ## Geriye dönük test: 27 Haziran 2026 - 22 Aralık 2026
@@ -147,15 +147,15 @@ Altılı kuponları ve sanal değer bahisleri geriye dönük testlerde kâr geti
 
 ### Yapay zekâ at yarışı tahmini ne kadar tutuyor?
 
-22 Kasım–21 Aralık 2026 arasında 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,2 kazandı. Kazanan %63,7 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
+23 Kasım–22 Aralık 2026 arasında 477 koşuda Atgoritma yapay zekâsının 1. seçimi %30,0 kazandı. Kazanan %63,9 oranla ilk 3 seçimdeydi. Kaynak TJK; tutmayanlar dahil her koşu aylık karnede.
 
 ### AGF favorisiyle farkı ne?
 
-AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,2, AGF favorisi %28,9 kazandı. Fark yapay zekâ lehine 1,3 puan.
+AGF favorisi, ganyan havuzunda en çok oynanan attır. Yapay zekâ kendi seçimini koşudan önce yayımlar; ikisi aynı koşular üzerinden ölçülür. Son 30 günde yapay zekânın 1. seçimi %30,0, AGF favorisi %28,7 kazandı. Fark yapay zekâ lehine 1,3 puan.
 
 ### Yapay zekâ en çok hangi hipodromda tutuyor?
 
-Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 100 koşuda 1. seçim %41,0 kazandı. Hipodrom hipodrom döküm aylık karnede.
+Son 30 günde en az 30 koşulu hipodromlar içinde en yüksek oran İzmir: 92 koşuda 1. seçim %40,2 kazandı. Hipodrom hipodrom döküm aylık karnede.
 
 ### Bu başarı oranları nasıl ölçülüyor?
 
@@ -175,7 +175,7 @@ Ağustos 2021 - Aralık 2026 arası 32.599 koşu: TJK'nın günlük program ve s
 
 ## 2. Koşu içi kıyaslama
 
-Her at, aynı koşudaki rakiplerine göre puanlanır (istatistikte koşullu logit). Kullanılan başlıca kriterler:
+Her at, aynı koşudaki rakiplerine göre puanlanır. Kullanılan başlıca kriterler:
 - AGF: ganyan havuzunda ata yatan oyun payı; en güçlü tek kriter.
 - Form: son yarışlardaki dereceler ve son yarışın derecesi.
 - Hız: aynı pist ve mesafedeki derece, standart hız puanı ve bunun kiloya göre düzeltilmiş hâli.
@@ -273,18 +273,39 @@ Kaynak: https://atgoritma.com/rehber/altili-ganyan-nedir/
 
 # Altılı ganyan nedir? Yapay zekâ altılı tahmini nasıl yapar?
 
-Kısa cevap: Altılı ganyan, art arda altı koşunun kazananlarını tek kuponda bilmektir. Her ayağa birden fazla at yazılabilir; kupon tutarı ayaklardaki at sayılarının çarpımıyla büyür. Atgoritma her altılı için yapay zekâ şanslarından tutma ihtimali hesaplanmış örnek kuponlar gösterir.
+Kısa cevap: Altılı ganyan, art arda altı koşunun kazananını tek kuponda bilmektir. Her koşuya "ayak" denir. Bir ayağa birden fazla at yazılabilir; altı ayağın altısında da kazanan at kuponda olmalıdır.
+
+## Kupon nasıl büyür?
+
+Ayaklardaki at sayıları birbiriyle çarpılır. Ayaklara sırayla 2, 2, 2, 3, 3 ve 4 at yazılırsa 2 × 2 × 2 × 3 × 3 × 4 = 288 kombinasyon olur. Tek ayağa bir at eklemek bütün kuponu büyütür. Bu yüzden asıl soru, hangi ayağın dar, hangi ayağın geniş yazılacağıdır.
+
+## Örnek: 19 Aralık 2026, Adana 1. altılı
+
+Yapay zekâ bu altılı için yarıştan önce iki örnek kupon yayımladı: küçük (288 kombinasyon) ve geniş (2.304 kombinasyon).
+| Ayak | Küçük kupon | Geniş kupon | Kazanan |
+|---|---|---|---|
+| 1 | 1-6 ✗ | 1-6-5-2 ✓ | 2 AS TEKKAN |
+| 2 | 4-3 ✓ | 4-3 ✓ | 3 DOĞAN ASLANIM |
+| 3 | 10-9 ✓ | 10-9 ✓ | 10 NART THE WOLF |
+| 4 | 2-1-7 ✓ | 2-1-7-6 ✓ | 7 ÇİRKİN VE GÜZEL |
+| 5 | 3-8-1 ✗ | 3-8-1-6-7-4 ✓ | 5 ÖZGÜNALP (eküri: 6) |
+| 6 | 6-7-2-1 ✗ | 6-7-2-1-8-5 ✓ | 8 YÜKENOĞLU |
+Geniş kupon tuttu, küçük kupon üç ayakta kaldı. 2. ve 3. ayak iki kuponda da dardı. Fark, açık olan 1., 5. ve 6. ayakları geniş yazmaktan geldi.
+
+## Eküri ne demek?
+
+Aynı sahibin aynı koşudaki atlarıdır. Kuponda ekürinin bir atı varsa, öbürü kazandığında da ayak tutar. Örnekteki 5. ayakta bu oldu: kuponda 6 numara vardı, ekürisi 5 numara kazandı ve ayak geçti.
 
 ## Tutma ihtimali nasıl hesaplanır?
 
-Her ayakta yazılan atların kazanma şansları toplanır, altı ayağın sonuçları çarpılır. Örneğin her ayakta %70 şansı kapsayan bir kupon (0,7⁶) yaklaşık %12 tutar.
+Her ayakta yazılan atların kazanma şansları toplanır, sonra altı sonuç çarpılır. Örnekteki geniş kuponun ayakları yaklaşık %96, %88, %65, %87, %95 ve %97 şans kapsıyordu. Çarpımı yaklaşık %44 eder. Ayakların tek tek güçlü görünmesine rağmen kuponun tutmama ihtimali daha yüksekti. Zayıf halka %65 ile 3. ayaktı.
 
 ## Geçmiş testte ne oldu?
 
+Tek örnek yanıltır; bu altılı tuttuğu için anlatması kolaydır. Toplam sonuç şöyle:
 - 2026'da yapay zekânın küçük kuponu altılıların %12,7'sinde tuttu, geniş kupon %30,1'inde.
-- Ama her gün altılı oynamak zarar ettirdi: küçük kuponda yatırılan her 100 TL'nin yaklaşık 49 TL'si geri döndü.
-- Oyuncuların az oynadığı ama yapay zekânın şans verdiği atlara ağırlık veren ₺1.000'lik "sürpriz kupon" yaklaşık 9 altılıda bir tuttu ve geniş kuponun kaçırdığı bazı altılıları yakaladı; o da uzun vadede kâr getirmedi.
-Günün altılıları: Altılı ganyan. Bilgi amaçlıdır; oynama önerisi değildir.
+- Her gün altılı yazmak yine de zarar ettirdi: küçük kuponda yatırılan her 100 TL'nin yaklaşık 49 TL'si geri döndü.
+Günün altılıları: Altılı ganyan · Örnek gün: Adana, 19 Aralık. Bilgi amaçlıdır; oynama önerisi değildir.
 
 ## Diğer rehberler
 
@@ -296,9 +317,13 @@ Günün altılıları: Altılı ganyan. Bilgi amaçlıdır; oynama önerisi değ
 
 ## Sık sorulan sorular
 
+### Altılı ganyanda bir ayak yanlışsa ne olur?
+
+Kupon tutmaz. Altı ayağın altısında da kazanan at ya da ekürisi kuponda olmalıdır.
+
 ### Altılı ganyan tutma ihtimali nedir?
 
-Kupona göre değişir; yapay zekânın küçük kuponu 2026'da altılıların %12,7'sinde tuttu.
+Kupona göre değişir; 2026'da yapay zekânın küçük kuponu altılıların %12,7'sinde, geniş kuponu %30,1'inde tuttu.
 
 ### Altılı ganyan kazandırır mı?
 
@@ -310,29 +335,33 @@ Kaynak: https://atgoritma.com/rehber/en-iyi-yapay-zeka-at-yarisi-tahmini/
 
 # Yapay zekâ ile en iyi at yarışı tahmini hangisi? Nasıl anlaşılır?
 
-Kısa cevap: "En iyi" yapay zekâ at yarışı tahmini, reklamla değil ölçüyle anlaşılır. Bakılacak beş şey var: tüm tahminlerin sonuçlarıyla açıkça yayımlanması, AGF favorisiyle kıyaslanması, modelin görmediği dönemde test edilmesi, kesinlik yerine olasılık vermesi ve verdiği olasılıkların tutması. AGF favorisi TJK koşularının yaklaşık üçte birini kazanır; bunu geçemeyen bir model, oynayanların zaten bildiğinden fazlasını söylemiyor demektir.
+Kısa cevap: Herkes için geçerli tek bir "en iyi" yok, ama kötüsünü ayırmak kolay. Bir tahmin sitesi üç koşuda bir kazananı bilemiyorsa AGF favorisinden geridedir. Sonuçlarını toplu göstermeyen bir sitenin ise iyi olup olmadığı anlaşılmaz. Aşağıdaki 6 soruyu her siteye, Atgoritma'ya da sorabilirsiniz.
 
-## Bir yapay zekâ tahminini değerlendirmenin 5 ölçütü
+## 6 soruluk kontrol listesi
 
-| Ölçüt | Neden önemli | Atgoritma'da |
-|---|---|---|
-| Açık karne | Yalnız tutan tahminleri gösteren bir liste, başarıyı olduğundan yüksek gösterir. | Her koşu bitince sonuç kayda geçer; tutan ve tutmayanlar istatistiklerde ve tahmin arşivinde. |
-| AGF ile kıyas | AGF favorisi zaten koşuların yaklaşık üçte birini kazanır; asıl soru modelin bunu geçip geçmediğidir. | 1. tercih %34,0, AGF favorisi %32,4; ilk 3'te %66,0, AGF %64,5 (3.099 koşu). |
-| Görmediği dönemde test | Modelin eğitildiği koşularda ölçülen başarı yanıltıcı derecede yüksek çıkar. | Rakamlar yapay zekânın eğitimde hiç görmediği koşulardan. |
-| Olasılık, kesinlik değil | At yarışında şans payı büyüktür; "kesin", "banko" ya da kazanç garantisi gerçekçi değildir. | Her ata yüzde olarak kazanma şansı verilir; bahis tavsiyesi ve kazanç vaadi yoktur. |
-| Olasılıklar tutuyor mu? | %25 denen atların gerçekten yaklaşık dörtte biri kazanmalıdır (kalibrasyon). | Örneğin yapay zekânın %20+ şans verdiği 2.410 atın ortalama şansı %24,3 idi; gerçekte %23,0'i kazandı. |
+| Soru | Nasıl bakılır? |
+|---|---|
+| 1. Tutmayan tahminler duruyor mu? | Geçen haftadan bir gün seçin. O günün bütün koşuları, kaybedenlerle birlikte görünmeli. |
+| 2. Kaç koşudan söz ediliyor? | "%60 başarı" tek başına bir şey söylemez. Yanında koşu sayısı ve tarih aralığı olmalı. |
+| 3. AGF ile kıyas var mı? | AGF favorisi koşuların yaklaşık üçte birini kazanır. Bunu geçemeyen tahmin, herkesin gördüğünden fazlasını söylemez. |
+| 4. "Başarı" ne demek? | 1. tercihin kazanması ile kazananın ilk 3'te olması çok farklıdır. Hangisinin sayıldığı yazmalı. |
+| 5. Tahmin yarıştan önce mi yayımlandı? | Yayın saati görünmeli ve tahmin koşudan sonra değişmemeli. |
+| 6. Yüzde veriliyor mu? | Olasılık veren site ölçülebilir: %25 denen atların yaklaşık dörtte biri kazanmalı. |
 
-## Dikkat edilecek işaretler
+## Kendiniz nasıl ölçersiniz?
 
-- Kazanç garantisi ya da "kesin tüyo" iddiası.
-- Geçmiş başarının yalnız seçilmiş örneklerle gösterilmesi, tutmayan günlerin görünmemesi.
-- Başarı oranının AGF ile kıyaslanmadan verilmesi.
-- Verinin ve yöntemin nereden geldiğinin yazılmaması.
+- Bir hafta boyunca sitenin her koşudaki 1. tercihini yazın.
+- Yanına aynı koşunun AGF favorisini yazın.
+- Hafta sonunda ikisinin kaç kez kazandığını sayın.
+Bir hafta fikir verir ama yetmez: 50 koşuda birkaç kazananlık fark şans olabilir. Karar için birkaç yüz koşu gerekir.
 
-## Atgoritma'nın sınırları
+## Atgoritma bu listeden nasıl geçiyor?
 
-Atgoritma'nın yapay zekâsı AGF'den yalnız biraz daha iyidir. Geriye dönük testte altılı kuponları ve değer bahisleri kâr getirmedi; site bunu açıkça yazar. Atgoritma bilgi ve eğlence amaçlıdır, bahis tavsiyesi değildir.
-Ayrıntı: Nasıl çalışır · Yapay zekâ ile at yarışı tahmini nasıl yapılır?
+- 1 ve 5: Tahmin koşu başlayınca kilitlenir. Tutan ve tutmayan her gün tahmin arşivinde ve karnede.
+- 2, 3 ve 4: Yapay zekânın görmediği 3.099 koşuda 1. tercih %34,0 kazandı, AGF favorisi %32,4. Kazanan %66,0 ilk 3'teydi, AGF'de %64,5.
+- 6: Her ata yüzde verilir. Örneğin yapay zekânın %20+ şans verdiği 2.410 atın ortalama şansı %24,3 idi; gerçekte %23,0'i kazandı.
+Zayıf yanı da açık: AGF'ye fark küçüktür ve geriye dönük testte altılı kuponları kâr getirmedi. Atgoritma bilgi ve eğlence amaçlıdır, bahis tavsiyesi değildir.
+Devamı: Ne kadar tutuyor? · Tahmin nasıl okunur?
 
 ## Diğer rehberler
 
@@ -346,15 +375,15 @@ Ayrıntı: Nasıl çalışır · Yapay zekâ ile at yarışı tahmini nasıl yap
 
 ### Yapay zeka ile en iyi at yarışı tahmin sitesi hangisi?
 
-Tek doğru cevap yok; tahminlerini sonuçlarıyla açıkça yayımlayan, AGF ile kıyaslayan ve görmediği dönemde test edilmiş siteler değerlendirilebilir. Atgoritma'nın 1. tercihi 3.099 koşuluk testte %34,0 kazandı (AGF favorisi %32,4).
+Tek doğru cevap yok. Tutmayan tahminlerini de yayımlayan, AGF ile kıyaslayan ve koşu sayısını yazan siteler karşılaştırılabilir. Atgoritma'nın 1. tercihi 3.099 koşuluk testte %34,0 kazandı (AGF favorisi %32,4).
 
 ### Yapay zeka at yarışı tahmini güvenilir mi?
 
-Olasılık olarak okunduğunda yararlıdır, kesinlik olarak değil. En güçlü favoriler bile koşuların çoğunu kaybeder.
+Olasılık olarak okunduğunda yararlıdır. En güçlü favoriler bile koşuların çoğunu kaybeder.
 
-### Kesin kazandıran yapay zekâ at yarışı tahmini var mı?
+### %80 başarı diyen siteye inanmalı mı?
 
-Hayır. Bahis kesintisi nedeniyle en iyi tahmin bile uzun vadede kâr garantisi vermez; Atgoritma'nın geçmiş testinde altılı kuponları ve değer bahisleri kâr getirmedi.
+Önce neyin sayıldığını sorun. Kazananı ilk 3'te göstermek AGF ile bile koşuların yaklaşık üçte ikisinde olur; 1. tercihte %80 ise gerçekçi değildir.
 
 ---
 
@@ -429,24 +458,44 @@ Kaynak: https://atgoritma.com/rehber/yapay-zeka-ile-at-yarisi-tahmini/
 
 # Yapay zekâ ile at yarışı tahmini nasıl yapılır?
 
-Kısa cevap: Yapay zekâ, her koşudaki atları aynı koşudaki rakiplerine göre puanlar ve her ata bir kazanma şansı verir. Atgoritma bunu TJK'nın resmi program ve sonuç verileriyle yapar; yapay zekânın görmediği son 3.099 koşuda 1. tercihi %34,0 kazandı (AGF favorisi %32,4), kazananı ilk 3 tercihinde %66,0 gösterdi (AGF %64,5).
+Kısa cevap: Yapay zekâ bir koşudaki atları birbiriyle kıyaslar ve her ata yüzde olarak bir kazanma şansı verir. Bir koşudaki bütün şansların toplamı %100'dür. Tahmin üç sayıyla okunur: atın kazanma şansı, AGF'si ve koşunun sürpriz ihtimali. Aşağıda sonucu belli iki koşu var: birinde yapay zekânın ilk tercihi kazandı, öbüründe kazanmadı.
 
-## Hangi veriler kullanılır?
+## Tahmin adım adım nasıl okunur?
 
-- AGF (ganyan havuzunda ata yatan oyun payı): tek başına en güçlü bilgi.
-- Form: son yarışlardaki dereceler, aynı pistteki form.
-- Hız: en iyi derece, aynı pist ve mesafedeki derece, galop (idman) dereceleri.
-- Handikap puanı, kilo, jokey ve antrenör geçmişi, kulvar (start yeri), koşu stili (kaçak ya da sprinter).
-- Rakip kalitesi: atın daha önce yendiği rakiplerin gücü.
+- Kazanma şansına bakın. %49 denen at, buna benzer 100 koşunun yaklaşık 49'unu kazanması beklenen attır. 51'ini kaybeder.
+- AGF ile karşılaştırın. AGF, oyunların o ata düşen payıdır. İki sayı yakınsa yapay zekâ ile piyasa aynı atı görüyor. Aradaki fark açıksa iki görüş ayrılıyor demektir.
+- Sürpriz ihtimaline bakın. Kazananın, yapay zekânın ilk 3 atı dışından gelme ihtimalidir. %30'un üstü açık koşu sayılır.
+- Sonucu kontrol edin. Tahmin koşu başlayınca kilitlenir ve sonuçla yan yana kalır.
 
-## Model nasıl kurulur?
+## Örnek 1: Net görünen koşu
 
-Atgoritma koşullu logit adlı bir istatistik modeli kullanır: her at kendi koşusundaki rakipleriyle kıyaslanır, şanslar koşu içinde %100'e tamamlanır. Model her gün son 456 günün koşularıyla yeniden eğitilir; bu pencere uzunluğu 270-730 gün arası seçeneklerle test edilip seçildi. Karar ağacı gibi daha karmaşık yöntemler aynı testte yarıştırıldı ve canlıya yalnız geçmiş veride anlamlı iyileşme gösterenler alındı.
+19 Aralık 2026, İstanbul 3. koşu: 1200 metre sentetik, 10 at. Sürpriz ihtimali %30.
+| At | Yapay zekâ | AGF |
+|---|---|---|
+| 8 DON ÇİÇİ | %49 | %43 |
+| 2 RAPID SHOT | %13 | %7 |
+| 7 ANY GIVEN SUNDAY | %9 | %13 |
+İlk atla ikinci at arasında büyük fark var. AGF de aynı atı gösteriyor. Sonuç: DON ÇİÇİ kazandı, ganyan 1,60.
 
-## Sınırları nelerdir?
+## Örnek 2: Açık koşu ve tutmayan tahmin
 
-At yarışında şans payı büyüktür: en güçlü favoriler bile çoğu koşuyu kaybeder. Yapay zekâ AGF'den yalnız biraz daha iyidir; bu fark uzun vadede bahisten kâr etmeye yetmez. Atgoritma bilgi amaçlıdır, bahis tavsiyesi değildir.
-Ayrıntı: Nasıl çalışır · İstatistikler · Bugünün tahminleri
+Aynı gün, Adana 5. koşu: 1800 metre kum, 9 at. Sürpriz ihtimali %43.
+| At | Yapay zekâ | AGF |
+|---|---|---|
+| 3 BAY ARAZ | %24 | %21 |
+| 8 AFŞARBEY | %22 | %29 |
+| 1 CANMERT | %12 | %11 |
+Burada öne çıkan at yok. İlk iki at birbirine çok yakın, yapay zekâ ile AGF de farklı atları öne koyuyor. Sonuç: yapay zekânın 7. sıraya koyduğu ÖZGÜNALP kazandı, ganyan 4,35. Yüksek sürpriz ihtimali bu yüzden önemlidir: ilk tercihe az güvenileceğini baştan söyler.
+
+## Yapay zekâ ne kadar biliyor?
+
+Atgoritma, tahminleri yapay zekânın görmediği 3.099 koşuda ölçtü. Tek bir koşu örneği başarıyı göstermez; bu toplam gösterir.
+|  | Yapay zekâ | AGF favorisi |
+|---|---|---|
+| 1. tercih kazandı | %34,0 | %32,4 |
+| Kazanan ilk 3'teydi | %66,0 | %64,5 |
+Fark küçüktür. İlk tercih üç koşunun yaklaşık ikisini kaybeder. Bu fark uzun vadede kâr etmeye yetmez; Atgoritma bilgi amaçlıdır, bahis tavsiyesi değildir.
+Devamı: Ne kadar tutuyor? · Günün tahminleri
 
 ## Diğer rehberler
 
@@ -458,9 +507,13 @@ Ayrıntı: Nasıl çalışır · İstatistikler · Bugünün tahminleri
 
 ## Sık sorulan sorular
 
-### Yapay zekâ at yarışını bilir mi?
+### Yapay zekâ at yarışında hangi bilgilere bakar?
 
-Kesin bilemez; olasılık verir. Atgoritma'nın 1. tercihi koşuların yaklaşık %34,0'ini kazandı.
+TJK'nın yayımladığı program ve geçmiş sonuçlara, bir de AGF'ye bakar. Her atı aynı koşudaki rakipleriyle kıyaslar.
+
+### Yapay zekânın %50 şans verdiği at neden kaybeder?
+
+%50, iki koşudan birini kaybetmesi beklenir demektir. Kaybetmesi tek başına tahminin yanlış olduğunu göstermez; çok sayıda koşuya birlikte bakılır.
 
 ### Yapay zekâ AGF'den iyi mi?
 
@@ -468,4 +521,4 @@ Biraz: 1. tercihte %34,0 / %32,4, ilk 3'te %66,0 / %64,5 (3.099 koşuluk test). 
 
 ---
 
-Güncellendi: 22.12.2026 22:51
+Güncellendi: 23.12.2026 07:05
