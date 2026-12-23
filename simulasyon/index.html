@@ -126,6 +126,8 @@ function kosulariKur() {
   })));
   $("sKosu").innerHTML = KOSU.map((x, i) => `<option value="${i}">${esc(x.s.ad)} ${x.n}. koşu · ${esc(x.k.saat)}${x.r ? " ✓" : ""}</option>`).join("");
 }
+// Ön tahmin (23 Aralık 2026): yayın saatine kadar yüzde yazılmaz; atlar yalnız yapay zekânın sırasıyla koşar
+const yuzdeYaz = (p, on = "") => aktif && aktif.s.on_tahmin ? "" : `${on}%${Math.round(100 * p)}`;
 function sirala(x, mod) {
   const yz = x.k.atlar.slice().sort((a, b) => b.p - a.p || a.no - b.no).map((z) => z.no);
   if (mod !== "sonuc" || !x.r) return yz;
@@ -311,10 +313,10 @@ function kur(i, m = "sim") {
   dunyaKur(k.pist, n);
   atlar.forEach((a) => scene.remove(a.g)); atlar = [];
   let t = T0, pOnce = null; const plan = {};
-  sira.forEach((no, j) => { const z = k.atlar.find((x) => x.no === no), p = Math.max(z.p, .002); if (j) t += .05 + .3 * Math.min(1, Math.log(Math.max(pOnce, p) / p) / 1.1); pOnce = p; plan[no] = { T: t, a: z.st == null ? 0 : (z.st - 50) / 50 * .2, sira: j + 1 }; });
+  sira.forEach((no, j) => { const z = k.atlar.find((x) => x.no === no), p = aktif.s.on_tahmin ? .3 * Math.pow(.8, j) : Math.max(z.p, .002); if (j) t += .05 + .3 * Math.min(1, Math.log(Math.max(pOnce, p) / p) / 1.1); pOnce = p; plan[no] = { T: t, a: z.st == null ? 0 : (z.st - 50) / 50 * .2, sira: j + 1 }; });
   kulvar.forEach((no, j) => { const z = k.atlar.find((x) => x.no === no), a = atYap(no, z.at, z.p); a.x = -(n * 1.55) / 2 + (j + .5) * 1.55; a.plan = plan[no]; a.z = z; a.s = 0; a.v = 0; a.g.position.set(a.x, 0, 0); scene.add(a.g); atlar.push(a); });
   ben = atlar.findIndex((a) => a.no === sira[0]);
-  $("sAt").innerHTML = atlar.map((a, j) => `<option value="${j}">${a.no} · ${esc(a.ad)} · %${Math.round(100 * a.p)}</option>`).join(""); $("sAt").value = ben;
+  $("sAt").innerHTML = atlar.map((a, j) => `<option value="${j}">${a.no} · ${esc(a.ad)}${yuzdeYaz(a.p, " · ")}</option>`).join(""); $("sAt").value = ben;
   durum = "bekle"; zaman = 0; bitisZ = null; ondeK = 0; $("bitis").hidden = true; $("giris").hidden = false;
   $("gBaslik").innerHTML = `${esc(aktif.s.ad)} <em>${aktif.n}. koşu</em>`;
   $("gAlt").textContent = `${k.mesafe} m ${k.pist} · ${n} at · ${mod === "sonuc" ? "sonuç tekrarı" : "yapay zekâ simülasyonu"}. Jokeyin gözünden izle.`;
@@ -328,7 +330,7 @@ function basla() {
 function bitir() {
   durum = "bitti"; const L = atlar.slice().sort((a, b) => a.plan.sira - b.plan.sira);
   $("bBaslik").innerHTML = mod === "sonuc" ? `Kazanan <em>${L[0].no} ${esc(L[0].ad)}</em>` : `Yapay zekâ favorisi <em>${L[0].no} ${esc(L[0].ad)}</em>`;
-  $("bListe").innerHTML = L.slice(0, 4).map((a, i) => { const f = FORMA[(a.no - 1) % FORMA.length]; return `<div><b>${i + 1}.</b><i style="background:${f};color:${ACIK.includes(f) ? "#111" : "#fff"}">${a.no}</i><span>${esc(a.ad)}</span><em style="font-style:normal;color:var(--gold)">YZ %${Math.round(100 * a.p)}</em></div>`; }).join("");
+  $("bListe").innerHTML = L.slice(0, 4).map((a, i) => { const f = FORMA[(a.no - 1) % FORMA.length]; return `<div><b>${i + 1}.</b><i style="background:${f};color:${ACIK.includes(f) ? "#111" : "#fff"}">${a.no}</i><span>${esc(a.ad)}</span><em style="font-style:normal;color:var(--gold)">${yuzdeYaz(a.p, "YZ ")}</em></div>`; }).join("");
   $("bNot").textContent = mod === "sonuc" ? "İlk dört TJK sonucuna göredir; diğer atların sırası ve aradaki farklar temsilîdir." : "Sıra yapay zekânın sıralamasıdır; gerçek sonucu göstermez. Bilgi amaçlıdır, oynama önerisi değildir.";
   $("bitis").hidden = false;
 }
@@ -386,7 +388,7 @@ function ciz(dt) {
   if (Math.abs(cam.fov - fov) > .1) { cam.fov += (fov - cam.fov) * Math.min(1, (dt || 1) * 4); cam.updateProjectionMatrix(); }
   // gösterge
   const anahtar = (a) => (a.s >= UZ ? 1e6 - a.plan.sira : a.s); const S = atlar.slice().sort((x, y) => anahtar(y) - anahtar(x)), yer = S.indexOf(b) + 1;
-  $("sira").innerHTML = S.slice(0, 6).map((a, i) => { const f = FORMA[(a.no - 1) % FORMA.length]; return `<div class="${a === b ? "ben" : ""}"><b>${i + 1}</b><i style="background:${f};color:${ACIK.includes(f) ? "#111" : "#fff"}">${a.no}</i><span>${esc(a.ad)}</span><em>%${Math.round(100 * a.p)}</em></div>`; }).join("");
+  $("sira").innerHTML = S.slice(0, 6).map((a, i) => { const f = FORMA[(a.no - 1) % FORMA.length]; return `<div class="${a === b ? "ben" : ""}"><b>${i + 1}</b><i style="background:${f};color:${ACIK.includes(f) ? "#111" : "#fff"}">${a.no}</i><span>${esc(a.ad)}</span><em>${yuzdeYaz(a.p)}</em></div>`; }).join("");
   $("hiz").innerHTML = `${Math.round(Math.max(0, b.v) * 3.6)}<small> km/s</small>`; $("yer").innerHTML = durum === "bekle" ? "-" : `${yer}<small> / ${atlar.length}</small>`;
   $("mesafe").innerHTML = `${Math.max(0, Math.round(UZ - b.s))}<small> m</small>`; $("kalan").style.width = Math.min(100, 100 * b.s / UZ) + "%";
   sesGuncelle(lider, b, hz);
