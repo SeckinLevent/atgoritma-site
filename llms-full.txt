@@ -42,7 +42,7 @@ Az koşulu hipodromlarda oran birkaç koşuyla çok değişir; 30 koşunun altı
 
 ## Geriye dönük test
 
-Yapay zekânın eğitimde görmediği 3.214 koşuda (27 Haziran 2026 - 29 Aralık 2026) 1. seçim %33,9 kazandı; AGF favorisi %32,4. Canlı karne ile geriye dönük test birbirine yakınsa ölçüm tutarlıdır.
+Yapay zekânın eğitimde görmediği 3.230 koşuda (27 Haziran 2026 - 30 Aralık 2026) 1. seçim %34,0 kazandı; AGF favorisi %32,4. Canlı karne ile geriye dönük test birbirine yakınsa ölçüm tutarlıdır.
 
 ## Nasıl ölçülür?
 
@@ -79,9 +79,9 @@ Kaynak: https://atgoritma.com/istatistikler/
 Son 30 günde yapay zekâ %29,6, AGF favorisi %29,2 (30 Kasım–29 Aralık 2026, 480 koşuda kazananı birinci bilme; kaynak TJK).
 Geriye dönük test, yapay zekânın öğrendiği dönemden sonraki koşularda ölçülür. Kazanan da kaybeden de kayda geçer. Ayarlar bu dönemin sonuçları görülerek seçildi; asıl ölçü canlı karnedir.
 
-## Geriye dönük test: 27 Haziran 2026 - 29 Aralık 2026
+## Geriye dönük test: 27 Haziran 2026 - 30 Aralık 2026
 
-3.214 koşu. Kazananı birinci bilme: yapay zekâ %33,9, AGF favorisi %32,4. Kazananı ilk 3'te gösterme: yapay zekâ %66,0, AGF %64,6.
+3.230 koşu. Kazananı birinci bilme: yapay zekâ %34,0, AGF favorisi %32,4. Kazananı ilk 3'te gösterme: yapay zekâ %65,9, AGF %64,6.
 
 ## Canlı karne
 
@@ -91,9 +91,9 @@ Yayına başlandığından beri 59 günde 971 koşu: ilk tercih %31,3 kazandı, 
 
 |  | Koşu | Yapay zekâ birinci | AGF birinci | Yapay zekâ ilk 3 | AGF ilk 3 |
 |---|---|---|---|---|---|
-| Şartlı | 1.124 | %36,8 | %34,6 | %67,8 | %67,3 |
-| Handikap | 941 | %30,0 | %28,1 | %60,1 | %58,9 |
-| Maiden | 679 | %31,1 | %31,4 | %66,9 | %63,9 |
+| Şartlı | 1.132 | %36,8 | %34,5 | %67,8 | %67,2 |
+| Handikap | 947 | %30,0 | %28,1 | %60,0 | %58,8 |
+| Maiden | 681 | %31,4 | %31,6 | %67,0 | %64,0 |
 | KV | 367 | %39,0 | %37,1 | %73,0 | %70,6 |
 | Grup | 100 | %39,0 | %38,0 | %69,0 | %71,0 |
 
@@ -101,30 +101,30 @@ Yayına başlandığından beri 59 günde 971 koşu: ilk tercih %31,3 kazandı, 
 
 |  | Koşu | Yapay zekâ birinci | AGF birinci | Yapay zekâ ilk 3 | AGF ilk 3 |
 |---|---|---|---|---|---|
-| Kum | 1.835 | %32,4 | %31,0 | %65,0 | %63,3 |
+| Kum | 1.847 | %32,5 | %31,0 | %65,0 | %63,3 |
 | Çim | 768 | %35,9 | %34,5 | %67,8 | %66,9 |
-| Sentetik | 611 | %35,8 | %33,9 | %66,4 | %65,6 |
+| Sentetik | 615 | %35,9 | %34,0 | %66,3 | %65,5 |
 
 ### Irka göre
 
 |  | Koşu | Yapay zekâ birinci | AGF birinci | Yapay zekâ ilk 3 | AGF ilk 3 |
 |---|---|---|---|---|---|
-| İngiliz | 1.796 | %35,7 | %33,8 | %68,9 | %67,5 |
-| Arap | 1.418 | %31,6 | %30,5 | %62,3 | %60,9 |
+| İngiliz | 1.804 | %35,7 | %33,8 | %68,7 | %67,5 |
+| Arap | 1.426 | %31,8 | %30,6 | %62,4 | %60,9 |
 
 ### Hipodroma göre
 
 |  | Koşu | Yapay zekâ birinci | AGF birinci | Yapay zekâ ilk 3 | AGF ilk 3 |
 |---|---|---|---|---|---|
-| İstanbul | 659 | %35,2 | %33,1 | %67,5 | %66,2 |
-| Ankara | 469 | %38,2 | %36,2 | %71,6 | %70,6 |
+| İstanbul | 667 | %35,2 | %33,1 | %67,5 | %66,1 |
+| Ankara | 469 | %38,4 | %36,2 | %71,6 | %70,6 |
 | İzmir | 454 | %35,9 | %33,9 | %72,2 | %72,5 |
 | Bursa | 403 | %32,5 | %32,0 | %66,5 | %63,8 |
-| Adana | 324 | %36,1 | %34,6 | %64,2 | %63,9 |
+| Adana | 324 | %36,4 | %34,6 | %64,2 | %63,9 |
 | Elazığ | 254 | %32,7 | %31,5 | %61,4 | %57,5 |
 | Kocaeli | 250 | %34,4 | %31,2 | %64,4 | %64,8 |
-| Şanlıurfa | 165 | %21,8 | %21,8 | %49,1 | %46,1 |
-| Diyarbakır | 120 | %20,0 | %23,3 | %55,0 | %54,2 |
+| Şanlıurfa | 173 | %22,5 | %22,5 | %49,1 | %46,8 |
+| Diyarbakır | 120 | %20,0 | %23,3 | %55,8 | %54,2 |
 | Antalya | 116 | %32,8 | %30,2 | %61,2 | %57,8 |
 
 ## Verilen şans tuttu mu?
@@ -132,14 +132,14 @@ Yayına başlandığından beri 59 günde 971 koşu: ilk tercih %31,3 kazandı, 
 Yapay zekâ bir ata %20 şans verdiğinde o atların gerçekten yaklaşık %20'si kazanıyorsa şanslar doğrudur. Aralıklara göre ortalama verilen şans ve gerçekleşen oran:
 | Verilen şans | At sayısı | Ortalama verilen | Gerçekleşen |
 |---|---|---|---|
-| %0+ | 21.570 | %3,7 | %3,9 |
-| %10+ | 6.642 | %14,2 | %14,5 |
-| %20+ | 2.487 | %24,3 | %23,2 |
-| %30+ | 1.033 | %34,5 | %33,5 |
-| %40+ | 518 | %44,6 | %41,9 |
+| %0+ | 21.682 | %3,7 | %4,0 |
+| %10+ | 6.676 | %14,3 | %14,4 |
+| %20+ | 2.500 | %24,3 | %23,3 |
+| %30+ | 1.040 | %34,5 | %33,5 |
+| %40+ | 521 | %44,5 | %42,0 |
 | %50+ | 287 | %54,3 | %52,6 |
-| %60+ | 119 | %64,5 | %54,6 |
-| %70+ | 67 | %74,5 | %67,2 |
+| %60+ | 119 | %64,5 | %53,8 |
+| %70+ | 67 | %74,5 | %68,7 |
 Altılı kuponları ve sanal değer bahisleri geriye dönük testlerde kâr getirmedi. İstatistikler bilgi amaçlıdır; geçmiş başarı gelecekteki sonuçların göstergesi değildir.
 
 ## Sık sorulan sorular
@@ -170,7 +170,7 @@ Atgoritma, Türkiye Jokey Kulübü'nün (TJK) resmi program ve sonuç verileriyl
 
 ## 1. Veri
 
-Ağustos 2021 - Aralık 2026 arası 32.714 koşu: TJK'nın günlük program ve sonuç dosyaları (at, jokey, antrenör, kilo, handikap puanı, kulvar, son yarışlar, derece, ganyan, AGF) ve TJK'nın yayımladığı galop (idman) dereceleri. Atın, jokeyin ve antrenörün geçmişi şehirler arası birikir.
+Ağustos 2021 - Aralık 2026 arası 32.730 koşu: TJK'nın günlük program ve sonuç dosyaları (at, jokey, antrenör, kilo, handikap puanı, kulvar, son yarışlar, derece, ganyan, AGF) ve TJK'nın yayımladığı galop (idman) dereceleri. Atın, jokeyin ve antrenörün geçmişi şehirler arası birikir.
 
 ## 2. Koşu içi kıyaslama
 
@@ -211,7 +211,7 @@ Türkiye Jokey Kulübü'nün (TJK) kamuya açık günlük program ve sonuç dosy
 
 ### Yapay zekâ kazananı ne sıklıkla doğru biliyor?
 
-Yapay zekânın eğitimde görmediği 3.214 koşuluk geriye dönük testte (27 Haziran 2026 - 29 Aralık 2026) kazananı birinci bilme oranı %33,9, AGF favorisinde %32,4; kazananı ilk 3 tercihte gösterme oranı %66,0, AGF'de %64,6. Tüm sonuçlar İstatistikler sayfasında yayımlanır.
+Yapay zekânın eğitimde görmediği 3.230 koşuluk geriye dönük testte (27 Haziran 2026 - 30 Aralık 2026) kazananı birinci bilme oranı %34,0, AGF favorisinde %32,4; kazananı ilk 3 tercihte gösterme oranı %65,9, AGF'de %64,6. Tüm sonuçlar İstatistikler sayfasında yayımlanır.
 
 ### Sürpriz ihtimali ne demek?
 
@@ -357,8 +357,8 @@ Bir hafta fikir verir ama yetmez: 50 koşuda birkaç kazananlık fark şans olab
 ## Atgoritma bu listeden nasıl geçiyor?
 
 - 1 ve 5: Tahmin koşu başlayınca kilitlenir. Tutan ve tutmayan her gün tahmin arşivinde ve karnede.
-- 2, 3 ve 4: Yapay zekânın görmediği 3.214 koşuda 1. tercih %33,9 kazandı, AGF favorisi %32,4. Kazanan %66,0 ilk 3'teydi, AGF'de %64,6.
-- 6: Her ata yüzde verilir. Örneğin yapay zekânın %20+ şans verdiği 2.487 atın ortalama şansı %24,3 idi; gerçekte %23,2'i kazandı.
+- 2, 3 ve 4: Yapay zekânın görmediği 3.230 koşuda 1. tercih %34,0 kazandı, AGF favorisi %32,4. Kazanan %65,9 ilk 3'teydi, AGF'de %64,6.
+- 6: Her ata yüzde verilir. Örneğin yapay zekânın %20+ şans verdiği 2.500 atın ortalama şansı %24,3 idi; gerçekte %23,3'i kazandı.
 Zayıf yanı da açık: AGF'ye fark küçüktür ve geriye dönük testte altılı kuponları kâr getirmedi. Atgoritma bilgi ve eğlence amaçlıdır, bahis tavsiyesi değildir.
 Devamı: Ne kadar tutuyor? · Tahmin nasıl okunur?
 
@@ -374,7 +374,7 @@ Devamı: Ne kadar tutuyor? · Tahmin nasıl okunur?
 
 ### Yapay zeka ile en iyi at yarışı tahmin sitesi hangisi?
 
-Tek doğru cevap yok. Tutmayan tahminlerini de yayımlayan, AGF ile kıyaslayan ve koşu sayısını yazan siteler karşılaştırılabilir. Atgoritma'nın 1. tercihi 3.214 koşuluk testte %33,9 kazandı (AGF favorisi %32,4).
+Tek doğru cevap yok. Tutmayan tahminlerini de yayımlayan, AGF ile kıyaslayan ve koşu sayısını yazan siteler karşılaştırılabilir. Atgoritma'nın 1. tercihi 3.230 koşuluk testte %34,0 kazandı (AGF favorisi %32,4).
 
 ### Yapay zeka at yarışı tahmini güvenilir mi?
 
@@ -488,11 +488,11 @@ Burada öne çıkan at yok. İlk iki at birbirine çok yakın, yapay zekâ ile A
 
 ## Yapay zekâ ne kadar biliyor?
 
-Atgoritma, tahminleri yapay zekânın görmediği 3.214 koşuda ölçtü. Tek bir koşu örneği başarıyı göstermez; bu toplam gösterir.
+Atgoritma, tahminleri yapay zekânın görmediği 3.230 koşuda ölçtü. Tek bir koşu örneği başarıyı göstermez; bu toplam gösterir.
 |  | Yapay zekâ | AGF favorisi |
 |---|---|---|
-| 1. tercih kazandı | %33,9 | %32,4 |
-| Kazanan ilk 3'teydi | %66,0 | %64,6 |
+| 1. tercih kazandı | %34,0 | %32,4 |
+| Kazanan ilk 3'teydi | %65,9 | %64,6 |
 Fark küçüktür. İlk tercih üç koşunun yaklaşık ikisini kaybeder. Bu fark uzun vadede kâr etmeye yetmez; Atgoritma bilgi amaçlıdır, bahis tavsiyesi değildir.
 Devamı: Ne kadar tutuyor? · Günün tahminleri
 
@@ -516,8 +516,8 @@ TJK'nın yayımladığı program ve geçmiş sonuçlara, bir de AGF'ye bakar. He
 
 ### Yapay zekâ AGF'den iyi mi?
 
-Biraz: 1. tercihte %33,9 / %32,4, ilk 3'te %66,0 / %64,6 (3.214 koşuluk test). Fark küçüktür.
+Biraz: 1. tercihte %34,0 / %32,4, ilk 3'te %65,9 / %64,6 (3.230 koşuluk test). Fark küçüktür.
 
 ---
 
-Güncellendi: 30.12.2026 22:09
+Güncellendi: 30.12.2026 22:19
