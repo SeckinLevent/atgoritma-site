@@ -520,4 +520,4 @@ Biraz: 1. tercihte %34,0 / %32,4, ilk 3'te %65,9 / %64,6 (3.230 koşuluk test). 
 
 ---
 
-Güncellendi: 31.12.2026 09:05
+Güncellendi: 31.12.2026 09:20
