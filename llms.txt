@@ -10,12 +10,19 @@ Son 30 günde yapay zekâ %30,4, AGF favorisi %29,9 (2 Aralık–31 Aralık 2026
 - Yapay zekânın 1. seçimi %30,4 kazandı; AGF favorisi %29,9.
 - Kazanan %66,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %60,7).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 01.01.2027 11:41
+Güncellendi: 01.01.2027 13:07
 
 ## Bugünün programı (1.1.2027)
 
 ### Antalya: 8 koşu, ilk koşu 14.30 · https://atgoritma.com/tahmin/2027-01-01/antalya/
-- Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 13.00) yayımlanır.
+- 1. koşu (14.30 · Maiden · 1400 m · Sentetik): yapay zekânın favorisi 5 LET IT BE, kazanma şansı %29; sürpriz ihtimali %39.
+- 2. koşu (15.00 · Handikap 16/Dişi /H1(1-80) · 2100 m · Sentetik): yapay zekânın favorisi 1 KOKO LOKO, kazanma şansı %41; sürpriz ihtimali %28.
+- 3. koşu (15.30 · Handikap 14/Dişi /H2(1-48) · 1500 m · Sentetik): yapay zekânın favorisi 6 MI GULIETTA, kazanma şansı %24; sürpriz ihtimali %38.
+- 4. koşu (16.00 · Handikap 15/DHÖ /H1(1-68) · 1300 m · Sentetik): yapay zekânın favorisi 7 AYDIN DAYI, kazanma şansı %33; sürpriz ihtimali %41.
+- 5. koşu (16.30 · Handikap 15 /H1(1-68) · 1200 m · Sentetik): yapay zekânın favorisi 2 CHILO, kazanma şansı %31; sürpriz ihtimali %32.
+- 6. koşu (17.00 · ŞARTLI 3/DHÖW · 2200 m · Kum): yapay zekânın favorisi 4 BİNBİR FATİH, kazanma şansı %42; sürpriz ihtimali %14.
+- 7. koşu (17.30 · Maiden · 1400 m · Sentetik): yapay zekânın favorisi 7 PETIT PRINCE, kazanma şansı %35; sürpriz ihtimali %34.
+- 8. koşu (18.00 · Handikap 15/DHÖW /H2(1-60) · 1700 m · Sentetik): yapay zekânın favorisi 3 KÜÇÜK AZAT, kazanma şansı %26; sürpriz ihtimali %46.
 
 ### İzmir: 6 koşu, ilk koşu 19.00 · https://atgoritma.com/tahmin/2027-01-01/izmir/
 - Yüzdeler ve favoriler ilk koşudan 90 dakika önce (saat 17.30) yayımlanır.
@@ -51,4 +58,4 @@ Güncellendi: 01.01.2027 11:41
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 01.01.2027 11:41
+Güncellendi: 01.01.2027 13:07
