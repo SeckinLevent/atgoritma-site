@@ -10,7 +10,7 @@ Son 30 günde yapay zekâ %30,4, AGF favorisi %29,9 (2 Aralık–31 Aralık 2026
 - Yapay zekânın 1. seçimi %30,4 kazandı; AGF favorisi %29,9.
 - Kazanan %66,5 oranla yapay zekânın ilk 3 seçimindeydi (AGF ilk 3: %60,7).
 - Tutmayanlar dahil her koşu kayıtlıdır. Aylık karne: https://atgoritma.com/karne/
-Güncellendi: 01.01.2027 21:59
+Güncellendi: 01.01.2027 22:06
 
 ## Bugünün programı (1.1.2027)
 
@@ -34,7 +34,7 @@ Güncellendi: 01.01.2027 21:59
 
 ## Nasıl çalışır
 
-- Veri: TJK günlük program ve sonuç dosyaları, Ağustos 2021 - Aralık 2026 arası 32.747 koşu.
+- Veri: TJK günlük program ve sonuç dosyaları, Ağustos 2021 - Ocak 2027 arası 32.761 koşu.
 - Yöntem: koşu içi kıyaslama (koşullu logit). Her at aynı koşudaki rakiplerine göre puanlanır; AGF, form, derece, handikap puanı, kilo, jokey, antrenör, pist ve mesafe geçmişi, galop (idman) dereceleri gibi kriterler tek bir kazanma şansında birleşir. Koşu tipine göre (Maiden, Şartlı, KV, Handikap, Grup) ayrı ağırlıklar öğrenilir.
 - Sürpriz katmanı: koşunun özelliklerine göre şansları yumuşatır; sürpriz ihtimali, kazananın yapay zekânın ilk 3'ü dışından gelme olasılığıdır.
 - YZ ganyanı: yapay zekânın bu ata verdiği şansın ganyan karşılığı (%20 payla).
@@ -42,8 +42,8 @@ Güncellendi: 01.01.2027 21:59
 
 ## Başarı (geriye dönük test; asıl ölçü canlı karnedir)
 
-- Dönem: 2026-06-27 ile 2026-12-31 arası, 3.247 koşu.
-- Kazananı birinci bilme: yapay zekâ %34,0, AGF favorisi %32,5.
+- Dönem: 2026-06-27 ile 2027-01-01 arası, 3.261 koşu.
+- Kazananı birinci bilme: yapay zekâ %34,1, AGF favorisi %32,5.
 - Kazananı ilk 3'te gösterme: yapay zekâ %66,1, AGF %64,6.
 - Altılı kuponları ve değer bahisleri geçmiş testlerde kâr getirmedi; site bunu açıkça yazar.
 
@@ -63,4 +63,4 @@ Güncellendi: 01.01.2027 21:59
 - [Aylık karne](https://atgoritma.com/karne/): her ay tutan ve tutmayanlarla yapay zekâ ve AGF favorisi karşılaştırması.
 - [Tam metin](https://atgoritma.com/llms-full.txt): istatistik, nasıl çalışır ve rehber sayfalarının düz metni.
 
-Güncellendi: 01.01.2027 21:59
+Güncellendi: 01.01.2027 22:06
